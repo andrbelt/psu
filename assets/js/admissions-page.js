@@ -7,14 +7,6 @@
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
   })[character]);
   const rulesUrl = 'https://olymp.psu.ru/assets/user-doc/informatics/pravila-priema_bkl-2026.pdf';
-  const confirmedEvent = {
-    id: 'history-olympiad', title: '«Юные таланты» по истории',
-    text: 'Олимпиада для учеников 10–11-х классов.',
-    date: '5 декабря 2026 — отбор, 12 декабря 2026 — финал',
-    format: 'Отбор онлайн, финал в ПГНИУ', registration: 'До 4 декабря включительно',
-    action: 'Условия и регистрация', url: 'https://olymp.psu.ru/news/otkryta-registratsiya-na-olimpiadu-po-istorii',
-    ends: '2026-12-12'
-  };
   const applyUrl = 'https://psu.ru/postuplenie/podat-dokumenty-s-20-iyunya/';
   const portalUrl = 'https://www.gosuslugi.ru/vuzonline';
 
@@ -86,10 +78,6 @@
   }
 
   function renderMainContent() {
-    const olympiad = draft.openUniversity;
-    get('open-university-card').innerHTML = '<h4>' + escape(olympiad.title) + '</h4><p>' +
-      escape(olympiad.text) + '</p>' + facts(olympiad.fields) +
-      '<a href="' + rulesUrl + '">Как учитывался результат в 2026 году</a>';
     get('graduate-cards').innerHTML = draft.graduates.map(graduate =>
       '<article class="entry-card admissions-graduate"><img src="assets/images/program/' + escape(graduate.photo) +
       '" alt="Портрет для карточки «' + escape(graduate.name) + '»" loading="lazy" width="400" height="300">' +
@@ -128,83 +116,15 @@
   });
   dialog.addEventListener('close', () => opener?.focus({ preventScroll: true }));
 
-  const calendar = draft.calendar;
   const college = get('college-event');
   if (college) {
     college.innerHTML = eventCard(draft.events.find(event => event.id === 'college-open-day'));
     return;
   }
 
-  const dateFormat = new Intl.DateTimeFormat('ru-RU', { day: 'numeric', month: 'long', timeZone: 'UTC' });
-  const permDate = new Intl.DateTimeFormat('sv-SE', {
-    year: 'numeric', month: '2-digit', day: '2-digit', timeZone: 'Asia/Yekaterinburg'
-  });
-  const calendarModes = { budget: 'Бюджет', contract: 'Контракт' };
-  const keyDateIds = ['end', 'consentDeadline', 'contractDeadline', 'enrollment'];
-
-  function icsText(value) {
-    return value.replace(/[\\,;]/g, '\\$&').replace(/\r?\n/g, '\\n');
-  }
-
-  function foldIcsLine(line) {
-    const encoder = new TextEncoder();
-    let size = 0;
-    let result = '';
-    for (const character of line) {
-      const length = encoder.encode(character).length;
-      if (size + length > 75) {
-        result += '\r\n ';
-        size = 1;
-      }
-      result += character;
-      size += length;
-    }
-    return result;
-  }
-
-  function icsLink(entry, funding) {
-    const { id, date, title, description } = entry;
-    const eventId = calendar.year + '-' + funding + '-' + id;
-    const calendarText = [
-      'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//PGNIU Admissions//Calendar//RU', 'BEGIN:VEVENT',
-      'UID:' + eventId + '@admissions-prototype.pgniu',
-      'DTSTAMP:' + new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+Z$/, 'Z'),
-      'DTSTART;VALUE=DATE:' + date.replace(/-/g, ''),
-      'SUMMARY:' + icsText(title + ' — ПГНИУ (' + calendarModes[funding] + ')'),
-      'DESCRIPTION:' + icsText(description),
-      'END:VEVENT', 'END:VCALENDAR', ''
-    ].map(foldIcsLine).join('\r\n');
-    return '<a href="data:text/calendar;charset=utf-8,' + encodeURIComponent(calendarText) + '" download="' + eventId +
-      '.ics" aria-label="' + escape('Добавить в календарь: ' + title + ', ' + calendarModes[funding]) + '">В календарь</a>';
-  }
-
-  function calendarItem(entry, funding, closest) {
-    return '<li class="calendar-date">' +
-      '<div>' + (closest ? '<span class="calendar-date-badge">Ближайшая дата</span>' : '') + '<time datetime="' +
-      entry.date + '">' + dateFormat.format(new Date(entry.date)) + '</time></div><div><strong>' +
-      escape(entry.title) + '</strong><p>' + escape(entry.description) + '</p></div>' + icsLink(entry, funding) + '</li>';
-  }
-
-  function renderCalendar(funding) {
-    const entries = Object.entries(calendar[funding]).map(([id, [day, title, description]]) =>
-      ({ id, date: calendar.year + '-' + day, title, description })
-    ).sort((a, b) => a.date.localeCompare(b.date));
-    const nearest = entries.find(entry => entry.date >= permDate.format(new Date()));
-    const visible = new Set(nearest ? [nearest.id] : []);
-    for (const entry of entries) {
-      if (keyDateIds.includes(entry.id)) visible.add(entry.id);
-    }
-    get('calendar-key-dates').innerHTML = entries.filter(entry => visible.has(entry.id))
-      .map(entry => calendarItem(entry, funding, entry === nearest)).join('');
-    get('calendar-other-dates').innerHTML = entries.filter(entry => !visible.has(entry.id))
-      .map(entry => calendarItem(entry, funding, false)).join('');
-    get('calendar-status').textContent = 'Показаны сроки поступления: ' + calendarModes[funding].toLowerCase();
-  }
-
   function setupEvents() {
     const track = get('admissions-events-track');
-    const events = confirmedEvent.ends >= permDate.format(new Date()) ? [confirmedEvent, ...draft.events] : draft.events;
-    track.innerHTML = events.map(event => '<li>' + eventCard(event) + '</li>').join('');
+    track.innerHTML = draft.events.map(event => '<li>' + eventCard(event) + '</li>').join('');
   }
 
   function setupLifeTabs() {
@@ -232,10 +152,4 @@
   renderMainContent();
   setupEvents();
   setupLifeTabs();
-  get('calendar-year').textContent = calendar.year;
-  const calendarSection = get('calendar');
-  calendarSection.addEventListener('change', event => {
-    if (event.target.name === 'admission-funding') renderCalendar(event.target.value);
-  });
-  window.addEventListener('pageshow', () => renderCalendar(calendarSection.querySelector('input:checked').value));
 })();

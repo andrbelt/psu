@@ -41,22 +41,6 @@
       paragraphs: ['Подать заявление можно через Госуслуги, лично в приёмной комиссии или почтой. Для иностранных граждан предусмотрены отдельные условия подачи.'],
       links: [['Госуслуги', portalUrl], ['Страница подачи документов ПГНИУ', applyUrl], ['Адрес очного приёма', 'index.html#contacts']]
     },
-    'club-sport': {
-      title: 'Спорт',
-      paragraphs: ['Выбери секцию или познакомься с турклубом «Пермский период». Уточни у организаторов, где проходит ближайшая тренировка или выезд.']
-    },
-    'club-arts': {
-      title: 'Творчество',
-      paragraphs: ['Если любишь сцену, присоединяйся к команде Студвесны или загляни в «Канифоль». Для спокойного вечера поищи встречи любителей настольных игр.']
-    },
-    'club-media': {
-      title: 'Медиа',
-      paragraphs: ['В студенческом медиацентре попробуй себя в съёмке, монтаже, дизайне или работе с текстом. Для знакомства подготовь пару идей на университетскую тему.']
-    },
-    'club-volunteering': {
-      title: 'Волонтёрство',
-      paragraphs: ['Помогай проводить университетские события, встречать гостей и ориентировать школьников на кампусе. Выбери событие и уточни, какие задачи нужны команде.']
-    }
   };
 
   for (const event of draft.events) {
@@ -84,18 +68,6 @@
       '<div class="entry-card-content"><h3>' + escape(graduate.name) + '</h3><p>Выпуск ' + graduate.year +
       ' · ' + escape(graduate.job) + '</p><p>' + escape(graduate.story) + '</p></div></article>'
     ).join('');
-    get('partner-cards').innerHTML = draft.partners.map(partner =>
-      '<li><span class="partner-logo partner-logo-' + escape(partner.shape) + '" style="--partner-color:' +
-      escape(partner.color) + '" aria-hidden="true">' + escape(partner.mark) + '</span><p>' +
-      escape(partner.name) + '</p><small>' + escape(partner.field) + '</small></li>'
-    ).join('');
-
-    get('housing-card').innerHTML = '<h3>Общежития</h3><p>Узнай, кому дают место, когда подать заявку и сколько стоит проживание.</p>' +
-      facts(draft.housing.fields) + '<a href="https://psu.ru/university-life/informatsiya-ob-obshchezhitiyakh/">Условия заселения</a>';
-    get('scholarships-card').innerHTML = '<h3>Стипендии</h3><p>Посмотри, какие стипендии доступны первокурсникам и что нужно для их получения.</p>' +
-      draft.scholarships.map(item => '<h4>' + escape(item.title) + '</h4><p>' + escape(item.condition) + '</p>' +
-        facts([['Сумма', item.amount], ['Период выплаты', item.period]])).join('');
-    get('contact-hours').textContent = draft.contactHours;
   }
 
   const dialog = get('admissions-dialog');

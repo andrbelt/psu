@@ -201,28 +201,10 @@
     get('calendar-status').textContent = 'Показаны сроки поступления: ' + calendarModes[funding].toLowerCase();
   }
 
-  function setupCarousel(track, previous, next) {
-    const update = () => {
-      previous.disabled = track.scrollLeft < 2;
-      next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
-    };
-    const move = direction => {
-      const gap = parseFloat(getComputedStyle(track).columnGap);
-      track.scrollBy({ left: direction * (track.firstElementChild.offsetWidth + gap),
-        behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
-    };
-    previous.addEventListener('click', () => move(-1));
-    next.addEventListener('click', () => move(1));
-    track.addEventListener('scroll', update, { passive: true });
-    new ResizeObserver(update).observe(track);
-    update();
-  }
-
   function setupEvents() {
     const track = get('admissions-events-track');
     const events = confirmedEvent.ends >= permDate.format(new Date()) ? [confirmedEvent, ...draft.events] : draft.events;
     track.innerHTML = events.map(event => '<li>' + eventCard(event) + '</li>').join('');
-    setupCarousel(track, document.querySelector('[data-events-previous]'), document.querySelector('[data-events-next]'));
   }
 
   function setupLifeTabs() {
@@ -248,7 +230,6 @@
   }
 
   renderMainContent();
-  setupCarousel(get('admissions-facts-track'), document.querySelector('[data-facts-previous]'), document.querySelector('[data-facts-next]'));
   setupEvents();
   setupLifeTabs();
   get('calendar-year').textContent = calendar.year;

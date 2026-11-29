@@ -10,13 +10,14 @@
   <link rel="stylesheet" href="assets/css/main.css">
   <link rel="stylesheet" href="assets/css/local.css">
   <link rel="stylesheet" href="assets/css/admissions.css">
-  <link rel="stylesheet" href="assets/css/admissions-page.css?v=2">
+  <link rel="stylesheet" href="assets/css/program.css">
+  <link rel="stylesheet" href="assets/css/admissions-page.css?v=3">
   <script src="assets/js/main.js" defer></script>
   <script src="assets/js/admissions-data.js" defer></script>
   <script src="assets/js/admissions-core.js" defer></script>
   <script src="assets/js/admissions.js" defer></script>
   <script src="assets/js/admissions-prototype-data.js" defer></script>
-  <script src="assets/js/admissions-page.js?v=2" defer></script>
+  <script src="assets/js/admissions-page.js?v=3" defer></script>
   <script src="assets/js/admissions-carousel.js" defer></script>
 </head>
 <body>
@@ -1044,48 +1045,12 @@
     <ol class="admissions-steps">
       <li><h3>Выбери специальность и проверь экзамены</h3><p>Сравни направления, минимальные баллы по каждому предмету и проходные баллы прошлых лет.</p><a href="#programs">Подобрать специальность</a></li>
       <li><h3>Подай документы</h3><p>Подготовь документы и выбери способ подачи. Отметь в заявлении специальности и расставь их по приоритету.</p><a href="#ways-to-apply" data-entry-dialog>Выбрать способ подачи</a></li>
-      <li><h3>Проверь условия зачисления</h3><p>Следи за конкурсными списками. Для бюджета проверь срок подачи согласия, для контракта — срок заключения договора.</p><a href="https://abiturient.psu.ru/">Открыть личный кабинет</a> <a href="https://psu.ru/postuplenie/">Конкурсные списки</a></li>
+      <li><h3>Проверь условия зачисления</h3><p>Следи за конкурсными списками. Для бюджета проверь срок подачи согласия, для контракта — срок заключения договора.</p><a href="https://psu.ru/postuplenie/">Конкурсные списки</a></li>
     </ol>
-    <div class="admissions-apply-accordions">
-      <details class="admissions-disclosure" id="calendar">
-        <summary id="calendar-title">Календарь абитуриента</summary>
-        <div class="admissions-disclosure-body admissions-calendar">
-          <div class="calendar-heading">
-            <h3 class="entry-subheading">Сроки приёма <span id="calendar-year"></span></h3>
-            <fieldset class="calendar-switch">
-              <legend class="visually-hidden">Условия поступления</legend>
-              <label><input type="radio" name="admission-funding" value="budget" checked><span>Бюджет</span></label>
-              <label><input type="radio" name="admission-funding" value="contract"><span>Контракт</span></label>
-            </fieldset>
-          </div>
-          <p id="calendar-status" class="visually-hidden" role="status"></p>
-          <ul id="calendar-key-dates" class="calendar-dates"></ul>
-          <details id="calendar-other" class="entry-details">
-            <summary>Все сроки</summary>
-            <ul id="calendar-other-dates" class="calendar-dates"></ul>
-          </details>
-        </div>
-      </details>
-      <details class="admissions-disclosure">
-        <summary id="benefits-title">Дополнительные баллы</summary>
-        <div class="admissions-disclosure-body entry-grid entry-grid-three">
-          <article class="entry-card">
-            <h4>«Юные таланты»</h4>
-            <p>Выбери предмет и попробуй решить задания олимпиады. Ближайший пример — история.</p>
-            <dl class="entry-facts"><div><dt>Классы</dt><dd>10–11-е, история</dd></div><div><dt>Сроки</dt><dd>5 декабря 2026 — отборочный этап, 12 декабря 2026 — заключительный</dd></div><div><dt>Как учитывается результат</dt><dd>Диплом учитывается по правилам приёма соответствующего года и зависит от предмета олимпиады.</dd></div></dl>
-            <a href="https://olymp.psu.ru/">Зарегистрироваться</a>
-            <a href="https://olymp.psu.ru/news/otkryta-registratsiya-na-olimpiadu-po-istorii">Условия по истории на 2026 год</a>
-          </article>
-          <article class="entry-card" id="open-university-card"></article>
-          <article class="entry-card">
-            <h4>За что начисляют дополнительные баллы</h4>
-            <p>Проверь, какие твои достижения можно учесть при поступлении.</p>
-            <dl class="entry-facts"><div><dt>Классы</dt><dd>Выпускники 11-го класса и поступающие после СПО</dd></div><div><dt>Сроки</dt><dd>Подготовь подтверждения вместе с документами на поступление.</dd></div><div><dt>Как учитывается результат</dt><dd>К конкурсной сумме прибавят баллы за достижения из правил приёма.</dd></div></dl>
-            <a href="https://olymp.psu.ru/assets/user-doc/informatics/pravila-priema_bkl-2026.pdf">Достижения по правилам 2026 года</a>
-          </article>
-        </div>
-      </details>
-    </div>
+    <div class="admission-more">
+    <details class="admission-accordion"><summary><span>Календарь абитуриента</span></summary><div class="admission-accordion-body"><ol class="admission-calendar"><li><strong>До 1 февраля включительно</strong><p>Подача заявления на выбор предметов ЕГЭ в школе.</p></li><li><strong>До 20 июня</strong><p>Подготовка сканов паспорта, СНИЛС, аттестата и документов об индивидуальных достижениях.</p></li><li><strong>20 июня — 25 июля</strong><p>Подача заявления через Госуслуги, по почте или лично в приёмной комиссии (ул. Букирева, 15).</p></li><li><strong>27 июля</strong><p>Публикация конкурсных списков на сайте ПГНИУ.</p></li><li><strong>До 3 августа</strong><p>Подача оригинала аттестата / отметки на Госуслугах.</p></li><li><strong>4–9 августа</strong><p>Приказы о зачислении на основном этапе.</p></li></ol></div></details>
+    <details class="admission-accordion"><summary><span>Как получить дополнительные баллы</span></summary><div class="admission-accordion-body"><table class="admission-achievements"><caption class="program-visually-hidden">Индивидуальные достижения и дополнительные баллы</caption><thead><tr><th scope="col">Индивидуальное достижение</th><th scope="col">Что учитывается по Правилам приёма ПГНИУ</th><th scope="col">Баллы</th><th scope="col">Необходимый документ</th></tr></thead><tbody><tr><th scope="row">Учёба с отличием</th><td data-label="Что учитывается по Правилам приёма ПГНИУ">Аттестат о среднем общем образовании с отличием или диплом СПО с отличием</td><td data-label="Баллы"><span class="achievement-points">+1 балл</span></td><td data-label="Необходимый документ">Скан аттестата с отличием или диплома СПО с приложением</td></tr><tr><th scope="row">Олимпиады ПГНИУ</th><td data-label="Что учитывается по Правилам приёма ПГНИУ">Многопредметная олимпиада «Юные таланты» или «Открытый университет» (по профилю)</td><td data-label="Баллы"><span class="achievement-points">+10 (победитель)</span><span class="achievement-points">+5 (призёр)</span><span class="achievement-points">+2 (финалист)</span></td><td data-label="Необходимый документ">Диплом победителя / призёра или сертификат участника заключительного этапа</td></tr><tr><th scope="row">Всероссийская олимпиада (ВсОШ)</th><td data-label="Что учитывается по Правилам приёма ПГНИУ">Заключительный или региональный этап ВсОШ (если не используется право БВИ)</td><td data-label="Баллы"><span class="achievement-points">+10 (закл. этап)</span><span class="achievement-points">+3–7 (рег. этап)</span></td><td data-label="Необходимый документ">Диплом установленного образца</td></tr><tr><th scope="row">Знак отличия ГТО</th><td data-label="Что учитывается по Правилам приёма ПГНИУ">Золотой знак отличия ГТО, полученный в текущей возрастной ступени</td><td data-label="Баллы"><span class="achievement-points">+1 балл</span></td><td data-label="Необходимый документ">Удостоверение о награждении знаком ГТО или выписка из приказа Минспорта</td></tr><tr><th scope="row">Военная служба и СВО</th><td data-label="Что учитывается по Правилам приёма ПГНИУ">Прохождение военной службы по призыву/контракту, мобилизации или в добровольческих формированиях</td><td data-label="Баллы"><span class="achievement-points">+1 балл</span></td><td data-label="Необходимый документ">Военный билет или справка установленного образца</td></tr><tr><th scope="row">Профориентация заказчика</th><td data-label="Что учитывается по Правилам приёма ПГНИУ">Участие в мероприятиях заказчика целевого обучения (только при поступлении по целевой квоте)</td><td data-label="Баллы"><span class="achievement-points">+5 баллов(сверх 10 общих)</span></td><td data-label="Необходимый документ">Справка или сертификат от предприятия-заказчика</td></tr></tbody></table></div></details>
+  </div>
     <div class="admissions-doc-shortcuts">
       <h3>Документы и условия приёма</h3>
       <div class="admissions-link-list">
@@ -1098,7 +1063,12 @@
 
   <section class="admissions-career" aria-labelledby="career-title">
     <div class="container entry-section">
-      <h2 class="entry-heading" id="career-title">Твоя успешная карьера</h2>
+      <h2 class="entry-heading" id="career-title">Твоя успешная карьера<br>начинается в Пермском университете</h2>
+      <div class="admissions-career-intro">
+        <p>Пермский университет входит в число лидеров рейтингов <a href="https://students.superjob.ru/reiting-vuzov/">SuperJob*</a> по зарплатам молодых специалистов.</p>
+        <p>Выпускники химического факультета заняли 12-е место в стране, экономического — 14-е, а IT-специалисты вошли в топ-20.</p>
+        <p>Университет также входит в топ-10 юридических вузов России по уровню зарплат выпускников.</p>
+      </div>
       <div class="entry-grid entry-grid-three" id="graduate-cards"></div>
       <section class="entry-subsection" aria-labelledby="partners-title">
         <h3 class="entry-subheading" id="partners-title">Партнёры ПГНИУ</h3>
@@ -1108,14 +1078,14 @@
   </section>
 
   <section class="container entry-section" id="events" aria-labelledby="events-title">
-    <h2 class="entry-heading" id="events-title">Знакомимся с Пермским университетом</h2>
-    <div class="admissions-events-slider">
+    <div class="admissions-events-heading">
+      <h2 class="entry-heading" id="events-title">Знакомимся<br>с Пермским университетом</h2>
       <div class="admissions-slider-controls" aria-label="Управление слайдером">
         <button type="button" data-events-previous data-carousel-step="-1" aria-label="Предыдущие мероприятия" aria-controls="admissions-events-track" disabled>←</button>
         <button type="button" data-events-next data-carousel-step="1" aria-label="Следующие мероприятия" aria-controls="admissions-events-track" disabled>→</button>
       </div>
-      <ul class="admissions-events-track" id="admissions-events-track" data-admissions-carousel tabindex="0" aria-label="Мероприятия Пермского университета"></ul>
     </div>
+      <ul class="admissions-events-track" id="admissions-events-track" data-admissions-carousel tabindex="0" aria-label="Мероприятия Пермского университета"></ul>
   </section>
 
   <section class="admissions-life" id="student-life" aria-labelledby="student-life-title">
@@ -1146,11 +1116,14 @@
 
   <section class="container entry-section" id="faq" aria-labelledby="faq-title">
     <h2 class="entry-heading" id="faq-title">Частые вопросы</h2>
-    <div class="admissions-faq">
-      <details class="entry-details"><summary>Чем минимальный балл отличается от проходного?</summary><p>Минимальный балл — порог по отдельному экзамену. Проходной — результат последнего зачисленного по конкретному конкурсу. В карточке указано, за какой год показан результат.</p></details>
-      <details class="entry-details"><summary>Где посмотреть, какие ЕГЭ нужно сдавать?</summary><p>Найди специальность через форму. В её карточке указаны обязательные предметы, варианты на выбор и минимальные баллы.</p></details>
-      <details class="entry-details"><summary>Можно ли подать на бюджет и контракт?</summary><p>Открой «Как поступить» и сравни сроки и условия двух вариантов. Условия участия в конкурсах указаны в правилах приёма на соответствующий год.</p></details>
-      <details class="entry-details"><summary>Где смотреть статус заявления?</summary><p>Начни с личного кабинета сервиса, через который подавал заявление. Ссылку на конкурсные списки ищи в разделе «Как поступить».</p></details>
+    <div class="program-faq">
+      <details class="program-faq-item" name="program-faq" open><summary>Чем минимальный балл отличается от проходного?<span aria-hidden="true"></span></summary><div class="program-faq-answer"><p>Минимальный балл — порог по отдельному экзамену. Проходной — результат последнего зачисленного по конкретному конкурсу. В карточке указано, за какой год показан результат.</p></div></details>
+      <details class="program-faq-item" name="program-faq"><summary>Где посмотреть, какие ЕГЭ нужно сдавать?<span aria-hidden="true"></span></summary><div class="program-faq-answer"><p>Найди специальность через форму. В её карточке указаны обязательные предметы, варианты на выбор и минимальные баллы.</p></div></details>
+      <details class="program-faq-item" name="program-faq"><summary>Можно ли подать на бюджет и контракт?<span aria-hidden="true"></span></summary><div class="program-faq-answer"><p>Открой «Как поступить» и сравни сроки и условия двух вариантов. Условия участия в конкурсах указаны в правилах приёма на соответствующий год.</p></div></details>
+      <details class="program-faq-item" name="program-faq"><summary>Где смотреть статус заявления?<span aria-hidden="true"></span></summary><div class="program-faq-answer"><p>Начни с личного кабинета сервиса, через который подавал заявление. Ссылку на конкурсные списки ищи в разделе «Как поступить».</p></div></details>
+      <details class="program-faq-item" name="program-faq"><summary>Как найти заказчика целевого обучения?<span aria-hidden="true"></span></summary><div class="program-faq-answer"><p>Предложения заказчиков можно найти на платформе «Работа в России». Условия обучения и обязательства по трудоустройству закрепляются в целевом договоре.</p></div></details>
+      <details class="program-faq-item" name="program-faq"><summary>Какие есть способы оплаты обучения?<span aria-hidden="true"></span></summary><div class="program-faq-answer"><p>Обучение можно оплатить средствами материнского капитала или оформить образовательный кредит с государственной поддержкой.</p></div></details>
+      <details class="program-faq-item" name="program-faq"><summary>Предоставляется ли общежитие иногородним?<span aria-hidden="true"></span></summary><div class="program-faq-answer"><p>Для иногородних студентов предусмотрено предоставление мест в общежитиях. Порядок заселения можно уточнить в приёмной комиссии.</p></div></details>
     </div>
   </section>
 

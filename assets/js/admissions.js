@@ -74,7 +74,7 @@
     query.value = program.title;
     $('#clear-query').hidden = false;
     closeSuggestions();
-    render();
+    showResults();
   }
   function highlightChoice(index) {
     activeChoice = index;
@@ -182,7 +182,7 @@
       panels[i].hidden = i !== index;
     });
     closeSuggestions();
-    if (renderResults) showResults();
+    if (renderResults) render();
   }
   function reset() {
     form.reset();
@@ -190,7 +190,7 @@
     query.value = '';
     closeSuggestions();
     $('#query-hint').textContent = 'Можно искать по названию, направлению или коду.';
-    showResults();
+    render();
   }
   async function init() {
     try {
@@ -202,7 +202,6 @@
       }
       if (!data?.programs?.length || !data?.offers?.length || data.schemaVersion !== 2) throw new Error('Unsupported catalog');
       subjectNames = Object.fromEntries(data.catalogs.subjects.map(subject => [subject.id, subject.label]));
-      $('#catalog-info').textContent = `${data.programs.length} ${plural(data.programs.length, 'программа', 'программы', 'программ')} · Бакалавриат и специалитет`;
       $('#subject-options').innerHTML = data.catalogs.subjects.map(subject => {
         const required = data.form.requiredSubjectIds.includes(subject.id);
         return `<label class="subject-option"><input type="checkbox" name="subject" value="${escape(subject.id)}" ${required ? 'checked disabled' : ''}><span>${escape(subject.label)}</span></label>`;
@@ -230,11 +229,15 @@
       tabs[next].focus();
     });
   });
-  form.addEventListener('change', () => { if (data) showResults(); });
+  form.addEventListener('change', event => {
+    if (!data || event.target === query) return;
+    if (event.target.matches('input:checked:is([name="subject"], [name="faculty"])')) showResults();
+    else render();
+  });
   form.addEventListener('submit', event => {
     event.preventDefault();
     if (!data) return;
-    showResults();
+    render();
     if (state.mode === 'exams' && remainingSubjects(getFilters())) {
       subjectHint.classList.add('is-error');
       subjectHint.textContent = 'Для подбора по ЕГЭ выбери минимум два предмета помимо русского языка.';
@@ -242,9 +245,16 @@
       return;
     }
     closeSuggestions();
+    if (resultsPanel.hidden) return;
     $('.catalog-heading').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
   });
-  query.addEventListener('input', () => { if (data) { state.programId = null; openSuggestions(); showResults(); } });
+  query.addEventListener('input', () => {
+    if (!data) return;
+    state.programId = null;
+    openSuggestions();
+    if (query.value.trim()) showResults();
+    else render();
+  });
   query.addEventListener('focus', () => { if (data) openSuggestions(); });
   query.addEventListener('keydown', event => {
     if (!data) return;

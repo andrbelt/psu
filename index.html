@@ -134,384 +134,762 @@
     </symbol>
 </svg>
 <div id="app">
-<header class="header header_fixed-static" data-header="" data-noscroll-target-scrollbar-width-adjustment="" style="--noscroll-target-padding-right: 0px;">
-            <div class="header__container container">
-                <div class="header__top">
-                    <a href="https://psu.ru/" class="header__logo text-link" aria-label="Пермский университет — главная">
-                        <svg width="200" height="50">
-                            <use href="#logo-header"></use>
-                        </svg>
-                    </a>
-                    <div class="header__nav-top">
-						<a class="header__nav-top-link text-link text-link_black" href="https://psu.ru/about/">Об университете</a>
-								<a class="header__nav-top-link text-link text-link_black" href="https://psu.ru/for-applicants/">Поступление</a>
-								<a class="header__nav-top-link text-link text-link_black" href="https://psu.ru/news/">Медиа-центр</a>
-								<a class="header__nav-top-link text-link text-link_black" href="https://psu.ru/fakultety/">Факультеты</a>
-								<a class="header__nav-top-link text-link text-link_black" href="https://psu.ru/rectorate/">Ректорат</a>
-			</div>                    <div class="header__btns">
-                        <a style="display: none" class="header__btns-item header__btns-item_lang btn btn_transparent" href="#">EN</a>
-                        <a class="header__btns-item header__btns-item_tel btn btn_transparent" href="tel:+73422396435">
-                            <svg width="32" height="32">
-                                <use href="#tel"></use>
-                            </svg>
-                        </a>
-                        <a class="header__btns-item header__btns-item_eye btn btn_transparent" title="Версия для слабовидящих" href="https://psu.ru/programms/?special=Y">
-                            <svg width="32" height="32">
-                                <use href="#eye"></use>
-                            </svg>
-                        </a>
-                        <a class="header__btns-item header__btns-item_search btn btn_transparent" href="#" data-toggle-search="" role="button" aria-label="Открыть поиск" aria-controls="site-search" aria-expanded="false">
-                            <svg width="32" height="32">
-                                <use href="#search"></use>
-                            </svg>
-                        </a>
-
-                        <button type="button" class="header__btns-item header__burger btn btn_transparent" id="burgerBtn" data-toggle-menu="" aria-label="Открыть меню" aria-controls="site-menu" aria-expanded="false">
-                            <div class="bar"></div>
-                            <div class="bar"></div>
-                            <div class="bar"></div>
-                        </button>
-                    </div>
-                </div>
-            </div>
-            <div class="header__search" data-search-menu="" id="site-search" inert>
-                <div class="header__container container">
-                    <div class="search__content search__content_menu">
-                        <form name="search" class="search__form" action="https://psu.ru/search/" method="get">
-                            <div class="search__fields">
-                                <div class="filter__form-item search__field search__field_search field">
-                                    <label class="search__type-label search__type-label_hidden subtitle-h2" for="s-1">Поиск</label>
-                                    <input class="search__field-input search__field-input_search field__input field__input_white" placeholder="Введи запрос" type="search" id="s-1" name="q" value="">
-                                </div>
-
-                                <div class="filter__form-item search__field search__field_menu field">
-                                    <select class="search-scope" name="section" aria-label="Раздел поиска"><option value="">Везде</option><option value="25">Новости</option><option value="26">Факультеты</option><option value="27">События</option><option value="28">Наш факультет/кафедра/программа</option><option value="29">Образовательные программы</option><option value="30">Сотрудники/Преподаватели</option><option value="31">FAQ</option><option value="32">Результаты форм</option><option value="36">Документы</option><option value="37">Кафедры</option><option value="38">Поступление</option><option value="39">Факты в цифрах</option><option value="40">История</option><option value="41">Удивительные люди</option><option value="42">Подразделения</option><option value="43">Лаборатории</option><option value="44">Ссылки "Стань частью ПГНИУ"</option><option value="45">Научные лаборатории</option><option value="46">Партнеры</option><option value="47">Публикации/Конкурсы</option><option value="48">Проекты</option><option value="49">Проекты и исследования</option><option value="50">Научные школы</option><option value="51">Приоритеты в науке</option><option value="52">Причины учиться в ПГНИУ</option><option value="53">Аккордеоны</option><option value="54">Наши благотворители</option><option value="55">Платные образовательные программы</option></select>
-                                </div>
-                            </div>
-                        </form>
-                    </div>
-                    <div class="search__queries-title">
-                        <span class="subtitle-h1 uppercase">Популярные запросы</span>
-                    </div>
-                    <div class="search__queries-items">
-                        <div class="search__queries-col-1">
-                                                            <div class="search__queries-item">
-                                    <a href="https://psu.ru/search/?q=%D0%9E%D0%B1+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82%D0%B5" class="text-link_white">
-                                        <span class="subtitle-h4">Об университете</span>
-                                    </a>
-                                </div>
-                                                            <div class="search__queries-item">
-                                    <a href="https://psu.ru/search/?q=%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B+%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" class="text-link_white">
-                                        <span class="subtitle-h4">Программы обучения</span>
-                                    </a>
-                                </div>
-                                                            <div class="search__queries-item">
-                                    <a href="https://psu.ru/search/?q=%D0%9F%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5+%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B8" class="text-link_white">
-                                        <span class="subtitle-h4">Получение справки</span>
-                                    </a>
-                                </div>
-                                                            <div class="search__queries-item">
-                                    <a href="https://psu.ru/search/?q=%D0%9F%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5" class="text-link_white">
-                                        <span class="subtitle-h4">Поступление</span>
-                                    </a>
-                                </div>
-                                                    </div>
-                        <div class="search__queries-col-2">
-                                                            <div class="search__queries-item">
-                                    <a href="https://psu.ru/search/?q=%D0%9A%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D1%8B" class="text-link_white">
-                                        <span class="subtitle-h4">Контакты</span>
-                                    </a>
-                                </div>
-                                                            <div class="search__queries-item">
-                                    <a href="https://psu.ru/search/?q=%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4+%D0%B8%D0%B7+%D0%B4%D1%80%D1%83%D0%B3%D0%BE%D0%B3%D0%BE+%D0%B2%D1%83%D0%B7%D0%B0" class="text-link_white">
-                                        <span class="subtitle-h4">Перевод из другого вуза</span>
-                                    </a>
-                                </div>
-                                                            <div class="search__queries-item">
-                                    <a href="https://psu.ru/search/?q=%D0%98%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5+%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D0%B9+%D0%BF%D1%80%D0%B8%D1%91%D0%BC%D0%B0" class="text-link_white">
-                                        <span class="subtitle-h4">Изменение условий приёма</span>
-                                    </a>
-                                </div>
-                                                    </div>
-                    </div>
-
-                </div>
-            </div>
-            <div class="header__mobile" data-mobile-menu="" id="site-menu" inert>
-                <div class="header__container container">
-                    <nav class="header__nav" data-show-hover-container="">
-                        <ul class="header__nav-items header__nav-items_left" data-main-list="">
-                            <li class="header__nav-item active" data-main-id="0">
-                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1 title-accent" href="https://psu.ru/about/">Об
-                                        университете</a>
-                                    <button type="button" class="header__nav-link-btn btn">
-                                        <svg width="48" height="48">
-                                            <use href="#arrow"></use>
-                                        </svg>
-                                    </button>
-                                </div>
-                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="0">
-                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/antiterror/">Антитеррор</a></li>
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="header__nav-item" data-main-id="1">
-                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/fakultety/">Факультеты</a>
-                                    <button type="button" class="header__nav-link-btn btn">
-                                        <svg width="48" height="48">
-                                            <use href="#arrow"></use>
-                                        </svg>
-                                    </button>
-                                </div>
-                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="1">
-                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/biologicheskiy-fakultet/">Биологический факультет</a>
-                                        </li>
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/geograficheskiy-fakultet/">Географический факультет</a>
-                                        </li>
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/geologicheskiy-fakultet/">Геологический факультет</a>
-                                        </li>
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/institut-kompyuternykh-nauk-i-tekhnologiy/">Институт компьютерных наук и&nbsp;технологий</a>
-                                        </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/istoriko-politologicheskiy-fakultet/">Историко-политологический факультет</a>
-                                        </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/fakultet-filologii-i-kommunikatsii/">Факультет филологии и&nbsp;коммуникации</a>
-                                        </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/fiziko-matematicheskiy-institut/">Физико-математический институт</a>
-                                        </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/filosofsko-sotsiologicheskiy-fakultet/">Философско-социологический факультет</a>
-                                        </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/khimicheskiy-fakultet/">Химический факультет</a>
-                                        </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/ekonomicheskiy-fakultet/">Экономический факультет</a>
-                                        </li>
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/yuridicheskiy-fakultet/">Юридический факультет</a>
-                                        </li>
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="header__nav-item" data-main-id="2">
-                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/divisions/">Подразделения</a>
-                                    <button type="button" class="header__nav-link-btn btn">
-                                        <svg width="48" height="48">
-                                            <use href="#arrow"></use>
-                                        </svg>
-                                    </button>
-                                </div>
-                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="2">
-                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="header__nav-item" data-main-id="3">
-                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/about/reasons/">10
-                                        причин учиться в ПГНИУ</a>
-                                    <button type="button" class="header__nav-link-btn btn">
-                                        <svg width="48" height="48">
-                                            <use href="#arrow"></use>
-                                        </svg>
-                                    </button>
-                                </div>
-                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="3">
-                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="header__nav-item" data-main-id="4">
-                                <div class="header__nav-item-box">
-                                    <a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/for-applicants/">Поступление</a>
-                                    <button type="button" class="header__nav-link-btn btn">
-                                        <svg width="48" height="48">
-                                            <use href="#arrow"></use>
-                                        </svg>
-                                    </button>
-                                </div>
-                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="4">
-                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/programms/">Направления и&nbsp;специальностей </a>
-                                        </li>
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/postuplenie/srednee-professionalnoe-obrazovanie/">Поступление в&nbsp;колледж</a>
-                                        </li>
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/postuplenie/srednee-obshchee-obrazovanie/">Поступление в&nbsp;Лицей</a>
-                                        </li>
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/postuplenie/itogi-priema/">Итоги приёма 2025</a>
-                                        </li>
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="header__nav-item" data-main-id="11">
-                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/for-applicants/olymp/">Олимпиада «Юные таланты»</a>
-                                    <button type="button" class="header__nav-link-btn btn">
-                                        <svg width="48" height="48">
-                                            <use href="#arrow"></use>
-                                        </svg>
-                                    </button>
-                                </div>
-                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="11">
-                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="header__nav-item" data-main-id="5">
-                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/programms/">Образовательные
-                                        программы</a>
-                                    <button type="button" class="header__nav-link-btn btn">
-                                        <svg width="48" height="48">
-                                            <use href="#arrow"></use>
-                                        </svg>
-                                    </button>
-                                </div>
-                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="5">
-                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="header__nav-item" data-main-id="6">
-                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/science/">Наука</a>
-                                    <button type="button" class="header__nav-link-btn btn">
-                                        <svg width="48" height="48">
-                                            <use href="#arrow"></use>
-                                        </svg>
-                                    </button>
-                                </div>
-                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="6">
-                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/science/industrialnim-partneram/index.php">Возможности для индустриальных партнёров</a></li>
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="header__nav-item" data-main-id="7">
-                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/sveden/">Сведения
-                                        об образовательной организации</a>
-                                    <button type="button" class="header__nav-link-btn btn">
-                                        <svg width="48" height="48">
-                                            <use href="#arrow"></use>
-                                        </svg>
-                                    </button>
-                                </div>
-                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="7">
-                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="header__nav-item" data-main-id="8">
-                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/university-life/">Университетская жизнь</a>
-                                    <button type="button" class="header__nav-link-btn btn">
-                                        <svg width="48" height="48">
-                                            <use href="#arrow"></use>
-                                        </svg>
-                                    </button>
-                                </div>
-                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="8">
-                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/extracurricular-activities/">Внеучебная работа</a></li>
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/youth-policy/">Молодёжная политика</a></li>
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/creative-associations/">Творческие объединения</a></li>
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/interest-clubs/">Клубы по интересам</a></li>
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/sport-club/">Спортивный клуб «УНИВЕР»</a></li>
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/traditions/">Традиции университета</a></li>
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/informatsiya-ob-obshchezhitiyakh/">Об общежитиях</a></li>
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/mery-podderzhki-studencheskikh-semey/">Меры поддержки студенческих семей</a></li>
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/profsoyuz-studentov/">Профсоюзная организация студентов ПГНИУ</a></li>
-                                    </ul>
-                                </div>
-                            </li><li class="header__nav-item" data-main-id="9">
-                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/suggest-news/">Предложить новость</a>
-                                    <button type="button" class="header__nav-link-btn btn">
-                                        <svg width="48" height="48">
-                                            <use href="#arrow"></use>
-                                        </svg>
-                                    </button>
-                                </div>
-                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="9">
-                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="header__nav-item" data-main-id="10">
-                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/publications/">Публикации в СМИ</a>
-                                    <button type="button" class="header__nav-link-btn btn">
-                                        <svg width="48" height="48">
-                                            <use href="#arrow"></use>
-                                        </svg>
-                                    </button>
-                                </div>
-                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="10">
-                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
-                                    </ul>
-                                </div>
-                            </li>
-                        </ul>
-                        <div class="header__nav-content header__nav-content_right">
-                            <ul class="header__nav-list-two header__nav-list-two_pk active" data-subordinate-item-pk="" data-id="0" style="display: block;">
-                                
-                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/antiterror/">Антитеррор</a></li>
-                            </ul>
-                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="1" style="display: none;">
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/biologicheskiy-fakultet/">Биологический факультет</a>
-                                </li>
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/geograficheskiy-fakultet/">Географический факультет</a>
-                                </li>
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/geologicheskiy-fakultet/">Геологический факультет</a>
-                                </li>
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/institut-kompyuternykh-nauk-i-tekhnologiy/">Институт компьютерных наук и&nbsp;технологий</a>
-                                </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/istoriko-politologicheskiy-fakultet/">Историко-политологический факультет</a>
-                                </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/fakultet-filologii-i-kommunikatsii/">Факультет филологии и&nbsp;коммуникации</a>
-                                </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/fiziko-matematicheskiy-institut/">Физико-математический институт</a>
-                                </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/filosofsko-sotsiologicheskiy-fakultet/">Философско-социологический факультет</a>
-                                </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/khimicheskiy-fakultet/">Химический факультет</a>
-                                </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/ekonomicheskiy-fakultet/">Экономический факультет</a>
-                                </li>
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/yuridicheskiy-fakultet/">Юридический факультет</a>
-                                </li>
-                            </ul>
-                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="2" style="display: none;">
-                                
-                            </ul>
-                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="3" style="display: none;">
-                                
-                            </ul>
-                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="4" style="display: none;">
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/programms/">Направления и специальностей </a>
-                                </li>
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/postuplenie/srednee-professionalnoe-obrazovanie/">Поступление в колледж</a>
-                                </li>
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/postuplenie/srednee-obshchee-obrazovanie/">Поступление в Лицей</a>
-                                </li>
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/postuplenie/itogi-priema/">Итоги приёма 2025</a>
-                                </li>
-                            </ul>
-                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="11" style="display: none;">
-                            </ul>
-                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="5" style="display: none;">
-                                
-                            </ul>
-                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="6" style="display: none;">
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/science/research-directions/">Научные направления</a></li>
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/science/dissertation-councils/">Диссертационные советы</a></li>
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/science/laureates/index.php">Лауреаты премии по науке</a></li>
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/science/industrialnim-partneram/index.php">Возможности для индустриальных партнёров</a></li>
-                                
-                            </ul>
-                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="7" style="display: none;">
-                                
-                            </ul>
-                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="8" style="display: none">
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/extracurricular-activities/">Внеучебная работа</a></li>
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/youth-policy/">Молодёжная политика</a></li>
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/creative-associations/">Творческие объединения</a></li>
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/interest-clubs/">Клубы по интересам</a></li>
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/sport-club/">Спортивный клуб «УНИВЕР»</a></li>
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/traditions/">Традиции университета</a></li>
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/informatsiya-ob-obshchezhitiyakh/">Об общежитиях</a></li>
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/mery-podderzhki-studencheskikh-semey/">Меры поддержки студенческих семей</a></li>
-                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/profsoyuz-studentov/">Профсоюзная организация студентов ПГНИУ</a></li>
-                            </ul>
-                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="9" style="display: none;">
-                                
-                            </ul>
-                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="10" style="display: none;">
-                                
-                            </ul>
-                        </div>
-                    </nav>
-                </div>
-            </div>
+<header class="header header_fixed-static" data-header="" data-noscroll-target-scrollbar-width-adjustment="" style="--noscroll-target-padding-right: 0px;">
+
+            <div class="header__container container">
+
+                <div class="header__top">
+
+                    <a href="https://psu.ru/" class="header__logo text-link" aria-label="Пермский университет — главная">
+
+                        <svg width="200" height="50">
+
+                            <use href="#logo-header"></use>
+
+                        </svg>
+
+                    </a>
+
+                    <div class="header__nav-top">
+
+						<a class="header__nav-top-link text-link text-link_black" href="https://psu.ru/about/">Об университете</a>
+
+								<a class="header__nav-top-link text-link text-link_black" href="https://psu.ru/for-applicants/">Поступление</a>
+
+								<a class="header__nav-top-link text-link text-link_black" href="https://psu.ru/news/">Медиа-центр</a>
+
+								<a class="header__nav-top-link text-link text-link_black" href="https://psu.ru/fakultety/">Факультеты</a>
+
+								<a class="header__nav-top-link text-link text-link_black" href="https://psu.ru/rectorate/">Ректорат</a>
+
+			</div>                    <div class="header__btns">
+
+                        <a style="display: none" class="header__btns-item header__btns-item_lang btn btn_transparent" href="#">EN</a>
+
+                        <a class="header__btns-item header__btns-item_tel btn btn_transparent" href="tel:+73422396435">
+
+                            <svg width="32" height="32">
+
+                                <use href="#tel"></use>
+
+                            </svg>
+
+                        </a>
+
+                        <a class="header__btns-item header__btns-item_eye btn btn_transparent" title="Версия для слабовидящих" href="https://psu.ru/programms/?special=Y">
+
+                            <svg width="32" height="32">
+
+                                <use href="#eye"></use>
+
+                            </svg>
+
+                        </a>
+
+                        <a class="header__btns-item header__btns-item_search btn btn_transparent" href="#" data-toggle-search="" role="button" aria-label="Открыть поиск" aria-controls="site-search" aria-expanded="false">
+
+                            <svg width="32" height="32">
+
+                                <use href="#search"></use>
+
+                            </svg>
+
+                        </a>
+
+
+
+                        <button type="button" class="header__btns-item header__burger btn btn_transparent" id="burgerBtn" data-toggle-menu="" aria-label="Открыть меню" aria-controls="site-menu" aria-expanded="false">
+
+                            <div class="bar"></div>
+
+                            <div class="bar"></div>
+
+                            <div class="bar"></div>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="header__search" data-search-menu="" id="site-search" inert>
+
+                <div class="header__container container">
+
+                    <div class="search__content search__content_menu">
+
+                        <form name="search" class="search__form" action="https://psu.ru/search/" method="get">
+
+                            <div class="search__fields">
+
+                                <div class="filter__form-item search__field search__field_search field">
+
+                                    <label class="search__type-label search__type-label_hidden subtitle-h2" for="s-1">Поиск</label>
+
+                                    <input class="search__field-input search__field-input_search field__input field__input_white" placeholder="Введи запрос" type="search" id="s-1" name="q" value="">
+
+                                </div>
+
+
+
+                                <div class="filter__form-item search__field search__field_menu field">
+
+                                    <select class="search-scope" name="section" aria-label="Раздел поиска"><option value="">Везде</option><option value="25">Новости</option><option value="26">Факультеты</option><option value="27">События</option><option value="28">Наш факультет/кафедра/программа</option><option value="29">Образовательные программы</option><option value="30">Сотрудники/Преподаватели</option><option value="31">FAQ</option><option value="32">Результаты форм</option><option value="36">Документы</option><option value="37">Кафедры</option><option value="38">Поступление</option><option value="39">Факты в цифрах</option><option value="40">История</option><option value="41">Удивительные люди</option><option value="42">Подразделения</option><option value="43">Лаборатории</option><option value="44">Ссылки "Стань частью ПГНИУ"</option><option value="45">Научные лаборатории</option><option value="46">Партнеры</option><option value="47">Публикации/Конкурсы</option><option value="48">Проекты</option><option value="49">Проекты и исследования</option><option value="50">Научные школы</option><option value="51">Приоритеты в науке</option><option value="52">Причины учиться в ПГНИУ</option><option value="53">Аккордеоны</option><option value="54">Наши благотворители</option><option value="55">Платные образовательные программы</option></select>
+
+                                </div>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                    <div class="search__queries-title">
+
+                        <span class="subtitle-h1 uppercase">Популярные запросы</span>
+
+                    </div>
+
+                    <div class="search__queries-items">
+
+                        <div class="search__queries-col-1">
+
+                                                            <div class="search__queries-item">
+
+                                    <a href="https://psu.ru/search/?q=%D0%9E%D0%B1+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82%D0%B5" class="text-link_white">
+
+                                        <span class="subtitle-h4">Об университете</span>
+
+                                    </a>
+
+                                </div>
+
+                                                            <div class="search__queries-item">
+
+                                    <a href="https://psu.ru/search/?q=%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B+%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" class="text-link_white">
+
+                                        <span class="subtitle-h4">Программы обучения</span>
+
+                                    </a>
+
+                                </div>
+
+                                                            <div class="search__queries-item">
+
+                                    <a href="https://psu.ru/search/?q=%D0%9F%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5+%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B8" class="text-link_white">
+
+                                        <span class="subtitle-h4">Получение справки</span>
+
+                                    </a>
+
+                                </div>
+
+                                                            <div class="search__queries-item">
+
+                                    <a href="https://psu.ru/search/?q=%D0%9F%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5" class="text-link_white">
+
+                                        <span class="subtitle-h4">Поступление</span>
+
+                                    </a>
+
+                                </div>
+
+                                                    </div>
+
+                        <div class="search__queries-col-2">
+
+                                                            <div class="search__queries-item">
+
+                                    <a href="https://psu.ru/search/?q=%D0%9A%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D1%8B" class="text-link_white">
+
+                                        <span class="subtitle-h4">Контакты</span>
+
+                                    </a>
+
+                                </div>
+
+                                                            <div class="search__queries-item">
+
+                                    <a href="https://psu.ru/search/?q=%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4+%D0%B8%D0%B7+%D0%B4%D1%80%D1%83%D0%B3%D0%BE%D0%B3%D0%BE+%D0%B2%D1%83%D0%B7%D0%B0" class="text-link_white">
+
+                                        <span class="subtitle-h4">Перевод из другого вуза</span>
+
+                                    </a>
+
+                                </div>
+
+                                                            <div class="search__queries-item">
+
+                                    <a href="https://psu.ru/search/?q=%D0%98%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5+%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D0%B9+%D0%BF%D1%80%D0%B8%D1%91%D0%BC%D0%B0" class="text-link_white">
+
+                                        <span class="subtitle-h4">Изменение условий приёма</span>
+
+                                    </a>
+
+                                </div>
+
+                                                    </div>
+
+                    </div>
+
+
+
+                </div>
+
+            </div>
+
+            <div class="header__mobile" data-mobile-menu="" id="site-menu" inert>
+
+                <div class="header__container container">
+
+                    <nav class="header__nav" data-show-hover-container="">
+
+                        <ul class="header__nav-items header__nav-items_left" data-main-list="">
+
+                            <li class="header__nav-item active" data-main-id="0">
+
+                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1 title-accent" href="https://psu.ru/about/">Об
+
+                                        университете</a>
+
+                                    <button type="button" class="header__nav-link-btn btn">
+
+                                        <svg width="48" height="48">
+
+                                            <use href="#arrow"></use>
+
+                                        </svg>
+
+                                    </button>
+
+                                </div>
+
+                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="0">
+
+                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/antiterror/">Антитеррор</a></li>
+
+                                    </ul>
+
+                                </div>
+
+                            </li>
+
+                            <li class="header__nav-item" data-main-id="1">
+
+                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/fakultety/">Факультеты</a>
+
+                                    <button type="button" class="header__nav-link-btn btn">
+
+                                        <svg width="48" height="48">
+
+                                            <use href="#arrow"></use>
+
+                                        </svg>
+
+                                    </button>
+
+                                </div>
+
+                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="1">
+
+                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/biologicheskiy-fakultet/">Биологический факультет</a>
+
+                                        </li>
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/geograficheskiy-fakultet/">Географический факультет</a>
+
+                                        </li>
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/geologicheskiy-fakultet/">Геологический факультет</a>
+
+                                        </li>
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/institut-kompyuternykh-nauk-i-tekhnologiy/">Институт компьютерных наук и&nbsp;технологий</a>
+
+                                        </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/istoriko-politologicheskiy-fakultet/">Историко-политологический факультет</a>
+
+                                        </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/fakultet-filologii-i-kommunikatsii/">Факультет филологии и&nbsp;коммуникации</a>
+
+                                        </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/fiziko-matematicheskiy-institut/">Физико-математический институт</a>
+
+                                        </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/filosofsko-sotsiologicheskiy-fakultet/">Философско-социологический факультет</a>
+
+                                        </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/khimicheskiy-fakultet/">Химический факультет</a>
+
+                                        </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/ekonomicheskiy-fakultet/">Экономический факультет</a>
+
+                                        </li>
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/yuridicheskiy-fakultet/">Юридический факультет</a>
+
+                                        </li>
+
+                                    </ul>
+
+                                </div>
+
+                            </li>
+
+                            <li class="header__nav-item" data-main-id="2">
+
+                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/divisions/">Подразделения</a>
+
+                                    <button type="button" class="header__nav-link-btn btn">
+
+                                        <svg width="48" height="48">
+
+                                            <use href="#arrow"></use>
+
+                                        </svg>
+
+                                    </button>
+
+                                </div>
+
+                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="2">
+
+                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
+
+                                    </ul>
+
+                                </div>
+
+                            </li>
+
+                            <li class="header__nav-item" data-main-id="3">
+
+                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/about/reasons/">10
+
+                                        причин учиться в ПГНИУ</a>
+
+                                    <button type="button" class="header__nav-link-btn btn">
+
+                                        <svg width="48" height="48">
+
+                                            <use href="#arrow"></use>
+
+                                        </svg>
+
+                                    </button>
+
+                                </div>
+
+                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="3">
+
+                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
+
+                                    </ul>
+
+                                </div>
+
+                            </li>
+
+                            <li class="header__nav-item" data-main-id="4">
+
+                                <div class="header__nav-item-box">
+
+                                    <a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/for-applicants/">Поступление</a>
+
+                                    <button type="button" class="header__nav-link-btn btn">
+
+                                        <svg width="48" height="48">
+
+                                            <use href="#arrow"></use>
+
+                                        </svg>
+
+                                    </button>
+
+                                </div>
+
+                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="4">
+
+                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/programms/">Направления и&nbsp;специальностей </a>
+
+                                        </li>
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/postuplenie/srednee-professionalnoe-obrazovanie/">Поступление в&nbsp;колледж</a>
+
+                                        </li>
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/postuplenie/srednee-obshchee-obrazovanie/">Поступление в&nbsp;Лицей</a>
+
+                                        </li>
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/postuplenie/itogi-priema/">Итоги приёма 2025</a>
+
+                                        </li>
+
+                                    </ul>
+
+                                </div>
+
+                            </li>
+
+                            <li class="header__nav-item" data-main-id="11">
+
+                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/for-applicants/olymp/">Олимпиада «Юные таланты»</a>
+
+                                    <button type="button" class="header__nav-link-btn btn">
+
+                                        <svg width="48" height="48">
+
+                                            <use href="#arrow"></use>
+
+                                        </svg>
+
+                                    </button>
+
+                                </div>
+
+                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="11">
+
+                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
+
+                                    </ul>
+
+                                </div>
+
+                            </li>
+
+                            <li class="header__nav-item" data-main-id="5">
+
+                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/programms/">Образовательные
+
+                                        программы</a>
+
+                                    <button type="button" class="header__nav-link-btn btn">
+
+                                        <svg width="48" height="48">
+
+                                            <use href="#arrow"></use>
+
+                                        </svg>
+
+                                    </button>
+
+                                </div>
+
+                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="5">
+
+                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
+
+                                    </ul>
+
+                                </div>
+
+                            </li>
+
+                            <li class="header__nav-item" data-main-id="6">
+
+                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/science/">Наука</a>
+
+                                    <button type="button" class="header__nav-link-btn btn">
+
+                                        <svg width="48" height="48">
+
+                                            <use href="#arrow"></use>
+
+                                        </svg>
+
+                                    </button>
+
+                                </div>
+
+                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="6">
+
+                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/science/industrialnim-partneram/index.php">Возможности для индустриальных партнёров</a></li>
+
+                                    </ul>
+
+                                </div>
+
+                            </li>
+
+                            <li class="header__nav-item" data-main-id="7">
+
+                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/sveden/">Сведения
+
+                                        об образовательной организации</a>
+
+                                    <button type="button" class="header__nav-link-btn btn">
+
+                                        <svg width="48" height="48">
+
+                                            <use href="#arrow"></use>
+
+                                        </svg>
+
+                                    </button>
+
+                                </div>
+
+                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="7">
+
+                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
+
+                                    </ul>
+
+                                </div>
+
+                            </li>
+
+                            <li class="header__nav-item" data-main-id="8">
+
+                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/university-life/">Университетская жизнь</a>
+
+                                    <button type="button" class="header__nav-link-btn btn">
+
+                                        <svg width="48" height="48">
+
+                                            <use href="#arrow"></use>
+
+                                        </svg>
+
+                                    </button>
+
+                                </div>
+
+                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="8">
+
+                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/extracurricular-activities/">Внеучебная работа</a></li>
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/youth-policy/">Молодёжная политика</a></li>
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/creative-associations/">Творческие объединения</a></li>
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/interest-clubs/">Клубы по интересам</a></li>
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/sport-club/">Спортивный клуб «УНИВЕР»</a></li>
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/traditions/">Традиции университета</a></li>
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/informatsiya-ob-obshchezhitiyakh/">Об общежитиях</a></li>
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/mery-podderzhki-studencheskikh-semey/">Меры поддержки студенческих семей</a></li>
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/profsoyuz-studentov/">Профсоюзная организация студентов ПГНИУ</a></li>
+
+                                    </ul>
+
+                                </div>
+
+                            </li><li class="header__nav-item" data-main-id="9">
+
+                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/suggest-news/">Предложить новость</a>
+
+                                    <button type="button" class="header__nav-link-btn btn">
+
+                                        <svg width="48" height="48">
+
+                                            <use href="#arrow"></use>
+
+                                        </svg>
+
+                                    </button>
+
+                                </div>
+
+                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="9">
+
+                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
+
+                                    </ul>
+
+                                </div>
+
+                            </li>
+
+                            <li class="header__nav-item" data-main-id="10">
+
+                                <div class="header__nav-item-box"><a class="header__nav-link header__nav-link_main subtitle-h1" href="https://psu.ru/publications/">Публикации в СМИ</a>
+
+                                    <button type="button" class="header__nav-link-btn btn">
+
+                                        <svg width="48" height="48">
+
+                                            <use href="#arrow"></use>
+
+                                        </svg>
+
+                                    </button>
+
+                                </div>
+
+                                <div class="header__nav-content-tablet" data-subordinate-item-tablet="" data-id="10">
+
+                                    <ul class="header__nav-list-two header__nav-list-two_tablet">
+
+                                    </ul>
+
+                                </div>
+
+                            </li>
+
+                        </ul>
+
+                        <div class="header__nav-content header__nav-content_right">
+
+                            <ul class="header__nav-list-two header__nav-list-two_pk active" data-subordinate-item-pk="" data-id="0" style="display: block;">
+
+                                
+
+                                        <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/antiterror/">Антитеррор</a></li>
+
+                            </ul>
+
+                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="1" style="display: none;">
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/biologicheskiy-fakultet/">Биологический факультет</a>
+
+                                </li>
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/geograficheskiy-fakultet/">Географический факультет</a>
+
+                                </li>
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/geologicheskiy-fakultet/">Геологический факультет</a>
+
+                                </li>
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/institut-kompyuternykh-nauk-i-tekhnologiy/">Институт компьютерных наук и&nbsp;технологий</a>
+
+                                </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/istoriko-politologicheskiy-fakultet/">Историко-политологический факультет</a>
+
+                                </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/fakultet-filologii-i-kommunikatsii/">Факультет филологии и&nbsp;коммуникации</a>
+
+                                </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/fiziko-matematicheskiy-institut/">Физико-математический институт</a>
+
+                                </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/filosofsko-sotsiologicheskiy-fakultet/">Философско-социологический факультет</a>
+
+                                </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/khimicheskiy-fakultet/">Химический факультет</a>
+
+                                </li><li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/ekonomicheskiy-fakultet/">Экономический факультет</a>
+
+                                </li>
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/fakultety/yuridicheskiy-fakultet/">Юридический факультет</a>
+
+                                </li>
+
+                            </ul>
+
+                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="2" style="display: none;">
+
+                                
+
+                            </ul>
+
+                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="3" style="display: none;">
+
+                                
+
+                            </ul>
+
+                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="4" style="display: none;">
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/programms/">Направления и специальностей </a>
+
+                                </li>
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/postuplenie/srednee-professionalnoe-obrazovanie/">Поступление в колледж</a>
+
+                                </li>
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/postuplenie/srednee-obshchee-obrazovanie/">Поступление в Лицей</a>
+
+                                </li>
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/postuplenie/itogi-priema/">Итоги приёма 2025</a>
+
+                                </li>
+
+                            </ul>
+
+                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="11" style="display: none;">
+
+                            </ul>
+
+                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="5" style="display: none;">
+
+                                
+
+                            </ul>
+
+                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="6" style="display: none;">
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/science/research-directions/">Научные направления</a></li>
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/science/dissertation-councils/">Диссертационные советы</a></li>
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/science/laureates/index.php">Лауреаты премии по науке</a></li>
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/science/industrialnim-partneram/index.php">Возможности для индустриальных партнёров</a></li>
+
+                                
+
+                            </ul>
+
+                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="7" style="display: none;">
+
+                                
+
+                            </ul>
+
+                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="8" style="display: none">
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/extracurricular-activities/">Внеучебная работа</a></li>
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/youth-policy/">Молодёжная политика</a></li>
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/creative-associations/">Творческие объединения</a></li>
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/interest-clubs/">Клубы по интересам</a></li>
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/sport-club/">Спортивный клуб «УНИВЕР»</a></li>
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/traditions/">Традиции университета</a></li>
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/informatsiya-ob-obshchezhitiyakh/">Об общежитиях</a></li>
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/mery-podderzhki-studencheskikh-semey/">Меры поддержки студенческих семей</a></li>
+
+                                <li class="header__nav-item"><a class="header__nav-link header__nav-link_two subtitle-h3 text-link text-link_white font-w400" href="https://psu.ru/university-life/profsoyuz-studentov/">Профсоюзная организация студентов ПГНИУ</a></li>
+
+                            </ul>
+
+                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="9" style="display: none;">
+
+                                
+
+                            </ul>
+
+                            <ul class="header__nav-list-two header__nav-list-two_pk" data-subordinate-item-pk="" data-id="10" style="display: none;">
+
+                                
+
+                            </ul>
+
+                        </div>
+
+                    </nav>
+
+                </div>
+
+            </div>
+
         </header>
 <main id="main-content" class="admissions">
   <nav class="admissions-nav" aria-label="Разделы страницы">
@@ -535,7 +913,7 @@
   </section>
   <section class="container admissions-picker-section" id="programs" aria-labelledby="picker-title">
     <div class="admissions-picker-heading">
-      <h2 id="picker-title">Найди свою программу</h2>
+      <h2 id="picker-title">Выбери свое будущее</h2>
       <div class="admissions-picker-note">
         <p>Начни с любимых предметов<br>или специальности, которая тебе интересна.</p>
         <p id="catalog-info">Бакалавриат и специалитет</p>
@@ -750,314 +1128,622 @@
     <div id="admissions-dialog-body"></div>
   </dialog>
 </main>
-<footer class="footer" data-footer="">
-    <div class="footer__container container">
-        <div class="footer__top">
-            <a href="https://psu.ru/" class="footer__top-logo text-link text-link_white" aria-label="Пермский университет — главная">
-                <svg width="334" height="85">
-                    <use href="#logo-header"></use>
-                </svg>
-            </a>
-            <div class="footer__top-contacts">
-                <a class="footer__top-contacts-link subtitle-h2 text-link text-link_outline-white" href="tel:+73422396435">+7 (342) 239 64 35</a>
-                <a class="footer__top-contacts-link subtitle-h2 text-link text-link_outline-white" href="mailto:info@psu.ru">info@psu.ru</a>
-            </div>
-            <div class="footer__top-adres subtitle-h2">г. Пермь, ул. Букирева, 15</div>
-            <div class="footer__top-social-btns">
-                <a aria-label="ВКонтакте" class="footer__top-social-btn btn btn_no-outline-white" href="https://vk.com/permuniversity" target="_blank" rel="noopener noreferrer">
-                    <svg width="28" height="28">
-                        <use href="#vk"></use>
-                    </svg>
-                </a>
-                <a aria-label="MAX" class="footer__top-social-btn btn btn_no-outline-white" href="https://max.ru/permuniversity" target="_blank" rel="noopener noreferrer">
-                    <svg width="28" height="28">
-                        <use href="#max"></use>
-                    </svg>
-                </a>
-                <a aria-label="Telegram" class="footer__top-social-btn btn btn_no-outline-white" href="https://t.me/permuniversity" target="_blank" rel="noopener noreferrer">
-                    <svg width="28" height="28">
-                        <use href="#tg"></use>
-                    </svg>
-                </a>
-                <a aria-label="Rutube" class="footer__top-social-btn btn btn_no-outline-white" href="https://rutube.ru/channel/23634985/" target="_blank" rel="noopener noreferrer">
-                    <svg width="28" height="28">
-                        <use href="#rt"></use>
-                    </svg>
-                </a>
-            </div>
-        </div>
-        <div class="footer__center">
-            <div class="footer__center-box">
-                <a class="footer__center-title subtitle-h2 text-link text-link_white" href="https://psu.ru/">Университет</a>
-                <ul class="footer__center-items">
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/about/" class="footer__center-link text-link text-link_white paragraphs-h5">Об университете</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/contacts/" class="footer__center-link text-link text-link_white paragraphs-h5">Контакты</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/rekvizity/" class="footer__center-link text-link text-link_white paragraphs-h5">Реквизиты университета</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/home/" class="footer__center-link text-link text-link_white paragraphs-h5">Конкурсный отбор на замещение должностей ППС</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://www.psu.ru/ru/nauka/elektronnye-publikacii" class="footer__center-link text-link text-link_white paragraphs-h5">Электронные публикации</a>
-                    </li>
-                    <li class="footer__center-item"><a href="https://psu.ru/antiterror/" class="footer__center-link text-link text-link_white paragraphs-h5">Антитеррор</a></li>
-                </ul>
-            </div>
-            <div class="footer__center-box" style="display: none">
-                <a class="footer__center-title subtitle-h2 text-link text-link_white" href="https://psu.ru/for-applicants/">Поступление</a>
-                <ul class="footer__center-items">
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Подготовка к&nbsp;ЕГЭ/ОГЭ</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Бакалавриат/специалитет</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#study-masters" data-entry-dialog class="footer__center-link text-link text-link_white paragraphs-h5">Магистратура</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#study-postgraduate" data-entry-dialog class="footer__center-link text-link text-link_white paragraphs-h5">Аспирантура</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/postuplenie/podat-dokumenty-s-20-iyunya/" class="footer__center-link text-link text-link_white paragraphs-h5">Подать документы</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Прием иностранных граждан</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Горячая линия для
-                            поступающих</a>
-                    </li>
-                </ul>
-            </div>
-            <div class="footer__center-box">
-                <a class="footer__center-title subtitle-h2 text-link text-link_white" href="https://psu.ru/education/">Образование</a>
-                <ul class="footer__center-items">
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/fakultety/" class="footer__center-link text-link text-link_white paragraphs-h5">Факультеты и институты</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/divisions/kolledzh-professionalnogo-obrazovaniya/" class="footer__center-link text-link text-link_white paragraphs-h5">Колледж</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/divisions/litsey-s-uglublennym-izucheniem-otdelnykh-predmetov/" class="footer__center-link text-link text-link_white paragraphs-h5">Лицей</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/programms/" class="footer__center-link text-link text-link_white paragraphs-h5">Образовательные программы и направления подготовки</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/divisions/" class="footer__center-link text-link text-link_white paragraphs-h5">Подразделения</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/for-applicants/" class="footer__center-link text-link text-link_white paragraphs-h5">Поступление</a>
-                    </li>
-                </ul>
-            </div>
-            <div class="footer__center-box" style="display: none">
-                <a class="footer__center-title subtitle-h2 text-link text-link_white" href="https://psu.ru/news/">Медиа-центр</a>
-                <ul class="footer__center-items">
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/news/" class="footer__center-link text-link text-link_white paragraphs-h5">Новости</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Календарь мероприятий</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Фотогалерея</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Публикации в&nbsp;СМИ</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Предложить новость</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Подписаться
-                            на&nbsp;новости</a>
-                    </li>
-                </ul>
-            </div>
-            <div class="footer__center-box" style="display: none">
-                <a class="footer__center-title subtitle-h2 text-link text-link_white" href="#">Выпускникам</a>
-                <ul class="footer__center-items">
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Истории успеха</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">База выпускников</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Передай привет!</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Выпускные</a>
-                    </li>
-                </ul>
-            </div>
-            <div class="footer__center-box">
-                <a class="footer__center-title subtitle-h2 text-link text-link_white" href="https://psu.ru/science/">Наука</a>
-                <ul class="footer__center-items">
-                    <li class="footer__center-item"><a href="https://psu.ru/science/research-directions/" class="footer__center-link text-link text-link_white paragraphs-h5">Научные направления</a></li>
-                    <li class="footer__center-item"><a href="https://psu.ru/science/dissertation-councils/" class="footer__center-link text-link text-link_white paragraphs-h5">Диссертационные советы</a></li>
-                    <li class="footer__center-item"><a href="https://psu.ru/science/laureates/index.php" class="footer__center-link text-link text-link_white paragraphs-h5">Лауреаты премии по науке</a></li>
-                    <li class="footer__center-item"><a href="https://psu.ru/science/industrialnim-partneram/index.php" class="footer__center-link text-link text-link_white paragraphs-h5">Возможности для индустриальных партнёров</a></li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/news/?tag=175" class="footer__center-link text-link text-link_white paragraphs-h5">Конкурсы и гранты</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/news/?tag=61" class="footer__center-link text-link text-link_white paragraphs-h5">Новости науки</a>
-                    </li>
-                </ul>
-            </div>
-            <div class="footer__center-box" style="display: none">
-                <a class="footer__center-title subtitle-h2 text-link text-link_white" href="#">Фонд целевого капитала</a>
-                <ul class="footer__center-items">
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">О&nbsp;фонде ПГНИУ</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Цели фонда</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Структура фонда</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Документы фонда</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Pro bono</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Внести свой вклад</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Контакты</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">СМИ о&nbsp;нас</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Информационный бюллетень
-                            Фонда</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Конкурсы</a>
-                    </li>
-                </ul>
-                
-            </div>
-            <div class="footer__center-box">
-                <a class="footer__center-title subtitle-h2 text-link text-link_white" href="https://psu.ru/sveden/common/">Сведения об&nbsp;образовательной организации</a>
-                <ul class="footer__center-items">
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/sveden/common/" class="footer__center-link text-link text-link_white paragraphs-h5">Основные сведения</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/sveden/struct/" class="footer__center-link text-link text-link_white paragraphs-h5">Структура и&nbsp;органы
-                            управления образовательной организацией</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/sveden/document/" class="footer__center-link text-link text-link_white paragraphs-h5">Документы</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/sveden/education/" class="footer__center-link text-link text-link_white paragraphs-h5">Образование</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/sveden/managers/" class="footer__center-link text-link text-link_white paragraphs-h5">Руководство</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/sveden/objects/" class="footer__center-link text-link text-link_white paragraphs-h5">Материально-техническое
-                            обеспечение и&nbsp;оснащённость образовательного процесса. Доступная среда</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/sveden/grants/" class="footer__center-link text-link text-link_white paragraphs-h5">Стипендии и&nbsp;иные виды
-                            материальной поддержки</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/sveden/paid_edu/" class="footer__center-link text-link text-link_white paragraphs-h5">Платные образовательные
-                            услуги</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/sveden/budget/" class="footer__center-link text-link text-link_white paragraphs-h5">Финансово-хозяйственная
-                            деятельность</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/sveden/vacant/" class="footer__center-link text-link text-link_white paragraphs-h5">Вакантные места для приема&nbsp;(перевода)</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/sveden/inter/" class="footer__center-link text-link text-link_white paragraphs-h5">Международное
-                            сотрудничество</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/sveden/catering/" class="footer__center-link text-link text-link_white paragraphs-h5">Организация питания в&nbsp;образовательной
-                            организации</a>
-                    </li>
-                </ul>
-            </div>
-            <div class="footer__center-box">
-                <a class="footer__center-title subtitle-h2 text-link text-link_white" href="https://psu.ru/university-life/">Университетская жизнь</a>
-                <ul class="footer__center-items">
-                    <li class="footer__center-item"><a href="https://psu.ru/university-life/extracurricular-activities/" class="footer__center-link text-link text-link_white paragraphs-h5">Внеучебная работа</a></li>
-                    <li class="footer__center-item"><a href="https://psu.ru/university-life/youth-policy/" class="footer__center-link text-link text-link_white paragraphs-h5">Молодёжная политика</a></li>
-                    <li class="footer__center-item"><a href="https://psu.ru/university-life/creative-associations/" class="footer__center-link text-link text-link_white paragraphs-h5">Творческие объединения</a></li>
-                    <li class="footer__center-item"><a href="https://psu.ru/university-life/interest-clubs/" class="footer__center-link text-link text-link_white paragraphs-h5">Клубы по интересам</a></li>
-                    <li class="footer__center-item"><a href="https://psu.ru/university-life/sport-club/" class="footer__center-link text-link text-link_white paragraphs-h5">Спортивный клуб «УНИВЕР»</a></li>
-                    <li class="footer__center-item"><a href="https://psu.ru/university-life/traditions/" class="footer__center-link text-link text-link_white paragraphs-h5">Традиции университета</a></li>
-                    <li class="footer__center-item"><a href="https://psu.ru/university-life/informatsiya-ob-obshchezhitiyakh/" class="footer__center-link text-link text-link_white paragraphs-h5">Об общежитиях</a></li>
-                    <li class="footer__center-item"><a href="https://psu.ru/university-life/mery-podderzhki-studencheskikh-semey/" class="footer__center-link text-link text-link_white paragraphs-h5">Меры поддержки студенческих семей</a></li>
-                    <li class="footer__center-item"><a href="https://psu.ru/university-life/profsoyuz-studentov/" class="footer__center-link text-link text-link_white paragraphs-h5">Профсоюзная организация студентов ПГНИУ</a></li>
-                    <li class="footer__center-item"><a href="https://psu.ru/university-life/museums/" class="footer__center-link text-link text-link_white paragraphs-h5">Музеи университета</a></li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/publications/" class="footer__center-link text-link text-link_white paragraphs-h5">Публикации в СМИ</a>
-                    </li>
-                    <li class="footer__center-item">
-                        <a href="https://psu.ru/suggest-news/" class="footer__center-link text-link text-link_white paragraphs-h5">Предложить новость</a>
-                    </li>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-                </ul>
-            </div>
-        </div>
-        <div class="footer__bottom">
-            <div class="footer__bottom-copyright">©&nbsp;Пермский государственный национальный исследовательский
-                университет, 2025
-            </div>
-            <div class="footer__bottom-politicas">
-                <a style="display: none" href="#" class="footer__bottom-politica text-link text-link_white">Политика конфиденциальности</a>
-                <a style="display: none" href="#" class="footer__bottom-soglasie text-link text-link_white">Пользовательское соглашение</a>
-            </div>
-            <a class="footer__bottom-onetouch text-link text-link_white" target="_blank" rel="noopener noreferrer" href="https://one-touch.ru/">
-                
-                <div>Разработка<br>и&nbsp;продвижение</div>
-                <svg width="53" height="16">
-                    <use href="#onetouch_logo"></use>
-                </svg>
-            </a>
-        </div>
-    </div>
+<footer class="footer" data-footer="">
+
+    <div class="footer__container container">
+
+        <div class="footer__top">
+
+            <a href="https://psu.ru/" class="footer__top-logo text-link text-link_white" aria-label="Пермский университет — главная">
+
+                <svg width="334" height="85">
+
+                    <use href="#logo-header"></use>
+
+                </svg>
+
+            </a>
+
+            <div class="footer__top-contacts">
+
+                <a class="footer__top-contacts-link subtitle-h2 text-link text-link_outline-white" href="tel:+73422396435">+7 (342) 239 64 35</a>
+
+                <a class="footer__top-contacts-link subtitle-h2 text-link text-link_outline-white" href="mailto:info@psu.ru">info@psu.ru</a>
+
+            </div>
+
+            <div class="footer__top-adres subtitle-h2">г. Пермь, ул. Букирева, 15</div>
+
+            <div class="footer__top-social-btns">
+
+                <a aria-label="ВКонтакте" class="footer__top-social-btn btn btn_no-outline-white" href="https://vk.com/permuniversity" target="_blank" rel="noopener noreferrer">
+
+                    <svg width="28" height="28">
+
+                        <use href="#vk"></use>
+
+                    </svg>
+
+                </a>
+
+                <a aria-label="MAX" class="footer__top-social-btn btn btn_no-outline-white" href="https://max.ru/permuniversity" target="_blank" rel="noopener noreferrer">
+
+                    <svg width="28" height="28">
+
+                        <use href="#max"></use>
+
+                    </svg>
+
+                </a>
+
+                <a aria-label="Telegram" class="footer__top-social-btn btn btn_no-outline-white" href="https://t.me/permuniversity" target="_blank" rel="noopener noreferrer">
+
+                    <svg width="28" height="28">
+
+                        <use href="#tg"></use>
+
+                    </svg>
+
+                </a>
+
+                <a aria-label="Rutube" class="footer__top-social-btn btn btn_no-outline-white" href="https://rutube.ru/channel/23634985/" target="_blank" rel="noopener noreferrer">
+
+                    <svg width="28" height="28">
+
+                        <use href="#rt"></use>
+
+                    </svg>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer__center">
+
+            <div class="footer__center-box">
+
+                <a class="footer__center-title subtitle-h2 text-link text-link_white" href="https://psu.ru/">Университет</a>
+
+                <ul class="footer__center-items">
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/about/" class="footer__center-link text-link text-link_white paragraphs-h5">Об университете</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/contacts/" class="footer__center-link text-link text-link_white paragraphs-h5">Контакты</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/rekvizity/" class="footer__center-link text-link text-link_white paragraphs-h5">Реквизиты университета</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/home/" class="footer__center-link text-link text-link_white paragraphs-h5">Конкурсный отбор на замещение должностей ППС</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://www.psu.ru/ru/nauka/elektronnye-publikacii" class="footer__center-link text-link text-link_white paragraphs-h5">Электронные публикации</a>
+
+                    </li>
+
+                    <li class="footer__center-item"><a href="https://psu.ru/antiterror/" class="footer__center-link text-link text-link_white paragraphs-h5">Антитеррор</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer__center-box" style="display: none">
+
+                <a class="footer__center-title subtitle-h2 text-link text-link_white" href="https://psu.ru/for-applicants/">Поступление</a>
+
+                <ul class="footer__center-items">
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Подготовка к&nbsp;ЕГЭ/ОГЭ</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Бакалавриат/специалитет</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#study-masters" data-entry-dialog class="footer__center-link text-link text-link_white paragraphs-h5">Магистратура</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#study-postgraduate" data-entry-dialog class="footer__center-link text-link text-link_white paragraphs-h5">Аспирантура</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/postuplenie/podat-dokumenty-s-20-iyunya/" class="footer__center-link text-link text-link_white paragraphs-h5">Подать документы</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Прием иностранных граждан</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Горячая линия для
+
+                            поступающих</a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer__center-box">
+
+                <a class="footer__center-title subtitle-h2 text-link text-link_white" href="https://psu.ru/education/">Образование</a>
+
+                <ul class="footer__center-items">
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/fakultety/" class="footer__center-link text-link text-link_white paragraphs-h5">Факультеты и институты</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/divisions/kolledzh-professionalnogo-obrazovaniya/" class="footer__center-link text-link text-link_white paragraphs-h5">Колледж</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/divisions/litsey-s-uglublennym-izucheniem-otdelnykh-predmetov/" class="footer__center-link text-link text-link_white paragraphs-h5">Лицей</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/programms/" class="footer__center-link text-link text-link_white paragraphs-h5">Образовательные программы и направления подготовки</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/divisions/" class="footer__center-link text-link text-link_white paragraphs-h5">Подразделения</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/for-applicants/" class="footer__center-link text-link text-link_white paragraphs-h5">Поступление</a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer__center-box" style="display: none">
+
+                <a class="footer__center-title subtitle-h2 text-link text-link_white" href="https://psu.ru/news/">Медиа-центр</a>
+
+                <ul class="footer__center-items">
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/news/" class="footer__center-link text-link text-link_white paragraphs-h5">Новости</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Календарь мероприятий</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Фотогалерея</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Публикации в&nbsp;СМИ</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Предложить новость</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Подписаться
+
+                            на&nbsp;новости</a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer__center-box" style="display: none">
+
+                <a class="footer__center-title subtitle-h2 text-link text-link_white" href="#">Выпускникам</a>
+
+                <ul class="footer__center-items">
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Истории успеха</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">База выпускников</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Передай привет!</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Выпускные</a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer__center-box">
+
+                <a class="footer__center-title subtitle-h2 text-link text-link_white" href="https://psu.ru/science/">Наука</a>
+
+                <ul class="footer__center-items">
+
+                    <li class="footer__center-item"><a href="https://psu.ru/science/research-directions/" class="footer__center-link text-link text-link_white paragraphs-h5">Научные направления</a></li>
+
+                    <li class="footer__center-item"><a href="https://psu.ru/science/dissertation-councils/" class="footer__center-link text-link text-link_white paragraphs-h5">Диссертационные советы</a></li>
+
+                    <li class="footer__center-item"><a href="https://psu.ru/science/laureates/index.php" class="footer__center-link text-link text-link_white paragraphs-h5">Лауреаты премии по науке</a></li>
+
+                    <li class="footer__center-item"><a href="https://psu.ru/science/industrialnim-partneram/index.php" class="footer__center-link text-link text-link_white paragraphs-h5">Возможности для индустриальных партнёров</a></li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/news/?tag=175" class="footer__center-link text-link text-link_white paragraphs-h5">Конкурсы и гранты</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/news/?tag=61" class="footer__center-link text-link text-link_white paragraphs-h5">Новости науки</a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer__center-box" style="display: none">
+
+                <a class="footer__center-title subtitle-h2 text-link text-link_white" href="#">Фонд целевого капитала</a>
+
+                <ul class="footer__center-items">
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">О&nbsp;фонде ПГНИУ</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Цели фонда</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Структура фонда</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Документы фонда</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Pro bono</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Внести свой вклад</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Контакты</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">СМИ о&nbsp;нас</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Информационный бюллетень
+
+                            Фонда</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="#" class="footer__center-link text-link text-link_white paragraphs-h5">Конкурсы</a>
+
+                    </li>
+
+                </ul>
+
+                
+
+            </div>
+
+            <div class="footer__center-box">
+
+                <a class="footer__center-title subtitle-h2 text-link text-link_white" href="https://psu.ru/sveden/common/">Сведения об&nbsp;образовательной организации</a>
+
+                <ul class="footer__center-items">
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/sveden/common/" class="footer__center-link text-link text-link_white paragraphs-h5">Основные сведения</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/sveden/struct/" class="footer__center-link text-link text-link_white paragraphs-h5">Структура и&nbsp;органы
+
+                            управления образовательной организацией</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/sveden/document/" class="footer__center-link text-link text-link_white paragraphs-h5">Документы</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/sveden/education/" class="footer__center-link text-link text-link_white paragraphs-h5">Образование</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/sveden/managers/" class="footer__center-link text-link text-link_white paragraphs-h5">Руководство</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/sveden/objects/" class="footer__center-link text-link text-link_white paragraphs-h5">Материально-техническое
+
+                            обеспечение и&nbsp;оснащённость образовательного процесса. Доступная среда</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/sveden/grants/" class="footer__center-link text-link text-link_white paragraphs-h5">Стипендии и&nbsp;иные виды
+
+                            материальной поддержки</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/sveden/paid_edu/" class="footer__center-link text-link text-link_white paragraphs-h5">Платные образовательные
+
+                            услуги</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/sveden/budget/" class="footer__center-link text-link text-link_white paragraphs-h5">Финансово-хозяйственная
+
+                            деятельность</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/sveden/vacant/" class="footer__center-link text-link text-link_white paragraphs-h5">Вакантные места для приема&nbsp;(перевода)</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/sveden/inter/" class="footer__center-link text-link text-link_white paragraphs-h5">Международное
+
+                            сотрудничество</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/sveden/catering/" class="footer__center-link text-link text-link_white paragraphs-h5">Организация питания в&nbsp;образовательной
+
+                            организации</a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer__center-box">
+
+                <a class="footer__center-title subtitle-h2 text-link text-link_white" href="https://psu.ru/university-life/">Университетская жизнь</a>
+
+                <ul class="footer__center-items">
+
+                    <li class="footer__center-item"><a href="https://psu.ru/university-life/extracurricular-activities/" class="footer__center-link text-link text-link_white paragraphs-h5">Внеучебная работа</a></li>
+
+                    <li class="footer__center-item"><a href="https://psu.ru/university-life/youth-policy/" class="footer__center-link text-link text-link_white paragraphs-h5">Молодёжная политика</a></li>
+
+                    <li class="footer__center-item"><a href="https://psu.ru/university-life/creative-associations/" class="footer__center-link text-link text-link_white paragraphs-h5">Творческие объединения</a></li>
+
+                    <li class="footer__center-item"><a href="https://psu.ru/university-life/interest-clubs/" class="footer__center-link text-link text-link_white paragraphs-h5">Клубы по интересам</a></li>
+
+                    <li class="footer__center-item"><a href="https://psu.ru/university-life/sport-club/" class="footer__center-link text-link text-link_white paragraphs-h5">Спортивный клуб «УНИВЕР»</a></li>
+
+                    <li class="footer__center-item"><a href="https://psu.ru/university-life/traditions/" class="footer__center-link text-link text-link_white paragraphs-h5">Традиции университета</a></li>
+
+                    <li class="footer__center-item"><a href="https://psu.ru/university-life/informatsiya-ob-obshchezhitiyakh/" class="footer__center-link text-link text-link_white paragraphs-h5">Об общежитиях</a></li>
+
+                    <li class="footer__center-item"><a href="https://psu.ru/university-life/mery-podderzhki-studencheskikh-semey/" class="footer__center-link text-link text-link_white paragraphs-h5">Меры поддержки студенческих семей</a></li>
+
+                    <li class="footer__center-item"><a href="https://psu.ru/university-life/profsoyuz-studentov/" class="footer__center-link text-link text-link_white paragraphs-h5">Профсоюзная организация студентов ПГНИУ</a></li>
+
+                    <li class="footer__center-item"><a href="https://psu.ru/university-life/museums/" class="footer__center-link text-link text-link_white paragraphs-h5">Музеи университета</a></li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/publications/" class="footer__center-link text-link text-link_white paragraphs-h5">Публикации в СМИ</a>
+
+                    </li>
+
+                    <li class="footer__center-item">
+
+                        <a href="https://psu.ru/suggest-news/" class="footer__center-link text-link text-link_white paragraphs-h5">Предложить новость</a>
+
+                    </li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="footer__bottom">
+
+            <div class="footer__bottom-copyright">©&nbsp;Пермский государственный национальный исследовательский
+
+                университет, 2025
+
+            </div>
+
+            <div class="footer__bottom-politicas">
+
+                <a style="display: none" href="#" class="footer__bottom-politica text-link text-link_white">Политика конфиденциальности</a>
+
+                <a style="display: none" href="#" class="footer__bottom-soglasie text-link text-link_white">Пользовательское соглашение</a>
+
+            </div>
+
+            <a class="footer__bottom-onetouch text-link text-link_white" target="_blank" rel="noopener noreferrer" href="https://one-touch.ru/">
+
+                
+
+                <div>Разработка<br>и&nbsp;продвижение</div>
+
+                <svg width="53" height="16">
+
+                    <use href="#onetouch_logo"></use>
+
+                </svg>
+
+            </a>
+
+        </div>
+
+    </div>
+
 </footer>
 </div>
 </body>

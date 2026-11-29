@@ -11,13 +11,13 @@
   <link rel="stylesheet" href="assets/css/local.css">
   <link rel="stylesheet" href="assets/css/admissions.css">
   <link rel="stylesheet" href="assets/css/program.css">
-  <link rel="stylesheet" href="assets/css/admissions-page.css?v=3">
+  <link rel="stylesheet" href="assets/css/admissions-page.css?v=8">
   <script src="assets/js/main.js" defer></script>
   <script src="assets/js/admissions-data.js" defer></script>
   <script src="assets/js/admissions-core.js" defer></script>
   <script src="assets/js/admissions.js" defer></script>
   <script src="assets/js/admissions-prototype-data.js" defer></script>
-  <script src="assets/js/admissions-page.js?v=3" defer></script>
+  <script src="assets/js/admissions-page.js?v=4" defer></script>
   <script src="assets/js/admissions-carousel.js" defer></script>
 </head>
 <body>
@@ -1072,8 +1072,98 @@
       <div class="entry-grid entry-grid-three" id="graduate-cards"></div>
       <section class="entry-subsection" aria-labelledby="partners-title">
         <h3 class="entry-subheading" id="partners-title">Партнёры ПГНИУ</h3>
-        <ul class="admissions-partners" id="partner-cards"></ul>
+        <ul class="admissions-partners" id="partner-cards">
+          <li><img src="assets/images/admissions/partners/ibs.png" alt="IBS" width="320" height="180" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/admissions/partners/pnppk.png" alt="ПНППК" width="320" height="180" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/admissions/partners/jinr.png" alt="Объединённый институт ядерных исследований" width="320" height="180" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/admissions/partners/uralchem.png" alt="УРАЛХИМ" width="320" height="180" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/admissions/partners/lukoil.png" alt="ЛУКОЙЛ" width="320" height="180" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/admissions/partners/er-telecom.png" alt="ЭР-Телеком Холдинг" width="320" height="180" loading="lazy" decoding="async"></li>
+        </ul>
       </section>
+    </div>
+  </section>
+
+  <section class="admissions-life" id="student-life" aria-labelledby="student-life-title">
+    <div class="container entry-section">
+      <h2 class="entry-heading" id="student-life-title">Студенческая жизнь</h2>
+      <div class="admissions-life-widget program-picker" id="life-widget">
+        <div class="picker-tabs" role="tablist" aria-label="Студенческая жизнь">
+          <button type="button" class="picker-tab" id="life-tab-scholarships" role="tab" aria-selected="true" aria-controls="life-panel-scholarships" tabindex="0">Стипендии</button>
+          <button type="button" class="picker-tab" id="life-tab-housing" role="tab" aria-selected="false" aria-controls="life-panel-housing" tabindex="-1">Общежития</button>
+          <button type="button" class="picker-tab" id="life-tab-clubs" role="tab" aria-selected="false" aria-controls="life-panel-clubs" tabindex="-1">Творчество и спорт</button>
+        </div>
+        <div class="admissions-life-panel picker-body" id="life-panel-scholarships" role="tabpanel" tabindex="0" aria-labelledby="life-tab-scholarships">
+          <p>Если ты поступишь на очное обучение за счёт бюджета, академическую стипендию будешь получать с начала учебного года до завершения первой сессии. Чтобы сохранить стипендию, нужно сдать сессию без троек и долгов. Кроме академической, есть социальная стипендия для студентов, у которых есть право на такую выплату.</p>
+          <p>За достижения в учёбе, науке, творчестве, спорте или общественной жизни можно подать заявку на повышенную академическую стипендию. Если поступаешь с высокими баллами ЕГЭ, проверь условия губернаторской стипендии. Порог зависит от направления подготовки. <a href="https://psu.ru/sveden/grants/#step1">Размеры выплат и условия назначения на сайте ПГНИУ</a>.</p>
+          <table class="admission-achievements">
+            <caption class="program-visually-hidden">Стипендии</caption>
+            <thead><tr><th scope="col">Стипендия</th><th scope="col">Кому и за что</th><th scope="col">Размер по данным ПГНИУ</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Государственная академическая</th><td data-label="Кому и за что">Студентам очной формы на федеральном бюджете. После первой сессии — за учёбу без троек и долгов</td><td data-label="Размер по данным ПГНИУ">2 860 ₽</td></tr>
+              <tr><th scope="row">Государственная социальная</th><td data-label="Кому и за что">Студентам очной формы на федеральном бюджете, которые подтвердили право на выплату</td><td data-label="Размер по данным ПГНИУ">4 290 ₽</td></tr>
+              <tr><th scope="row">Повышенная государственная академическая</th><td data-label="Кому и за что">По конкурсу за достижения в учёбе, науке, общественной жизни, творчестве или спорте</td><td data-label="Размер по данным ПГНИУ">10 390 ₽ за учебные и научные достижения, 9 950 ₽ за общественные, творческие и спортивные</td></tr>
+              <tr><th scope="row">Повышенная государственная социальная</th><td data-label="Кому и за что">Студентам 1–2 курсов бакалавриата и специалитета, которые учатся на «хорошо» и «отлично» и соответствуют условиям назначения</td><td data-label="Размер по данным ПГНИУ">12 830 ₽ без районного коэффициента</td></tr>
+              <tr><th scope="row">Дополнительная губернаторская</th><td data-label="Кому и за что">За высокие баллы ЕГЭ. Повышенный размер предусмотрен для первокурсников с лучшими результатами на приоритетных для края направлениях</td><td data-label="Размер по данным ПГНИУ">6 500 ₽ или 12 700 ₽</td></tr>
+              <tr><th scope="row">Стипендии Президента и Правительства РФ</th><td data-label="Кому и за что">По конкурсу. Условия зависят от программы стипендии</td><td data-label="Размер по данным ПГНИУ">30 000 ₽ и 20 000 ₽ соответственно</td></tr>
+            </tbody>
+          </table>
+          <a class="admissions-life-rules" href="https://psu.ru/sveden/grants/">Положение о стипендиальном обеспечении студентов ПГНИУ</a>
+        </div>
+        <div class="admissions-life-panel picker-body" id="life-panel-housing" role="tabpanel" tabindex="0" aria-labelledby="life-tab-housing" hidden>
+          <p>У Пермского университета семь общежитий. Два находятся прямо на территории кампуса, три — в десяти минутах ходьбы от университета. В блочных общежитиях санузел и душ находятся внутри блока, в коридорных санузлы общие на этаже. Есть прачечные, спортзалы и помещения для самостоятельных занятий.</p>
+          <p>В первую очередь места предоставляют поступившим по особой или отдельной квоте, получателям губернаторской стипендии и студентам из малообеспеченных семей.</p>
+          <table class="admission-achievements">
+            <caption class="program-visually-hidden">Общежития</caption>
+            <thead><tr><th scope="col">Общежитие и тип</th><th scope="col">Адрес и остановка</th><th scope="col">Время до университета</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">№ 2, коридорное</th><td data-label="Адрес и остановка">ул. Букирева, 16</td><td data-label="Время до университета">На территории кампуса</td></tr>
+              <tr><th scope="row">№ 5, блочное</th><td data-label="Адрес и остановка">ул. Петропавловская, 115 · ост. «Хохрякова»</td><td data-label="Время до университета">10 минут пешком. На капремонте до сентября 2028 года</td></tr>
+              <tr><th scope="row">№ 6, блочное</th><td data-label="Адрес и остановка">ул. Петропавловская, 117 · ост. «Хохрякова»</td><td data-label="Время до университета">10 минут пешком</td></tr>
+              <tr><th scope="row">№ 7, блочное</th><td data-label="Адрес и остановка">ул. Петропавловская, 121 · ост. «Хохрякова»</td><td data-label="Время до университета">10 минут пешком</td></tr>
+              <tr><th scope="row">№ 8, коридорное</th><td data-label="Адрес и остановка">ул. Генкеля, 5</td><td data-label="Время до университета">На территории кампуса</td></tr>
+              <tr><th scope="row">№ 9, коридорное</th><td data-label="Адрес и остановка">ул. Белинского, 57 · ост. «Комсомольская площадь»</td><td data-label="Время до университета">30 минут на общественном транспорте</td></tr>
+              <tr><th scope="row">№ 10, коридорное</th><td data-label="Адрес и остановка">ул. Белинского, 61 · ост. «Комсомольская площадь»</td><td data-label="Время до университета">30 минут на общественном транспорте</td></tr>
+            </tbody>
+          </table>
+          <a class="admissions-life-rules" href="https://psu.ru/files/docs/normativnaya-baza/base-nd/368.pdf">Правила предоставления мест в общежитиях ПГНИУ (PDF)</a>
+        </div>
+        <div class="admissions-life-panel picker-body" id="life-panel-clubs" role="tabpanel" tabindex="0" aria-labelledby="life-tab-clubs" hidden>
+          <p>В Пермском университете после пар можно танцевать, играть в настолки и ходить в походы по Прикамью. Если тебе ближе медиа или волонтёрство, присоединяйся к студенческому медиацентру или помогай с проектами Центра социального волонтёрства.</p>
+          <p>В спортклубе «Универ» можно тренироваться в секции и пройти отбор в сборную ПГНИУ. Среди направлений — баскетбол, волейбол, футбол и настольный теннис. А в шахматном клубе ждут и тех, кто только начинает играть.</p>
+          <p>Если у тебя есть идея для нового клуба, собери команду и обратись в Центр молодёжной политики ПГНИУ. Там помогут запустить своё объединение.</p>
+          <table class="admission-achievements">
+            <caption class="program-visually-hidden">Творчество и спорт</caption>
+            <thead><tr><th scope="col">Направление</th><th scope="col">Клубы и объединения</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Танцы и сцена</th><td data-label="Клубы и объединения">Коллектив народного танца «Канифоль», танцевальная команда «СтоПа», Академический хор ПГНИУ, театр моды «Мне малО»</td></tr>
+              <tr><th scope="row">Туризм и увлечения</th><td data-label="Клубы и объединения">Турклуб «Пермский период», Клуб настольных игр, книжные клубы «Читальня» и Fiction’s Heart, Арт-мастерская</td></tr>
+              <tr><th scope="row">Спорт</th><td data-label="Клубы и объединения"><a href="https://psu.ru/university-life/sport-club/">Спортивный клуб «Универ»</a>, Шахматный клуб «Универ», Киберспорт ПГНИУ</td></tr>
+              <tr><th scope="row">Медиа</th><td data-label="Клубы и объединения">Студенческий медиацентр ПГНИУ</td></tr>
+              <tr><th scope="row">Волонтёрство и общественные проекты</th><td data-label="Клубы и объединения">Центр социального волонтёрства, Штаб студенческих отрядов, патриотический клуб «Я горжусь»</td></tr>
+            </tbody>
+          </table>
+          <a class="admissions-life-rules" href="https://psu.ru/university-life/youth-policy/">Как присоединиться к студенческим объединениям ПГНИУ</a>
+        </div>
+      </div>
+    </div>
+    <div class="admissions-life-gallery">
+      <div class="admissions-life-photos" tabindex="0" role="region" aria-label="Фотографии студенческой жизни">
+        <div class="admissions-life-photo-track">
+          <div class="admissions-life-photo-set">
+            <img src="assets/images/admissions/life-basketball.jpg" alt="Участники баскетбольного турнира на открытой площадке" width="1054" height="790" decoding="async">
+            <img src="assets/images/admissions/life-chess.jpg" alt="Студенты играют в шахматы во дворе ПГНИУ" width="1054" height="790" decoding="async">
+            <img src="assets/images/admissions/life-media.jpg" alt="Студенты работают с видеокамерами на съёмке" width="1054" height="790" decoding="async">
+            <img src="assets/images/admissions/life-stage.jpg" alt="Участники студенческого концерта на сцене" width="1054" height="790" decoding="async">
+          </div>
+          <div class="admissions-life-photo-set" aria-hidden="true">
+            <img src="assets/images/admissions/life-basketball.jpg" alt="" width="1054" height="790" decoding="async">
+            <img src="assets/images/admissions/life-chess.jpg" alt="" width="1054" height="790" decoding="async">
+            <img src="assets/images/admissions/life-media.jpg" alt="" width="1054" height="790" decoding="async">
+            <img src="assets/images/admissions/life-stage.jpg" alt="" width="1054" height="790" decoding="async">
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -1086,32 +1176,6 @@
       </div>
     </div>
       <ul class="admissions-events-track" id="admissions-events-track" data-admissions-carousel tabindex="0" aria-label="Мероприятия Пермского университета"></ul>
-  </section>
-
-  <section class="admissions-life" id="student-life" aria-labelledby="student-life-title">
-    <div class="container entry-section">
-      <h2 class="entry-heading" id="student-life-title">Студенческая жизнь</h2>
-      <div class="admissions-life-widget" id="life-widget">
-        <div class="admissions-life-tabs" role="tablist" aria-label="Студенческая жизнь">
-          <button type="button" id="life-tab-clubs" role="tab" aria-selected="true" aria-controls="life-panel-clubs">Клубы и сообщества</button>
-          <button type="button" id="life-tab-housing" role="tab" aria-selected="false" aria-controls="life-panel-housing" tabindex="-1">Общежития</button>
-          <button type="button" id="life-tab-scholarships" role="tab" aria-selected="false" aria-controls="life-panel-scholarships" tabindex="-1">Стипендии</button>
-        </div>
-        <div class="admissions-life-panel" id="life-panel-clubs" role="tabpanel" aria-labelledby="life-tab-clubs">
-          <article class="entry-card">
-            <p>Студвесна, «Канифоль», настольные игры, турклуб «Пермский период» и студенческий медиацентр.</p>
-            <div class="admissions-link-list">
-              <a href="#club-sport" data-entry-dialog>Спорт</a>
-              <a href="#club-arts" data-entry-dialog>Творчество</a>
-              <a href="#club-media" data-entry-dialog>Медиа</a>
-              <a href="#club-volunteering" data-entry-dialog>Волонтёрство</a>
-            </div>
-          </article>
-        </div>
-        <div class="admissions-life-panel" id="life-panel-housing" role="tabpanel" aria-labelledby="life-tab-housing" hidden><article class="entry-card" id="housing-card"></article></div>
-        <div class="admissions-life-panel" id="life-panel-scholarships" role="tabpanel" tabindex="0" aria-labelledby="life-tab-scholarships" hidden><article class="entry-card" id="scholarships-card"></article></div>
-      </div>
-    </div>
   </section>
 
   <section class="container entry-section" id="faq" aria-labelledby="faq-title">
@@ -1128,11 +1192,25 @@
   </section>
 
   <section class="container entry-section" id="contacts" aria-labelledby="contacts-title">
-    <div class="admissions-contacts">
-      <h2 class="entry-heading" id="contacts-title">Контакты</h2>
-      <div class="admissions-contact-grid">
-        <div><h3>Приёмная комиссия</h3><a href="tel:+73422396589">+7 (342) 239-65-89</a><a href="mailto:entrance.examination@psu.ru">Написать на почту</a><p id="contact-hours"></p></div>
-        <div><h3>Очный приём</h3><p>Пермь, ул. Дзержинского, 2, корпус № 5</p><a class="entry-button entry-button-light" href="https://yandex.ru/maps/?rtext=~Пермь%2C%20улица%20Дзержинского%2C%202%2C%20корпус%205&amp;rtt=auto">Как добраться <span aria-hidden="true">↗</span></a></div>
+    <h2 class="entry-heading" id="contacts-title">Контакты</h2>
+    <div class="admissions-contact-grid">
+      <div class="admissions-contact-map">
+        <iframe src="https://yandex.ru/map-widget/v1/?lang=ru_RU&amp;scroll=false&amp;source=constructor-api&amp;um=constructor%3Af91b7e9bdfc3c0ab0d02221eaffe317d1db5a0a61027f3adeeb7fda1df393025" title="Пермский университет на Яндекс Картах" loading="lazy" allowfullscreen></iframe>
+        <a href="https://yandex.ru/maps/?um=constructor%3Af91b7e9bdfc3c0ab0d02221eaffe317d1db5a0a61027f3adeeb7fda1df393025&amp;source=constructorLink">Открыть карту в Яндексе</a>
+      </div>
+      <div class="admissions-contact-info">
+        <div class="admissions-contact-item">
+          <a href="tel:+73422396589">+7 (342) 239-65-89</a>
+          <p>Телефон приёмной комиссии</p>
+        </div>
+        <div class="admissions-contact-item">
+          <a href="mailto:abitur@psu.ru">abitur@psu.ru</a>
+          <p>Почта приёмной комиссии</p>
+        </div>
+        <a class="admissions-vk" href="https://vk.ru/abiturients_psu">
+          <svg width="44" height="44" aria-hidden="true"><use href="#vk"></use></svg>
+          <span>Абитуриент ПГНИУ</span>
+        </a>
       </div>
     </div>
   </section>

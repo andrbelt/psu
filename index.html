@@ -10,13 +10,14 @@
   <link rel="stylesheet" href="assets/css/main.css">
   <link rel="stylesheet" href="assets/css/local.css">
   <link rel="stylesheet" href="assets/css/admissions.css">
-  <link rel="stylesheet" href="assets/css/admissions-page.css">
+  <link rel="stylesheet" href="assets/css/admissions-page.css?v=2">
   <script src="assets/js/main.js" defer></script>
   <script src="assets/js/admissions-data.js" defer></script>
   <script src="assets/js/admissions-core.js" defer></script>
   <script src="assets/js/admissions.js" defer></script>
   <script src="assets/js/admissions-prototype-data.js" defer></script>
-  <script src="assets/js/admissions-page.js" defer></script>
+  <script src="assets/js/admissions-page.js?v=2" defer></script>
+  <script src="assets/js/admissions-carousel.js" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="display:none">
@@ -978,11 +979,11 @@
       <div class="admissions-facts-heading">
         <h2 class="entry-heading" id="facts-title">Почему Пермский университет</h2>
         <div class="admissions-slider-controls">
-          <button type="button" data-facts-previous aria-label="Предыдущие карточки" aria-controls="admissions-facts-track" disabled>←</button>
-          <button type="button" data-facts-next aria-label="Следующие карточки" aria-controls="admissions-facts-track" disabled>→</button>
+          <button type="button" data-facts-previous data-carousel-step="-1" aria-label="Предыдущие карточки" aria-controls="admissions-facts-track" disabled>←</button>
+          <button type="button" data-facts-next data-carousel-step="1" aria-label="Следующие карточки" aria-controls="admissions-facts-track" disabled>→</button>
         </div>
       </div>
-      <ul class="admissions-fact-list" id="admissions-facts-track" tabindex="0" aria-label="Преимущества Пермского университета">
+      <ul class="admissions-fact-list" id="admissions-facts-track" data-admissions-carousel tabindex="0" aria-label="Преимущества Пермского университета">
         <li class="admissions-fact-card">
           <img loading="lazy" src="assets/images/admissions/education.jpg" alt="">
           <div>
@@ -1110,10 +1111,10 @@
     <h2 class="entry-heading" id="events-title">Знакомимся с Пермским университетом</h2>
     <div class="admissions-events-slider">
       <div class="admissions-slider-controls" aria-label="Управление слайдером">
-        <button type="button" data-events-previous aria-label="Предыдущие мероприятия" aria-controls="admissions-events-track" disabled>←</button>
-        <button type="button" data-events-next aria-label="Следующие мероприятия" aria-controls="admissions-events-track" disabled>→</button>
+        <button type="button" data-events-previous data-carousel-step="-1" aria-label="Предыдущие мероприятия" aria-controls="admissions-events-track" disabled>←</button>
+        <button type="button" data-events-next data-carousel-step="1" aria-label="Следующие мероприятия" aria-controls="admissions-events-track" disabled>→</button>
       </div>
-      <ul class="admissions-events-track" id="admissions-events-track" tabindex="0" aria-label="Мероприятия Пермского университета"></ul>
+      <ul class="admissions-events-track" id="admissions-events-track" data-admissions-carousel tabindex="0" aria-label="Мероприятия Пермского университета"></ul>
     </div>
   </section>
 

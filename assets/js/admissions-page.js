@@ -201,12 +201,7 @@
     get('calendar-status').textContent = 'Показаны сроки поступления: ' + calendarModes[funding].toLowerCase();
   }
 
-  function setupEvents() {
-    const track = get('admissions-events-track');
-    const previous = document.querySelector('[data-events-previous]');
-    const next = document.querySelector('[data-events-next]');
-    const events = confirmedEvent.ends >= permDate.format(new Date()) ? [confirmedEvent, ...draft.events] : draft.events;
-    track.innerHTML = events.map(event => '<li>' + eventCard(event) + '</li>').join('');
+  function setupCarousel(track, previous, next) {
     const update = () => {
       previous.disabled = track.scrollLeft < 2;
       next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
@@ -221,6 +216,13 @@
     track.addEventListener('scroll', update, { passive: true });
     new ResizeObserver(update).observe(track);
     update();
+  }
+
+  function setupEvents() {
+    const track = get('admissions-events-track');
+    const events = confirmedEvent.ends >= permDate.format(new Date()) ? [confirmedEvent, ...draft.events] : draft.events;
+    track.innerHTML = events.map(event => '<li>' + eventCard(event) + '</li>').join('');
+    setupCarousel(track, document.querySelector('[data-events-previous]'), document.querySelector('[data-events-next]'));
   }
 
   function setupLifeTabs() {
@@ -246,6 +248,7 @@
   }
 
   renderMainContent();
+  setupCarousel(get('admissions-facts-track'), document.querySelector('[data-facts-previous]'), document.querySelector('[data-facts-next]'));
   setupEvents();
   setupLifeTabs();
   get('calendar-year').textContent = calendar.year;

@@ -33,7 +33,9 @@
 .admissions-other a:hover, .entry-section a:not(.entry-button):hover, .entry-dialog a:hover { color: #7e0b1b; }
 .admissions-facts { padding-block: clamp(50px, 7vw, 94px); background: #fff8f3; color: var(--admission-ink); }
 .admissions-facts h2 { color: inherit; }
-.admissions-fact-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; padding: 0; margin: 34px 0 0; list-style: none; }
+.admissions-facts-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 24px; }
+.admissions-facts-heading .admissions-slider-controls { margin: 0; }
+.admissions-fact-list { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 48px) / 3.25); align-items: stretch; gap: 16px; margin: 0; padding: 4px 0 12px; list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-color: #c98e98 #f8eeee; }
 .admissions-fact-list p { color: var(--admission-muted); margin: 8px 0 0; font-size: 17px; line-height: 1.42; }
 .entry-section { padding-block: clamp(50px, 7vw, 94px) 0; }
 .entry-heading + * { margin-top: clamp(22px, 4vw, 38px); }
@@ -99,7 +101,7 @@
 .college-entry { --admission-ink: #1d1b1b; }
 .college-entry .entry-section { min-height: 65vh; }
 @media (max-width: 1050px) {
-  .admissions-fact-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .admissions-fact-list { grid-auto-columns: calc((100% - 32px) / 2.25); }
 }
 @media (max-width: 720px) {
   .admissions-nav-inner { gap: 22px; }
@@ -111,14 +113,11 @@
   .admissions .admissions-hero h1 { font-size: clamp(30px, 8vw, 52px); }
   .admissions-hero-links { gap: 9px; margin-top: 24px; }
   .entry-button { min-height: 48px; padding-inline: 12px; font-size: 16px; gap: 9px; }
-  .admissions-fact-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  .admissions-fact-list { grid-auto-columns: calc((100% - 16px) / 1.16); }
   .admissions-steps, .entry-grid-two, .entry-grid-three, .admissions-contact-grid { grid-template-columns: minmax(0, 1fr); }
   .admissions-partners { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .calendar-date { grid-template-columns: minmax(92px, .65fr) minmax(0, 1.4fr); gap: 8px 12px; }
   .calendar-date a { grid-column: 2; }
-}
-@media (max-width: 360px) {
-  .admissions-fact-list { grid-template-columns: minmax(0, 1fr); }
 }
 .admissions-hero h1 > span { text-decoration: underline .12em var(--admission-red); text-underline-offset: .055em; text-decoration-skip-ink: none; }
 .partner-logo { display: grid; place-items: center; width: 72px; height: 72px; margin-inline: auto; background: var(--partner-color); color: #fff; font: 700 22px/1 PermianSlab, serif; }
@@ -138,10 +137,11 @@
 @media (prefers-reduced-motion: reduce) { .admissions-results:not([hidden]) { animation: none; } }
 
 
-.admissions-fact-list { align-items: stretch; }
-.admissions-fact-card { display: flex; flex-direction: column; background: #fff; border: 1px solid #e9dfda; overflow: hidden; }
+.admissions-fact-card { scroll-snap-align: start; min-width: 0; display: flex; flex-direction: column; background: #fff; border: 1px solid #e9dfda; overflow: hidden; }
 .admissions-fact-card img { display: block; width: 100%; aspect-ratio: 1.68; object-fit: cover; }
 .admissions-fact-card div { padding: clamp(16px, 2vw, 24px); }
+.admissions-fact-link { display: inline-flex; gap: 8px; align-items: baseline; margin-top: 12px; color: var(--admission-ink); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.admissions-fact-link span { color: var(--admission-red); }
 .admissions-fact-card h3 { margin: 0; color: var(--admission-ink); font: 700 clamp(22px, 2.1vw, 32px)/1.12 PermianSlab, serif; text-transform: none; }
 
 .admissions-apply-accordions { display: grid; gap: 12px; margin-top: 26px; }

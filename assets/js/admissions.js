@@ -106,7 +106,6 @@
   }
   function resultStat(row, funding) {
     const result = row.results.find(result => result.funding === funding);
-    const label = funding === 'budget' ? 'Бюджет' : 'Платно';
     let value = '<span class="stat-text">Нет данных</span>';
     let note = '';
     if (result?.status === 'reported' && result.passingScore !== null) {
@@ -117,11 +116,10 @@
     } else if (result?.status === 'dashInSource') {
       value = '<span class="stat-text">Нет данных</span>';
       note = 'В источнике — прочерк';
-    } else if (!result && !(row[funding]?.plannedPlaces > 0)) {
-      // A current-year zero does not establish whether there was a historical competition.
-      value = '<span class="stat-text">Нет данных</span>';
     }
-    return `<div class="program-stat"><dt>Проходной балл ${result?.year ?? data.metadata.resultYear} · ${label.toLowerCase()}</dt><dd>${value}</dd>${note ? `<small>${escape(note)}</small>` : ''}</div>`;
+    const year = result?.year ?? data.metadata.resultYear;
+    const detail = result ? [year, note].filter(Boolean).join(' · ') : '';
+    return `<div class="program-stat"><dt>Проходной балл</dt><dd>${value}${detail ? `<small>${escape(detail)}</small>` : ''}</dd></div>`;
   }
   function card(row) {
     const { program, offer, budget, paid, matching } = row;
@@ -139,7 +137,7 @@
     return `<a class="program-card" href="program.html" data-offer-id="${escape(offer.id)}" aria-labelledby="program-${escape(offer.id)}">
       <div class="program-card-main">${program.directionCode ? `<p class="program-card-code">${escape(program.directionCode)}</p>` : ''}<h3 id="program-${escape(offer.id)}">${escape(program.title)}</h3><p class="program-card-direction">Направление подготовки:<br>${escape(program.directionTitle)}</p><div class="program-tags"><span class="program-tag">${escape(data.catalogs.levels[program.level])}</span><span class="program-tag">${escape(data.catalogs.studyModes[offer.studyMode])}</span></div></div>
       <div class="program-card-exams"><p class="program-card-caption">Вступительные испытания</p><p class="program-card-subcaption">Предметы и минимальные баллы</p>${examGroups.map(group => examBlock(group.requirements, examGroups.length > 1 ? group.funding.join(' и ') : '')).join('')}</div>
-      <div class="program-card-facts"><dl class="program-stats"><div class="program-stat"><dt>Бюджетные места</dt><dd>${places(budget)}</dd></div><div class="program-stat"><dt>Платные места</dt><dd>${places(paid)}</dd></div>${resultStat(row, 'budget')}${resultStat(row, 'paid')}</dl><dl class="program-tuition"><dt>Стоимость обучения</dt><dd>${price}</dd></dl>${groupCompetition ? '<p class="program-group-note">Места указаны для общего конкурса нескольких специальностей.</p>' : ''}</div>
+      <div class="program-card-facts"><dl class="program-stats"><div class="program-stat"><dt>Бюджетные места</dt><dd>${places(budget)}</dd></div>${resultStat(row, 'budget')}</dl><dl class="program-stats"><div class="program-stat"><dt>Платные места</dt><dd>${places(paid)}</dd></div>${resultStat(row, 'paid')}</dl><dl class="program-tuition"><dt>Стоимость обучения</dt><dd>${price}</dd></dl>${groupCompetition ? '<p class="program-group-note">Места указаны для общего конкурса нескольких специальностей.</p>' : ''}</div>
     </a>`;
   }
   function render(resetPage = true) {

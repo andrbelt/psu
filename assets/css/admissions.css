@@ -20,6 +20,7 @@
 .picker-tab { display: flex; align-items: center; gap: 16px; padding: 22px 30px; border: 0; background: transparent; color: var(--admission-ink); text-align: left; font: 700 24px/1.2 PermianSlab, serif !important; }
 .picker-tab + .picker-tab { border-left: 1px solid var(--admission-ink); }
 .picker-tab[aria-selected="true"] { background: var(--admission-ink); color: var(--admission-paper); }
+#program-picker .picker-tab[aria-selected="true"] { background: var(--admission-red); }
 .picker-tab-number { font: 16px/1 PermianSans, sans-serif; opacity: .65; }
 .picker-body { padding: 32px; }
 .picker-heading { margin-bottom: 24px; }

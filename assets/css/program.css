@@ -140,7 +140,7 @@ html:has(.program-detail) { scroll-padding-top: 0; }
 .program-employers figure + figure { border-left: 0; }
 .program-employers img { width: 100%; height: 90px; object-fit: contain; margin-bottom: 20px; }
 .program-employers figcaption { margin-top: auto; font: 16px/1.3 PermianSans, sans-serif; text-align: center; }
-.program-bottom { border-top: 1px solid var(--program-line); padding-top: 32px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center; }
+.program-bottom { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center; }
 .program-source { font: 15px/1.3 PermianSans, sans-serif; color: var(--program-muted); }
 .program-sidebar a > .program-nav-title { font: inherit; color: inherit; }
 .program-visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }

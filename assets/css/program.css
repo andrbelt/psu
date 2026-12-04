@@ -38,7 +38,7 @@ html:has(.program-detail) { scroll-padding-top: 0; }
 .program-lead { font: 24px/1.35 PermianSans, sans-serif; margin: 0 0 32px; max-width: 830px; }
 .program-description { font: 20px/1.5 PermianSans, sans-serif; margin: 0 0 28px; }
 .program-exam-options { flex: 1; min-width: 0; }
-.program-exam-option { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.program-exam-option { display: flex; width: 100%; justify-content: space-between; align-items: baseline; gap: 16px; }
 .program-exam-option strong { font: 700 20px/1.1 PermianSlab, serif; }
 .program-tuition-year { font: 14px/1.3 PermianSans, sans-serif; margin: 10px 0 0; color: var(--program-muted); }
 .program-salaries { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 28px; }
@@ -61,19 +61,20 @@ html:has(.program-detail) { scroll-padding-top: 0; }
 .program-exam-panel h3 > span { display: block; color: var(--program-muted); margin-top: 5px; font: 16px/1.3 PermianSans, sans-serif; }
 .program-exam-panel ul { list-style: none; padding: 0; margin: 0; }
 .program-exam-panel li { display: flex; padding: 11px 0; font: 17px/1.35 PermianSans, sans-serif; }
-.program-exam-panel li + li { border-top: 1px solid var(--program-line); }
+.program-exam-panel li + li { background: repeating-linear-gradient(to right, var(--program-line) 0 8px, transparent 8px 11px, var(--program-line) 11px 13px, transparent 13px 16px) left top / 100% 1px no-repeat; }
 .program-exam-panel a { color: var(--program-red); text-decoration: underline; text-underline-offset: 3px; }
-.program-exam-profile { border-top: 1px solid var(--program-line); margin: 0; padding-top: 14px; font: 16px/1.35 PermianSans, sans-serif; }
+.program-exam-profile { background: #f2f2f3; margin: 12px 0 0; padding: 10px 12px; font: 700 14px/1.4 PermianSans, sans-serif; }
 .program-exam-panel em { display: block; color: var(--program-muted); font-style: normal; font-size: 14px; margin: 3px 0; }
-.program-admission-facts { display: grid; grid-template-columns: 1fr 1fr 1.6fr; gap: 20px; background: #f2f2f3; margin: 0; padding: 28px; }
+.program-passing, .program-admission-facts { display: grid; grid-template-columns: 1fr 1fr 1.6fr; gap: 20px; }
+.program-admission-facts { background: #f2f2f3; margin: 0; padding: 28px; }
 .program-admission-facts dd { font-size: 40px; line-height: 1.1; }
 .program-admission-facts small { font: 16px/1.3 PermianSans, sans-serif; white-space: nowrap; }
 .program-admission-facts a { display: inline-block; margin-top: 12px; font: 14px/1.3 PermianSans, sans-serif; color: var(--program-ink); }
-.program-passing { display: flex; justify-content: space-between; align-items: center; gap: 24px; margin-bottom: 20px; border: 1px solid var(--program-line); padding: 24px 28px; }
-.program-passing h3 { font: 700 21px/1.2 PermianSlab, serif; }
+.program-passing { align-items: center; margin-bottom: 20px; border: 1px solid var(--program-line); padding: 24px 28px; }
+.program-passing h3 { grid-column: 1 / 3; font: 700 21px/1.2 PermianSlab, serif; }
 .program-passing h3 span { display: block; font: 15px/1.3 PermianSans, sans-serif; color: var(--program-muted); margin-top: 6px; }
-.program-passing dl { display: flex; gap: 44px; margin: 0; }
-.program-passing dd { font-size: 34px; }
+.program-passing dl { display: flex; justify-self: center; gap: 44px; margin: 0; text-align: center; }
+.program-passing dd { font-size: 40px; }
 .program-profiles { margin-bottom: 24px; scroll-margin-top: calc(var(--header-height, 86px) + var(--program-mobile-nav-height, 0px) + 24px); }
 .program-profile { border-block: 1px solid var(--program-line); }
 .program-profiles .program-profile + .program-profile { border-top: 0; }
@@ -214,7 +215,8 @@ html:has(.program-detail) { scroll-padding-top: 0; }
   .program-exam-grid { grid-template-columns: 1fr; }
   .program-admission-facts { grid-template-columns: 1fr 1fr; }
   .program-admission-facts > div:last-child { grid-column: 1 / -1; border-top: 1px solid var(--program-line); padding-top: 20px; }
-  .program-passing { align-items: start; flex-direction: column; }
+  .program-passing { display: flex; align-items: start; flex-direction: column; gap: 24px; }
+  .program-passing dl { text-align: left; }
   .teachers-track { grid-auto-columns: calc((100% - 20px) / 2); }
   .program-employers { grid-template-columns: 1fr; }
   .program-employers figure + figure { border-left: 1px solid var(--program-line); border-top: 0; }
@@ -247,7 +249,7 @@ html:has(.program-detail) { scroll-padding-top: 0; }
   .program-admission-facts { padding: 24px 20px; }
   .program-admission-facts dd { font-size: 36px; }
   .program-passing { padding: 24px 20px; }
-  .program-passing dd { font-size: 32px; }
+  .program-passing dd { font-size: 36px; }
   .program-profile summary { font-size: 21px; }
   .program-profile p { font-size: 18px; }
   .program-outcomes { grid-template-columns: 1fr; }

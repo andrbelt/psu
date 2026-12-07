@@ -13,7 +13,8 @@
   <link rel="stylesheet" href="assets/css/program.css">
   <link rel="stylesheet" href="assets/css/admissions-page.css?v=8">
   <script src="assets/js/main.js" defer></script>
-  <link rel="stylesheet" href="assets/css/lyceum.css?v=2">
+  <link rel="stylesheet" href="assets/css/lyceum.css?v=3">
+  <script src="assets/js/admissions-carousel.js" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="display:none">
@@ -914,6 +915,87 @@
       <a href="https://psu.ru/postuplenie/srednee-obshchee-obrazovanie/priem-v-litsey-pgniu/">Объявления о приёме →</a>
     </div>
   </div>
+
+  <section class="lyceum-section lyceum-figures" aria-labelledby="lyceum-figures-title">
+    <div class="container">
+      <h2 id="lyceum-figures-title">Лицей в цифрах</h2>
+      <ul class="lyceum-figures-list">
+        <li><strong>150</strong><span>учащихся</span></li>
+        <li><strong>32</strong><span>педагога</span></li>
+        <li><strong>5</strong><span>призовых мест заключительного этапа Всероссийской олимпиады школьников в 2026 году</span></li>
+        <li><strong>22</strong><span>100-балльных результатов на ЕГЭ</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="lyceum-section" id="lyceum-news" aria-labelledby="lyceum-news-title">
+    <div class="container">
+      <div class="lyceum-news-heading">
+        <h2 id="lyceum-news-title">Новости</h2>
+        <div class="lyceum-news-controls">
+          <button type="button" aria-label="Предыдущие новости" aria-controls="lyceum-news-track" data-carousel-step="-1" disabled>←</button>
+          <button type="button" aria-label="Следующие новости" aria-controls="lyceum-news-track" data-carousel-step="1" disabled>→</button>
+        </div>
+      </div>
+      <ul class="lyceum-news-track" id="lyceum-news-track" data-admissions-carousel>
+        <li>
+          <article>
+            <a class="lyceum-news-card" href="https://psu.ru/postuplenie/srednee-obshchee-obrazovanie/priem-v-litsey-pgniu/">
+              <img src="assets/images/admissions/lyceum.webp" alt="" loading="lazy" decoding="async">
+              <div class="lyceum-news-copy">
+                <h3>Опубликованы списки зачисленных в Лицей</h3>
+                <time datetime="2026-07-22">22 июля 2026</time>
+              </div>
+            </a>
+          </article>
+        </li>
+        <li>
+          <article>
+            <a class="lyceum-news-card" href="https://openpsu.ru/news#:~:text=%D0%94%D0%95%D0%92%D0%AF%D0%A2%D0%98%D0%9A%D0%9B%D0%90%D0%A1%D0%A1%D0%9D%D0%98%D0%9A%D0%98%20%D0%98%20%D0%98%D0%A5%20%D0%A0%D0%9E%D0%94%D0%98%D0%A2%D0%95%D0%9B%D0%98%2C%20%D0%9E%D0%91%D0%A9%D0%98%D0%99%20%D0%A1%D0%91%D0%9E%D0%A0!">
+              <img src="assets/images/admissions/education.jpg" alt="" loading="lazy" decoding="async">
+              <div class="lyceum-news-copy">
+                <h3>Лицей пригласил девятиклассников на День открытых дверей</h3>
+                <time datetime="2026-02-03">3 февраля 2026</time>
+              </div>
+            </a>
+          </article>
+        </li>
+        <li>
+          <article>
+            <a class="lyceum-news-card" href="https://openpsu.ru/news#:~:text=%D0%9A%D0%A3%D0%91%D0%9E%D0%9A%20%D0%9F%D0%95%D0%A0%D0%9C%D0%A1%D0%9A%D0%9E%D0%93%D0%9E%20%D0%A3%D0%9D%D0%98%D0%92%D0%95%D0%A0%D0%A1%D0%98%D0%A2%D0%95%D0%A2%D0%90%20%D0%9F%D0%9E%20%D0%98%D0%A1%D0%A2%D0%9E%D0%A0%D0%98%D0%98">
+              <img src="assets/images/admissions/faculties.jpg" alt="" loading="lazy" decoding="async">
+              <div class="lyceum-news-copy">
+                <h3>Лицей приглашает школьные команды на Кубок по истории</h3>
+                <time datetime="2025-11-05">5 ноября 2025</time>
+              </div>
+            </a>
+          </article>
+        </li>
+        <li>
+          <article>
+            <a class="lyceum-news-card" href="https://www.chitaitext.ru/novosti/kak-prokhodit-obuchenie-shkolnikov-v-novom-litsee-pgniu-i-chem-on-otlichaetsya-ot-gorodskogo-litseya/">
+              <img src="assets/images/admissions/university-students.jpg" alt="" loading="lazy" decoding="async">
+              <div class="lyceum-news-copy">
+                <h3>Как устроена учёба в Лицее ПГНИУ</h3>
+                <time datetime="2022-10-27">27 октября 2022</time>
+              </div>
+            </a>
+          </article>
+        </li>
+        <li>
+          <article>
+            <a class="lyceum-news-card" href="https://59.ru/text/education/2022/06/15/71411588/">
+              <img src="assets/images/admissions/campus.jpg" alt="" loading="lazy" decoding="async">
+              <div class="lyceum-news-copy">
+                <h3>В Пермском университете объявили первый набор в Лицей</h3>
+                <time datetime="2022-06-15">15 июня 2022</time>
+              </div>
+            </a>
+          </article>
+        </li>
+      </ul>
+    </div>
+  </section>
 
   <section class="lyceum-section" id="lyceum-study" aria-labelledby="lyceum-study-title">
     <div class="container">

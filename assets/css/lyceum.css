@@ -1,9 +1,10 @@
 .lyceum {
   --lyceum-teal: #20ada4;
-  --lyceum-ink: #102c2b;
-  --lyceum-link: #00645e;
-  --lyceum-mist: #edf8f7;
-  --lyceum-line: #b7d8d5;
+  --lyceum-ink: #262422;
+  --lyceum-link: #4c4540;
+  --lyceum-beige: #f5efe6;
+  --lyceum-gray: #f1f1f1;
+  --lyceum-line: #dbd8d3;
   color: var(--lyceum-ink);
   background: #fff;
   font: 400 18px/1.5 PermianSans, sans-serif;
@@ -32,6 +33,7 @@
 }
 .lyceum-hero-content {
   align-self: center;
+  color: #102c2b;
   padding: clamp(34px, 4.5vw, 72px) clamp(24px, 4vw, 60px) clamp(34px, 4.5vw, 72px) 5vw;
 }
 .lyceum h1 {
@@ -47,29 +49,30 @@
   position: sticky;
   top: var(--header-height, 86px);
   z-index: 8;
-  color: #fff;
-  background: var(--lyceum-ink);
+  color: var(--lyceum-ink);
+  background: #fff;
+  border-bottom: 1px solid var(--lyceum-line);
 }
 .lyceum-nav-links { display: flex; flex-wrap: wrap; column-gap: clamp(18px, 5vw, 72px); }
 .lyceum-nav a { display: flex; align-items: center; min-height: 48px; color: inherit; font-weight: 700; text-decoration: none; }
 .lyceum-nav a:hover { text-decoration: underline; }
 .lyceum-nav a:focus-visible { outline-offset: -2px; }
-.lyceum-status { padding: 18px 0; background: var(--lyceum-mist); }
+.lyceum-status { padding: 18px 0; background: var(--lyceum-gray); }
 .lyceum-status-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 24px; }
 
 .lyceum-section { padding-block: 3vw; }
-.lyceum-section-tinted { background: var(--lyceum-mist); }
+.lyceum-section-tinted { background: var(--lyceum-gray); }
 .lyceum p.lyceum-intro { max-width: 65ch; margin: 16px 0 30px; }
 .lyceum-profiles, .lyceum-steps, .lyceum-contact-grid { display: grid; gap: 16px; }
 .lyceum-profiles { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
-.lyceum-class { min-width: 0; border: 1px solid var(--lyceum-line); border-top: 5px solid var(--lyceum-teal); }
+.lyceum-class { min-width: 0; border: 1px solid var(--lyceum-line); border-top: 4px solid var(--lyceum-line); }
 .lyceum-class h3 {
   display: flex;
   align-items: center;
   min-height: 90px;
   padding: 16px 20px;
   overflow-wrap: anywhere;
-  background: var(--lyceum-mist);
+  background: var(--lyceum-beige);
 }
 .lyceum summary {
   display: grid;
@@ -92,7 +95,7 @@
   transform: translateY(-70%) rotate(45deg);
 }
 .lyceum details[open] > summary::after { transform: translateY(-20%) rotate(225deg); }
-.lyceum summary:hover, .lyceum details[open] > summary { background: #e2f2f0; }
+.lyceum summary:hover, .lyceum details[open] > summary { background: var(--lyceum-beige); }
 .lyceum summary:focus-visible { outline-offset: -3px; }
 .lyceum-direction { border-top: 1px solid var(--lyceum-line); }
 .lyceum-direction summary strong { font-size: 20px; }
@@ -119,7 +122,7 @@
   margin-bottom: 14px;
   place-items: center;
   color: #fff;
-  background: #08766f;
+  background: #5e5751;
   font-size: 22px;
   font-weight: 700;
 }
@@ -130,20 +133,89 @@
 .lyceum-faq, .lyceum-faq dd { margin: 0; }
 .lyceum-faq dd + dt { margin-top: 12px; }
 .lyceum-contact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 26px; }
-.lyceum-contact-grid > div { padding: 22px; border-top: 5px solid var(--lyceum-teal); background: var(--lyceum-mist); }
+.lyceum-contact-grid > div { padding: 22px; border-top: 4px solid var(--lyceum-line); background: var(--lyceum-beige); }
 .lyceum address { margin: 10px 0; font-style: normal; }
 .lyceum-contact-grid p { margin-bottom: 8px; }
+
+.lyceum-figures { background: var(--lyceum-beige); }
+.lyceum-figures-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lyceum-figures-list li { padding: clamp(14px, 2vw, 28px); background: #fff; }
+.lyceum-figures-list strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: clamp(44px, 6vw, 88px);
+  line-height: .96;
+  letter-spacing: -.04em;
+}
+.lyceum-figures-list span { display: block; font-size: clamp(15px, 1.4vw, 20px); line-height: 1.3; }
+
+.lyceum-news-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.lyceum-news-controls { display: flex; gap: 8px; }
+.lyceum-news-controls button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--lyceum-line);
+  background: var(--lyceum-beige);
+  color: var(--lyceum-ink);
+  font: inherit;
+  font-size: 22px;
+  cursor: pointer;
+}
+.lyceum-news-controls button:enabled:hover { background: var(--lyceum-gray); }
+.lyceum-news-controls button:disabled { opacity: .4; cursor: default; }
+.lyceum-news-track {
+  --lyceum-news-gap: 16px;
+  --lyceum-news-card-width: calc((100% - var(--lyceum-news-gap) * 2) / 3);
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: var(--lyceum-news-card-width);
+  gap: var(--lyceum-news-gap);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lyceum-news-track::-webkit-scrollbar { display: none; }
+.lyceum-news-track li { min-width: 0; scroll-snap-align: start; }
+.lyceum-news-track article { height: 100%; }
+.lyceum a.lyceum-news-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: var(--lyceum-ink);
+  background: var(--lyceum-gray);
+  text-decoration: none;
+}
+.lyceum-news-card:focus-visible { outline-offset: -3px; }
+.lyceum-news-card:hover h3, .lyceum-news-card:focus-visible h3 { text-decoration: underline; text-underline-offset: .15em; }
+.lyceum-news-card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--lyceum-beige); }
+.lyceum-news-copy { display: grid; align-content: space-between; flex: 1; gap: 12px; padding: 16px; }
+.lyceum-news-copy time { color: #625e59; font-size: 15px; }
 
 @media (max-width: 1000px) {
   .lyceum-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 760px) {
+  .lyceum-figures-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lyceum-news-track { --lyceum-news-card-width: calc((100% - var(--lyceum-news-gap)) / 2); }
   .lyceum-hero, .lyceum-profiles, .lyceum-contact-grid { grid-template-columns: 1fr; }
   .lyceum-hero-photo { aspect-ratio: 16 / 9; }
   .lyceum-hero-content { padding-inline: 5vw; }
   .lyceum-class h3 { min-height: auto; }
 }
 @media (max-width: 480px) {
+  .lyceum-news-track { --lyceum-news-card-width: 100%; }
   .lyceum-steps { grid-template-columns: 1fr; }
   .lyceum-nav a { font-size: 15px; }
 }

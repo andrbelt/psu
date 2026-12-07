@@ -27,14 +27,15 @@
 .lyceum-hero {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  min-height: clamp(440px, 38vw, 610px);
-  background: var(--lyceum-teal);
+  min-height: clamp(360px, 31vw, 480px);
+  background: linear-gradient(110deg, #178a83, #1d9a92 50%, var(--lyceum-teal));
 }
 .lyceum-hero-content {
   align-self: center;
-  padding: clamp(40px, 6vw, 100px) clamp(24px, 4vw, 60px) clamp(40px, 6vw, 100px) 5vw;
+  padding: clamp(34px, 4.5vw, 72px) clamp(24px, 4vw, 60px) clamp(34px, 4.5vw, 72px) 5vw;
 }
 .lyceum h1 {
+  color: #fff;
   font-size: clamp(38px, 5.3vw, 90px);
   line-height: .99;
   letter-spacing: -.035em;
@@ -42,22 +43,6 @@
 .lyceum-hero-content p { max-width: 39ch; margin-top: 24px; font-size: clamp(17px, 1.6vw, 22px); }
 .lyceum-hero-photo { position: relative; }
 .lyceum-hero-photo img { position: absolute; width: 100%; height: 100%; object-fit: cover; object-position: 54% center; }
-.lyceum-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-.lyceum a.lyceum-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 48px;
-  padding: 10px 18px;
-  border: 1px solid var(--lyceum-ink);
-  color: #fff;
-  background: var(--lyceum-ink);
-  font-weight: 700;
-  text-decoration: none;
-}
-.lyceum a.lyceum-button-outline { color: var(--lyceum-ink); background: transparent; }
-.lyceum a.lyceum-button:hover { color: var(--lyceum-ink); background: #fff; }
-
 .lyceum-nav {
   position: sticky;
   top: var(--header-height, 86px);
@@ -72,7 +57,7 @@
 .lyceum-status { padding: 18px 0; background: var(--lyceum-mist); }
 .lyceum-status-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 24px; }
 
-.lyceum-section { padding-block: clamp(52px, 7vw, 108px); }
+.lyceum-section { padding-block: 3vw; }
 .lyceum-section-tinted { background: var(--lyceum-mist); }
 .lyceum p.lyceum-intro { max-width: 65ch; margin: 16px 0 30px; }
 .lyceum-profiles, .lyceum-steps, .lyceum-contact-grid { display: grid; gap: 16px; }
@@ -133,8 +118,8 @@
   height: 40px;
   margin-bottom: 14px;
   place-items: center;
-  color: var(--lyceum-ink);
-  background: var(--lyceum-teal);
+  color: #fff;
+  background: #08766f;
   font-size: 22px;
   font-weight: 700;
 }

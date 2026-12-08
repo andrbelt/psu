@@ -55,11 +55,11 @@
   border-bottom: 1px solid var(--lyceum-line);
   font-family: PermianSlab, serif;
 }
+.lyceum-nav, .lyceum-nav a { transition: none; }
 .lyceum-nav.is-pinned {
   color: #fff;
   background: var(--lyceum-teal);
   border-color: var(--lyceum-teal);
-  text-shadow: 0 1px 2px #075b56;
 }
 .lyceum-nav-links {
   display: flex;
@@ -102,7 +102,6 @@
   overflow-wrap: anywhere;
   color: #fff;
   background: var(--lyceum-teal);
-  text-shadow: 0 1px 2px #075b56;
 }
 .lyceum-class h3 span { position: relative; z-index: 1; }
 .lyceum-class h3::after {

@@ -13,7 +13,8 @@
   <link rel="stylesheet" href="assets/css/program.css">
   <link rel="stylesheet" href="assets/css/admissions-page.css?v=8">
   <script src="assets/js/main.js" defer></script>
-  <link rel="stylesheet" href="assets/css/lyceum.css?v=3">
+  <link rel="stylesheet" href="assets/css/lyceum.css?v=4">
+  <script src="assets/js/lyceum.js" defer></script>
   <script src="assets/js/admissions-carousel.js" defer></script>
 </head>
 <body>
@@ -903,27 +904,29 @@
 
   <nav class="lyceum-nav" aria-label="Разделы страницы Лицея">
     <div class="container lyceum-nav-links">
+      <a href="#lyceum-about">О лицее</a>
+      <a href="#lyceum-news">Новости</a>
       <a href="#lyceum-study">Учёба и профили</a>
       <a href="#lyceum-admission">Как поступить</a>
       <a href="#lyceum-contacts">Контакты</a>
     </div>
   </nav>
 
-  <div class="lyceum-status">
-    <div class="container lyceum-status-inner">
-      <p><strong>Поступление в 10-й класс</strong><br>Сроки и объявления о наборе публикует отборочная комиссия.</p>
-      <a href="https://psu.ru/postuplenie/srednee-obshchee-obrazovanie/priem-v-litsey-pgniu/">Объявления о приёме →</a>
+  <section class="lyceum-section" id="lyceum-about" aria-labelledby="lyceum-about-title">
+    <div class="container">
+      <h2 id="lyceum-about-title">О лицее</h2>
+      <p class="lyceum-about-text">Лицей с углубленным изучением отдельных учебных предметов (Лицей ПГНИУ) открыл свои двери для десятиклассников 1 сентября 2022 года. Ежегодно на обучение в Лицей ПГНИУ принимаются 72 человека.</p>
     </div>
-  </div>
+  </section>
 
   <section class="lyceum-section lyceum-figures" aria-labelledby="lyceum-figures-title">
     <div class="container">
       <h2 id="lyceum-figures-title">Лицей в цифрах</h2>
       <ul class="lyceum-figures-list">
-        <li><strong>150</strong><span>учащихся</span></li>
-        <li><strong>32</strong><span>педагога</span></li>
-        <li><strong>5</strong><span>призовых мест заключительного этапа Всероссийской олимпиады школьников в 2026 году</span></li>
-        <li><strong>22</strong><span>100-балльных результатов на ЕГЭ</span></li>
+        <li><strong>144</strong><span>учащихся</span></li>
+        <li><strong>12</strong><span>педагогов</span></li>
+        <li><strong>90%</strong><span>выпускников поступают в вузы</span></li>
+        <li><strong>2</strong><span>100-балльных результатов на ЕГЭ</span></li>
       </ul>
     </div>
   </section>
@@ -1002,8 +1005,8 @@
       <h2 id="lyceum-study-title">Учёба и профили</h2>
       <p class="lyceum-intro">Три профильных класса, шесть направлений. Открой направление, чтобы посмотреть углублённые предметы, демозадания и учебный план.</p>
       <div class="lyceum-profiles">
-        <article class="lyceum-class">
-          <h3>Естественнонаучный класс</h3>
+        <article class="lyceum-class lyceum-class-science">
+          <h3><span>Естественнонаучный класс</span></h3>
           <details class="lyceum-direction">
             <summary><strong>Биология</strong><span>Вступительное испытание — биология</span></summary>
             <div class="lyceum-detail">
@@ -1027,8 +1030,8 @@
             </div>
           </details>
         </article>
-        <article class="lyceum-class">
-          <h3>Социально-гуманитарный класс</h3>
+        <article class="lyceum-class lyceum-class-humanities">
+          <h3><span>Социально-гуманитарный класс</span></h3>
           <details class="lyceum-direction">
             <summary><strong>География</strong><span>Вступительное испытание — география</span></summary>
             <div class="lyceum-detail">
@@ -1052,8 +1055,8 @@
             </div>
           </details>
         </article>
-        <article class="lyceum-class">
-          <h3>Технологический класс</h3>
+        <article class="lyceum-class lyceum-class-technology">
+          <h3><span>Технологический класс</span></h3>
           <details class="lyceum-direction">
             <summary><strong>Математика</strong><span>Вступительное испытание — математика</span></summary>
             <div class="lyceum-detail">
@@ -1084,7 +1087,7 @@
     </div>
   </section>
 
-  <section class="lyceum-section lyceum-section-tinted" id="lyceum-admission" aria-labelledby="lyceum-admission-title">
+  <section class="lyceum-section" id="lyceum-admission" aria-labelledby="lyceum-admission-title">
     <div class="container">
       <h2 id="lyceum-admission-title">Как поступить</h2>
       <ol class="lyceum-steps">
@@ -1140,13 +1143,17 @@
             </dl>
           </div>
         </details>
-        <details>
-          <summary>Итоги приёма за 2026 год</summary>
-          <div class="lyceum-detail">
-            <a href="https://psu.ru/postuplenie/srednee-obshchee-obrazovanie/priem-v-litsey-pgniu/">Списки зачисленных и приказы на сайте ПГНИУ</a>
-          </div>
-        </details>
       </div>
+    </div>
+  </section>
+
+  <section class="lyceum-section lyceum-section-tinted" id="lyceum-campaign" aria-labelledby="lyceum-campaign-title">
+    <div class="container">
+      <h2 id="lyceum-campaign-title">Приемная кампания – 2026</h2>
+      <ul class="lyceum-document-links">
+        <li><a href="https://psu.ru/files/docs/priem-2026/priem-v-licej/spiski-zachislennyh.pdf">Списки зачисленных по приказу №1575-УЧ от 18 июля 2026 года (pdf)</a></li>
+        <li><a href="https://psu.ru/files/docs/priem-2026/priem-v-licej/spiski-zachislennyh-1598-uch-ot-22-07-2026.pdf">Списки зачисленных по приказу №1598-УЧ от 22 июля 2026 года (pdf)</a></li>
+      </ul>
     </div>
   </section>
 
@@ -1154,6 +1161,14 @@
     <div class="container">
       <h2 id="lyceum-contacts-title">Контакты</h2>
       <div class="lyceum-contact-grid">
+        <div class="lyceum-director">
+          <img src="assets/images/admissions/lyceum-director.webp" width="378" height="480"
+               alt="" loading="lazy" decoding="async">
+          <div>
+            <h3>Вероника Геннадьевна Залещук</h3>
+            <p>Директор лицея, кандидат философских наук</p>
+          </div>
+        </div>
         <div>
           <h3>Отборочная комиссия Лицея</h3>
           <address>

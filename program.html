@@ -11,12 +11,11 @@
   <link rel="stylesheet" href="assets/css/local.css">
   <link rel="stylesheet" href="assets/css/program.css?v=87b95d6">
   <style>
-    .program-hero .program-hero-visual { align-self: center; min-height: 0; padding-bottom: 12px; }
+    .program-hero .program-hero-visual { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto; align-self: center; min-height: 0; gap: 8px; }
+    .program-hero-visual::after { grid-area: 1 / 1 / 2 / 2; z-index: 1; }
     .program-hero-visual .program-hero-track { position: relative; inset: auto; width: 100%; aspect-ratio: 16 / 9; grid-template-rows: minmax(0, 1fr); }
     .program-hero-track iframe { display: block; width: 100%; height: 100%; border: 0; background: #000; }
-    .program-hero-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; }
-    .program-hero-toolbar a { color: var(--program-ink); }
-    .program-hero-toolbar .program-hero-controls { position: static; margin-left: auto; }
+    .program-hero-visual > .program-hero-controls { position: static; justify-self: end; }
   </style>
   <script src="assets/js/main.js" defer></script>
   <script src="assets/js/program.js" defer></script>
@@ -915,13 +914,10 @@
           <img src="assets/images/program/cover_2.jpg" alt="" loading="lazy" decoding="async" width="800" height="600">
           <img src="assets/images/program/cover_3.jpg" alt="" loading="lazy" decoding="async" width="800" height="600">
         </div>
-        <div class="program-hero-toolbar">
-          <a href="https://vkvideo.ru/video-121080596_456239271?list=ln-iJORUFMVkJ0OGfqOPz">Открыть в VK Видео</a>
-          <div class="program-carousel-controls program-hero-controls">
-            <button type="button" class="program-arrow" data-prev aria-label="Предыдущий слайд" aria-controls="track-hero" disabled>←</button>
-            <p class="program-carousel-progress" data-progress aria-live="polite">1 / 4</p>
-            <button type="button" class="program-arrow" data-next aria-label="Следующий слайд" aria-controls="track-hero">→</button>
-          </div>
+        <div class="program-carousel-controls program-hero-controls">
+          <button type="button" class="program-arrow" data-prev aria-label="Предыдущий слайд" aria-controls="track-hero" disabled>←</button>
+          <p class="program-carousel-progress" data-progress aria-live="polite">1 / 4</p>
+          <button type="button" class="program-arrow" data-next aria-label="Следующий слайд" aria-controls="track-hero">→</button>
         </div>
       </div>
     </header>

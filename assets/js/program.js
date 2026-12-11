@@ -58,12 +58,38 @@
     const next = carousel.querySelector('[data-next]');
     const progress = carousel.querySelector('[data-progress]');
     const cards = [...track.children];
+    const video = cards[0].matches('[data-vk-player]') ? cards[0] : null;
+    let player;
+    let videoIsActive = true;
+    if (video) {
+      const connectPlayer = () => {
+        try {
+          player = window.VK.VideoPlayer(video);
+        } catch {
+          return;
+        }
+        const pauseOffscreen = () => {
+          if (!videoIsActive) player.pause();
+        };
+        player.on('inited', pauseOffscreen);
+        player.on('started', pauseOffscreen);
+        pauseOffscreen();
+      };
+      if (window.VK?.VideoPlayer) {
+        connectPlayer();
+        if (!player) video.addEventListener('load', connectPlayer, { once: true });
+      } else document.getElementById('program-vk-player-api')?.addEventListener('load', connectPlayer, { once: true });
+    }
     const behavior = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
     function update() {
       const width = cards[0].getBoundingClientRect().width;
       const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
       const step = width + gap;
       const first = Math.max(0,Math.round(track.scrollLeft / step));
+      if (video) {
+        if (videoIsActive && first > 0) player?.pause();
+        videoIsActive = first === 0;
+      }
       const visible = Math.max(1,Math.floor((track.clientWidth + gap + 1) / step));
       prev.disabled = track.scrollLeft <= 2;
       next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;

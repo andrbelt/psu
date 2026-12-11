@@ -18,7 +18,8 @@
     .program-hero-visual > .program-hero-controls { position: static; justify-self: end; }
   </style>
   <script src="assets/js/main.js" defer></script>
-  <script src="assets/js/program.js" defer></script>
+  <script id="program-vk-player-api" src="https://vk.com/js/api/videoplayer.js" async></script>
+  <script src="assets/js/program.js?v=video-pause" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="display:none">
@@ -909,7 +910,7 @@
       <div class="program-hero-copy"><p class="program-eyebrow">01.03.02 <span>·</span> Бакалавриат</p><h1>Прикладная математика и информатика</h1><p class="program-institute">Институт компьютерных наук и технологий</p><a class="program-back" href="index.html">← Все программы</a></div>
       <div class="program-hero-visual" data-carousel role="group" aria-label="Галерея программы">
         <div class="program-carousel-track program-hero-track" id="track-hero" tabindex="0" role="region" aria-label="Видео и фотографии программы">
-          <iframe src="https://vkvideo.ru/video_ext.php?oid=-121080596&amp;id=456239271&amp;hd=2" title="Видео об образовательной программе" width="1280" height="720" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          <iframe src="https://vkvideo.ru/video_ext.php?oid=-121080596&amp;id=456239271&amp;hd=2&amp;js_api=1" data-vk-player title="Видео об образовательной программе" width="1280" height="720" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
           <img src="assets/images/program/cover_1.jpg" alt="" fetchpriority="high" width="800" height="600">
           <img src="assets/images/program/cover_2.jpg" alt="" loading="lazy" decoding="async" width="800" height="600">
           <img src="assets/images/program/cover_3.jpg" alt="" loading="lazy" decoding="async" width="800" height="600">
@@ -1024,7 +1025,7 @@
             <p>Преподаватели МФТИ читают лекции студентам ПГНИУ в рамках совместной сетевой образовательной программы «Искусственный интеллект и большие данные».</p>
           </div>
         </section>
-        <section class="program-section" id="employers"><div class="program-section-heading"><span aria-hidden="true">06</span><h2>Карьера</h2></div><p class="program-description">Наши выпускники востребованы в аналитике, финансах и искусственном интеллекте.</p><div class="program-salaries"><div><span>Junior</span><strong>100–150 тыс. ₽</strong></div><div><span>Senior</span><strong>250–500 тыс. ₽</strong></div></div><h3 class="program-subheading program-partners-heading">Наши партнеры по трудоустройству</h3><div class="program-employers"><figure class=""><img src="assets/images/program/ertelecom.svg" alt="АО «ЭР-Телеком Холдинг»" loading="lazy" decoding="async" ><figcaption>АО «ЭР-Телеком Холдинг»</figcaption></figure><figure class="employer-inverse"><img src="assets/images/program/pnppk.svg" alt="ПАО «ПНППК»" loading="lazy" decoding="async" ><figcaption>ПАО «ПНППК»</figcaption></figure><figure class="employer-inverse"><img src="assets/images/program/tenlab.svg" alt="ООО «Тен.Лаб»" loading="lazy" decoding="async" ><figcaption>ООО «Тен.Лаб»</figcaption></figure></div>
+        <section class="program-section" id="employers"><div class="program-section-heading"><span aria-hidden="true">06</span><h2>Карьера</h2></div><p class="program-description">Наши выпускники востребованы в аналитике, финансах и искусственном интеллекте.</p><div class="program-salaries"><div><span>Junior</span><strong>100–150 тыс. ₽</strong></div><div><span>Senior</span><strong>250–500 тыс. ₽</strong></div></div><h3 class="program-subheading program-partners-heading">Наши партнеры по трудоустройству</h3><div class="program-employers"><figure class=""><img src="assets/images/program/ertelecom.svg" alt="АО «ЭР-Телеком Холдинг»" loading="lazy" decoding="async" ><figcaption>АО «ЭР-Телеком Холдинг»</figcaption></figure><figure><img src="assets/images/program/pnppk.webp" alt="ПАО «ПНППК»" loading="lazy" decoding="async" ><figcaption>ПАО «ПНППК»</figcaption></figure><figure><img src="assets/images/program/tenlab.webp" alt="ООО «Тен.Лаб»" loading="lazy" decoding="async" ><figcaption>ООО «Тен.Лаб»</figcaption></figure></div>
           <div class="program-alumni" data-carousel aria-labelledby="heading-alumni">
             <div class="program-carousel-heading program-alumni-heading">
               <h3 class="program-subheading" id="heading-alumni">Наши выпускники</h3>

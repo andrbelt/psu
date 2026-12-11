@@ -16,6 +16,12 @@
     .program-hero-visual .program-hero-track { position: relative; inset: auto; width: 100%; aspect-ratio: 16 / 9; grid-template-rows: minmax(0, 1fr); }
     .program-hero-track iframe { display: block; width: 100%; height: 100%; border: 0; background: #000; }
     .program-hero-visual > .program-hero-controls { position: static; justify-self: end; }
+    #about .program-lead { margin-bottom: 12px; }
+    #about .program-about-more { margin-bottom: 24px; }
+    #about .program-about-more > summary { display: list-item; width: fit-content; list-style: none; color: var(--program-red); cursor: pointer; text-decoration: underline; text-underline-offset: 4px; font: 20px/1.5 PermianSans, sans-serif; }
+    #about .program-about-more > summary::-webkit-details-marker { display: none; }
+    #about .program-about-more[open] > summary { margin-bottom: 16px; }
+    #about .program-facts { background-color: #f2f2f2; border-block: 0; padding: 24px; }
   </style>
   <script src="assets/js/main.js" defer></script>
   <script id="program-vk-player-api" src="https://vk.com/js/api/videoplayer.js" async></script>
@@ -928,9 +934,12 @@
         <section class="program-section" id="about" aria-labelledby="heading-about">
           <div class="program-section-heading"><span aria-hidden="true">01</span><h2 id="heading-about">О программе</h2></div>
           <p class="program-lead">«Прикладная математика и информатика» – направление для тех, кто хочет не просто изучать математику и программирование, а использовать их для решения реальных задач. Здесь вы научитесь анализировать данные, строить модели, разрабатывать алгоритмы и создавать цифровые решения, которые помогают компаниям, научным лабораториям и организациям работать эффективнее.</p>
-          <p class="program-description">Суть направления – в соединении точных расчётов и современных технологий. Вы будете учиться смотреть на задачу как на систему: понять, какие данные нужны, как их обработать, какую модель построить, какой алгоритм применить и как оценить полученный результат. Эти навыки востребованы везде, где важны точность, прогнозы, оптимизация и работа с большими объёмами информации.</p>
-          <p class="program-description">Программа готовит специалистов, которые могут работать на стыке математики, IT и анализа данных. После выпуска вы сможете участвовать в проектах по искусственному интеллекту, аналитике, финансовым технологиям, автоматизации процессов и созданию интеллектуальных цифровых продуктов.</p>
-          <p class="program-description">Это направление подойдёт, если вам интересны логика, вычисления, программирование, данные и современные технологии. Здесь вы получите базу, которая позволит развиваться в разных цифровых профессиях – от аналитика данных до специалиста по машинному обучению, разработчика или исследователя.</p>
+          <details class="program-about-more">
+            <summary>Подробнее</summary>
+            <p class="program-description">Суть направления – в соединении точных расчётов и современных технологий. Вы будете учиться смотреть на задачу как на систему: понять, какие данные нужны, как их обработать, какую модель построить, какой алгоритм применить и как оценить полученный результат. Эти навыки востребованы везде, где важны точность, прогнозы, оптимизация и работа с большими объёмами информации.</p>
+            <p class="program-description">Программа готовит специалистов, которые могут работать на стыке математики, IT и анализа данных. После выпуска вы сможете участвовать в проектах по искусственному интеллекту, аналитике, финансовым технологиям, автоматизации процессов и созданию интеллектуальных цифровых продуктов.</p>
+            <p class="program-description">Это направление подойдёт, если вам интересны логика, вычисления, программирование, данные и современные технологии. Здесь вы получите базу, которая позволит развиваться в разных цифровых профессиях – от аналитика данных до специалиста по машинному обучению, разработчика или исследователя.</p>
+          </details>
           <section class="program-profiles" id="profiles" aria-labelledby="heading-profiles">
             <h3 class="program-subheading" id="heading-profiles">Профили</h3>
             <details class="program-profile">

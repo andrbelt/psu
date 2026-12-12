@@ -26,6 +26,16 @@
     #about .program-about-more[open] > summary { margin-bottom: 16px; }
     #about .program-profiles > .program-profile:last-child { border-bottom: 0; }
     #about .program-facts { background-color: #f2f2f2; border-block: 0; padding: 30px 24px; }
+    @media (min-width: 1101px) {
+      #about .program-facts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .program-passing { padding-inline: 27px; }
+      .program-passing dl { width: 100%; justify-content: center; }
+      .program-passing dl > div { flex: 1; }
+      .program-admission-facts > div:last-child { text-align: center; }
+    }
+    @media (max-width: 1100px) {
+      .program-passing dl { align-self: center; text-align: center; }
+    }
   </style>
   <script src="assets/js/main.js" defer></script>
   <script id="program-vk-player-api" src="https://vk.com/js/api/videoplayer.js" async></script>
@@ -955,7 +965,7 @@
               <p>Программа реализуется в сетевой форме.</p>
             </details>
           </section>
-          <dl class="program-facts"><div><dt>Уровень обучения</dt><dd>Бакалавриат</dd></div><div><dt>Язык обучения</dt><dd>Русский</dd></div><div><dt>Форма обучения</dt><dd>Очная</dd></div><div><dt>Срок обучения</dt><dd>4 года</dd></div></dl>
+          <dl class="program-facts"><div><dt>Уровень обучения</dt><dd>Бакалавриат</dd></div><div><dt>Форма обучения</dt><dd>Очная</dd></div><div><dt>Срок обучения</dt><dd>4 года</dd></div></dl>
 </section>
 <section class="program-section" id="admission"><div class="program-section-heading"><span aria-hidden="true">02</span><h2>Как поступить</h2></div><div class="program-exam-grid">
             <div class="program-exam-panel"><h3>Поступление по ЕГЭ <span>Минимальные баллы</span></h3>
@@ -1047,7 +1057,7 @@
               <button type="button" class="program-arrow" data-next aria-label="Наши выпускники: вперёд" aria-controls="track-alumni">→</button>
             </div>
             </div>
-            <div class="program-carousel-track program-alumni-track" id="track-alumni" tabindex="0" role="region" aria-label="Истории выпускников">
+            <div class="program-carousel-track teachers-track" id="track-alumni" tabindex="0" role="region" aria-label="Истории выпускников">
             <article class="program-alumni-card">
               <img src="assets/images/program/alumni-demo-1.jpg" alt="" loading="lazy" decoding="async">
               <div class="program-alumni-copy">

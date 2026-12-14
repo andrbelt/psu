@@ -35,7 +35,9 @@
       .program-passing dl { align-self: center; text-align: center; }
     }
     .program-hero-copy { min-width: 0; }
-    .program-eyebrow { line-height: 1.4; display: block; }
+    .program-eyebrow { line-height: 1.4; display: flex; align-items: center; gap: 4px; }
+    .program-eyebrow a { color: #fff; background: #0077bf; padding: 5px 10px; text-decoration: none; font: inherit; }
+    .program-eyebrow a:hover, .program-eyebrow a:focus-visible { text-decoration: underline; }
     .program-eyebrow span { margin-inline: 6px; }
     .program-detail h1 { overflow-wrap: anywhere; }
     .program-positioning {
@@ -47,12 +49,15 @@
       text-wrap: balance;
     }
     .program-layout { border-top: 0; }
-    .program-summary { background: #f2f2f2; border-block: 1px solid var(--program-ink); }
+    .program-detail .program-summary, .program-detail .related-programs { margin-bottom: 0; }
+    .program-summary { background: #f2f2f2; border: 0; }
+    .program-detail #contacts { margin-bottom: 0; }
+    .program-layout + .related-programs { margin-top: clamp(44px, 5vw, 72px); }
     .summary-grid {
       display: grid;
       grid-template-columns: 1.25fr 1.1fr 1fr 1.05fr;
       padding-block: 32px;
-      align-items: center;
+      align-items: start;
     }
     .summary-grid dl { margin: 0; }
     .summary-grid > * { min-width: 0; padding-inline: clamp(16px, 2vw, 36px); }
@@ -998,7 +1003,7 @@
     <nav class="program-breadcrumbs" aria-label="Хлебные крошки"><a href="/">Главная</a><span aria-hidden="true">/</span><a href="index.html">Абитуриентам</a><span aria-hidden="true">/</span><a href="index.html#results-heading">Образовательные программы</a></nav>
     <header class="program-hero">
       <div class="program-hero-copy">
-        <p class="program-eyebrow">01.03.02 <span>·</span> Институт компьютерных наук и технологий</p>
+        <p class="program-eyebrow">01.03.02 <span>·</span> <a href="https://psu.ru/fakultety/institut-kompyuternykh-nauk-i-tekhnologiy/">Институт компьютерных наук и технологий</a></p>
         <h1>Прикладная математика и информатика</h1>
         <p class="program-positioning">Превращаем математические идеи в цифровые технологии</p>
       </div>
@@ -1070,7 +1075,7 @@
               </ul>
             </div>
             <div class="program-exam-panel">
-              <h3>Поступление после СПО <span>Минимальные баллы</span></h3>
+              <h3>Вступительные испытания после СПО <span>Минимальные баллы</span></h3>
               <ul>
                 <li><span class="program-exam-option"><a href="#">Математика и основы высшей математики</a><strong>40</strong></span></li>
                 <li><span class="program-exam-option"><a href="#">Прикладное программирование</a><strong>40</strong></span></li>

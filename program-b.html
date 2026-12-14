@@ -25,19 +25,11 @@
     #about .program-about-more > summary::-webkit-details-marker { display: none; }
     #about .program-about-more[open] > summary { margin-bottom: 16px; }
     #about .program-profiles > .program-profile:last-child { border-bottom: 0; }
-    @media (min-width: 1101px) {
-      .program-passing { padding-inline: 27px; }
-      .program-passing dl { width: 100%; justify-content: center; }
-      .program-passing dl > div { flex: 1; }
-      .program-admission-facts > div:last-child { text-align: center; }
-    }
-    @media (max-width: 1100px) {
-      .program-passing dl { align-self: center; text-align: center; }
-    }
     .program-hero-copy { min-width: 0; }
     .program-eyebrow { line-height: 1.4; display: flex; align-items: center; gap: 4px; }
     .program-eyebrow a { color: #fff; background: #0077bf; padding: 5px 10px; text-decoration: none; font: inherit; }
-    .program-eyebrow a:hover, .program-eyebrow a:focus-visible { text-decoration: underline; }
+    .program-eyebrow a:hover { text-decoration: none; }
+    .program-eyebrow a:focus-visible { text-decoration: underline; }
     .program-eyebrow span { margin-inline: 6px; }
     .program-detail h1 { overflow-wrap: anywhere; }
     .program-positioning {
@@ -75,7 +67,7 @@
     .summary-study dd { font-size: 19px; }
     .summary-scores h2, .summary-price dt { font: 700 19px/1.2 PermianSlab, serif; color: var(--program-ink); text-transform: none; margin: 0 0 12px; }
     .summary-scores h2 span, .summary-price dd span { display: block; margin-top: 4px; font: 15px/1.3 PermianSans, sans-serif; color: var(--program-muted); }
-    .summary-scores dl { display: flex; gap: 32px; }
+    .summary-scores dl { display: flex; gap: 64px; flex-wrap: wrap; row-gap: 12px; }
     .summary-grid :is(.summary-places, .summary-scores, .summary-price) dd { font-size: clamp(28px, 2.4vw, 38px); }
     .summary-price small { font: 17px/1.2 PermianSans, sans-serif; white-space: nowrap; }
     .program-contact-card .program-bottom { margin-top: 24px; }
@@ -108,7 +100,7 @@
       .summary-grid { padding-block: 24px; row-gap: 18px; }
       .summary-grid > * { padding-inline: 0; }
       .summary-grid > * + * { border-left: 0; border-top: 1px solid #ccc; padding-top: 18px; }
-      .summary-scores dl { gap: 48px; }
+      .summary-scores dl { column-gap: 72px; }
       .related-cards a { gap: 12px; }
     }
   </style>
@@ -1084,8 +1076,6 @@
               <p class="program-exam-profile"><a href="#">Соответствие профиля СПО образовательной программе</a></p>
             </div>
           </div>
-          <div class="program-passing"><h3>Проходной балл <span>по итогам 2026 года</span></h3><dl><div><dt>Бюджет</dt><dd>201</dd></div><div><dt>Платно</dt><dd>172</dd></div></dl></div>
-          <dl class="program-admission-facts"><div><dt>Бюджетные места</dt><dd>90</dd></div><div><dt>Платные места</dt><dd>3</dd></div><div><dt>Стоимость обучения по контракту</dt><dd>215 000 ₽ <small>/ год</small></dd><p class="program-tuition-year">2026/2027 учебный год</p></div></dl>
   <div class="admission-more">
     <details class="admission-accordion"><summary><span>Календарь абитуриента</span></summary><div class="admission-accordion-body"><ol class="admission-calendar"><li><strong>До 1 февраля включительно</strong><p>Подача заявления на выбор предметов ЕГЭ в школе.</p></li><li><strong>20 июня – 25 июля</strong><p>Подача заявлений и документов через Госуслуги, по почте или лично в приёмной комиссии (ул. Букирева, 15).</p></li><li><strong>До 1 августа</strong><p>Подача согласий на зачисление в пределах особой, отдельной, целевой квот</p></li><li><strong>До 5 августа</strong><p>Подача согласий на зачисление по общему конкурсу</p></li><li><strong>7 августа</strong><p>Зачисление на бюджет поступающих по общему конкурсу</p></li></ol></div></details>
     <details class="admission-accordion">

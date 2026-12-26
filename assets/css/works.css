@@ -54,3 +54,15 @@ a.study:hover{background:#ffe4e9}
 @media(max-width:950px){#matches{grid-template-columns:1fr 1fr}.route svg{width:28%}}
 @media(max-width:720px){.routes,#filters,#matches,.career dl{grid-template-columns:1fr;gap:12px}.route span{margin:8px 0 12px}.route svg{max-width:110px}.career .study{padding:14px;flex-wrap:wrap}#detail{padding:20px}.career{font-size:17px}.career h1{font-size:38px}}
 .career .way{min-height:56vh}.career .job-card,.career .study,.career h1,.career h2{overflow-wrap:anywhere}
+.quizBox{background:#fff5da;padding:clamp(18px,3vw,40px);border-radius:20px}
+.quizBox progress{accent-color:#ce1531;display:block;width:100%;height:10px;margin:12px 0 24px}
+.quizBox h2{max-width:980px;font-size:clamp(26px,2.4vw,40px);margin-top:12px}
+.answers,#quizJobs{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+#quizJobs{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.answers button,.traits span{color:#211f29;background:white;padding:15px 10px;border:2px solid transparent;border-radius:12px;line-height:1.2}
+.answers button[aria-pressed=true],#nextQ{background:#c91332;color:#fff}
+.answers button:hover{border-color:#c91332}
+#nextQ:disabled{background:#e2ded2;color:#625f58;cursor:default}
+.traits{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px}
+.career dl>div:nth-child(2){grid-column:1/-1;grid-row:1}
+@media(max-width:850px){.answers,#quizJobs{grid-template-columns:1fr}.answers button{padding:10px}.quizBox p{margin-bottom:14px}.quizBox progress{margin-bottom:12px}}

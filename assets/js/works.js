@@ -22,13 +22,14 @@
     const offers=new Map();
     for(const [id,entry] of Object.entries(exams)){
       const offer=catalog.offers.find(o=>o.programId===id && o.studyMode==='fullTime');
-      if(offer)for(const pid of entry.profiles)offers.set(pid,{offer,shared:entry.profiles.length>1});
+      if(offer)for(const pid of entry.profiles)offers.set(pid,{offer});
     }
     function entrance(p){
-      const {offer,shared}=offers.get(p.id)||{};
-      const row=offer && catalog.admissionResults.find(r=>r.year===2026 && r.funding==='budget' && r.offerIds.includes(offer.id));
-      const score=p.entrance.budget2026 ?? (row?.status==='reported'?row.passingScore:null);
-      const note=score==null?'Нет данных':score+(shared?' · по направлению':'');
+      const {offer}=offers.get(p.id)||{};
+      const {budget2026, budgetStatus}=p.entrance;
+      const note=budget2026==null
+        ? ({noEnrollment:'Нет бюджетных зачислений',unreported:'Балл не указан',missing:'Нет данных по профилю'}[budgetStatus] || 'Нет данных')
+        : budget2026+(budgetStatus==='direction'?' · по направлению':'');
       const req=offer && catalog.competitions.find(c=>c.id===offer.competitionIds.budget)?.examRequirements;
       let examsList=p.entrance.subjects.filter(s=>s!=='Внутреннее испытание');
       let extra=p.entrance.subjects.find(s=>s==='Внутреннее испытание');
@@ -236,7 +237,7 @@
       }
     };
   }
-  fetch('assets/json/works.json?v=3').then(r=>r.json()).then(init).catch(e=>{
+  fetch('assets/json/works.json?v=4').then(r=>r.json()).then(init).catch(e=>{
     $('loading').hidden=false;
     $('loading').textContent='Не удалось загрузить справочник. Обнови страницу.';
     console.error(e);

@@ -14,7 +14,9 @@
           "Профильная математика",
           "Информатика или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5025"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5025",
+        "budget2026": 171,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -32,7 +34,8 @@
           "Информатика или Физика"
         ],
         "source": "program.html",
-        "budget2026": 201
+        "budget2026": 201,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -49,7 +52,9 @@
           "Профильная математика",
           "Информатика или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5026"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5026",
+        "budget2026": null,
+        "budgetStatus": "missing"
       }
     },
     {
@@ -66,7 +71,9 @@
           "Профильная математика",
           "Информатика или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5060"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5060",
+        "budget2026": 195,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -83,7 +90,9 @@
           "Профильная математика",
           "Информатика или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5027"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5027",
+        "budget2026": 175,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -100,7 +109,9 @@
           "Профильная математика",
           "Информатика или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26944"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26944",
+        "budget2026": 194,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -117,7 +128,9 @@
           "Профильная математика",
           "Информатика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26946"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26946",
+        "budget2026": 169,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -134,7 +147,9 @@
           "Профильная математика",
           "Иностранный язык"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26948"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26948",
+        "budget2026": null,
+        "budgetStatus": "noEnrollment"
       }
     },
     {
@@ -151,7 +166,9 @@
           "Профильная математика",
           "Информатика или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5028"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5028",
+        "budget2026": 189,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -168,7 +185,9 @@
           "Профильная математика",
           "Информатика или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5037"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5037",
+        "budget2026": 176,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -185,7 +204,9 @@
           "Физика",
           "Профильная математика или Информатика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5038"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5038",
+        "budget2026": 189,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -202,7 +223,9 @@
           "Физика",
           "Профильная математика или Информатика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5039"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5039",
+        "budget2026": 153,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -219,7 +242,9 @@
           "Химия",
           "Профильная математика или Биология"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5054"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5054",
+        "budget2026": 195,
+        "budgetStatus": "direction"
       }
     },
     {
@@ -236,7 +261,9 @@
           "Химия",
           "Профильная математика или Биология"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5054"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5054",
+        "budget2026": 195,
+        "budgetStatus": "direction"
       }
     },
     {
@@ -253,7 +280,9 @@
           "Химия",
           "Профильная математика или Биология"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5054"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5054",
+        "budget2026": 195,
+        "budgetStatus": "direction"
       }
     },
     {
@@ -270,7 +299,9 @@
           "Химия",
           "Профильная математика или Биология"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5054"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5054",
+        "budget2026": 195,
+        "budgetStatus": "direction"
       }
     },
     {
@@ -287,7 +318,9 @@
           "Химия",
           "Профильная математика или Биология"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5054"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5054",
+        "budget2026": 195,
+        "budgetStatus": "direction"
       }
     },
     {
@@ -304,7 +337,9 @@
           "Химия",
           "Профильная математика или Информатика или Биология или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5055"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5055",
+        "budget2026": 174,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -321,7 +356,9 @@
           "Профильная математика",
           "Информатика или География или Химия или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5019"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5019",
+        "budget2026": 178,
+        "budgetStatus": "direction"
       }
     },
     {
@@ -338,7 +375,9 @@
           "Профильная математика",
           "Информатика или География или Химия или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5019"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5019",
+        "budget2026": 178,
+        "budgetStatus": "direction"
       }
     },
     {
@@ -355,7 +394,9 @@
           "Профильная математика",
           "Информатика или География или Химия или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5019"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5019",
+        "budget2026": 178,
+        "budgetStatus": "direction"
       }
     },
     {
@@ -372,7 +413,9 @@
           "Профильная математика",
           "Информатика или География или Химия или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5019"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5019",
+        "budget2026": 178,
+        "budgetStatus": "direction"
       }
     },
     {
@@ -388,7 +431,9 @@
           "Русский язык",
           "География"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26933"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26933",
+        "budget2026": null,
+        "budgetStatus": "missing"
       }
     },
     {
@@ -405,7 +450,9 @@
           "География",
           "Профильная математика или Информатика или Биология или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5011"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5011",
+        "budget2026": 177,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -422,7 +469,9 @@
           "География",
           "Профильная математика или Информатика или Биология или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5012"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5012",
+        "budget2026": 183,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -439,7 +488,9 @@
           "География",
           "Профильная математика или Информатика или Биология или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5014"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5014",
+        "budget2026": 175,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -456,7 +507,9 @@
           "Иностранный язык",
           "География"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem8237"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem8237",
+        "budget2026": null,
+        "budgetStatus": "missing"
       }
     },
     {
@@ -473,7 +526,9 @@
           "Биология",
           "Профильная математика или Информатика или География или Химия или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5008"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5008",
+        "budget2026": 170,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -490,7 +545,9 @@
           "География",
           "Профильная математика или Информатика или Биология или Химия или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5015"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5015",
+        "budget2026": 168,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -507,7 +564,9 @@
           "Биология",
           "Профильная математика или Информатика или Химия или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5009"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5009",
+        "budget2026": 185,
+        "budgetStatus": "direction"
       }
     },
     {
@@ -524,7 +583,9 @@
           "Биология",
           "Профильная математика или Информатика или Химия или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5009"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5009",
+        "budget2026": 185,
+        "budgetStatus": "direction"
       }
     },
     {
@@ -541,7 +602,9 @@
           "Биология",
           "Профильная математика или Информатика или Химия или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5009"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5009",
+        "budget2026": 185,
+        "budgetStatus": "direction"
       }
     },
     {
@@ -558,7 +621,9 @@
           "Биология",
           "Профильная математика или Информатика или Химия или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5009"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5009",
+        "budget2026": 185,
+        "budgetStatus": "direction"
       }
     },
     {
@@ -575,7 +640,9 @@
           "Профильная математика",
           "Информатика или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5029"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5029",
+        "budget2026": 194,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -592,7 +659,9 @@
           "Профильная математика",
           "Информатика или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem23285"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem23285",
+        "budget2026": 189,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -609,7 +678,9 @@
           "Профильная математика",
           "Информатика или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5031"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5031",
+        "budget2026": 182,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -626,7 +697,9 @@
           "Физика",
           "Профильная математика или Информатика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem23286"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem23286",
+        "budget2026": 164,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -643,7 +716,9 @@
           "Профильная математика",
           "Информатика или География или Химия или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem17958"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem17958",
+        "budget2026": 214,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -660,7 +735,9 @@
           "Профильная математика",
           "Информатика или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5041"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5041",
+        "budget2026": 157,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -677,7 +754,9 @@
           "Биология",
           "Профильная математика или Обществознание"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5048"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5048",
+        "budget2026": 212,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -694,7 +773,9 @@
           "Обществознание",
           "Профильная математика или Биология или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5069"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5069",
+        "budget2026": 218,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -711,7 +792,9 @@
           "Профильная математика",
           "Обществознание или Иностранный язык или Информатика или География или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5059"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5059",
+        "budget2026": 238,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -728,7 +811,9 @@
           "Профильная математика",
           "Обществознание или Иностранный язык или Информатика или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5062"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5062",
+        "budget2026": 242,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -745,7 +830,9 @@
           "Обществознание",
           "Профильная математика или Иностранный язык или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5021"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5021",
+        "budget2026": 240,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -762,7 +849,9 @@
           "Профильная математика",
           "Обществознание или Информатика или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5064"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5064",
+        "budget2026": 236,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -779,7 +868,9 @@
           "Обществознание",
           "Профильная математика или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5050"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5050",
+        "budget2026": 223,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -796,7 +887,9 @@
           "Обществознание",
           "Литература или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5070"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5070",
+        "budget2026": 201,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -813,7 +906,9 @@
           "Обществознание",
           "История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5051"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5051",
+        "budget2026": 200,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -830,7 +925,9 @@
           "Обществознание",
           "Профильная математика или Иностранный язык или Информатика или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5068"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5068",
+        "budget2026": null,
+        "budgetStatus": "unreported"
       }
     },
     {
@@ -847,7 +944,9 @@
           "Обществознание",
           "Профильная математика или Иностранный язык или Информатика или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5068"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5068",
+        "budget2026": null,
+        "budgetStatus": "unreported"
       }
     },
     {
@@ -864,7 +963,9 @@
           "Обществознание",
           "Профильная математика или Иностранный язык или Информатика или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5068"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5068",
+        "budget2026": null,
+        "budgetStatus": "unreported"
       }
     },
     {
@@ -881,7 +982,9 @@
           "История",
           "Обществознание или Иностранный язык или География"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26938"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26938",
+        "budget2026": 238,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -898,7 +1001,9 @@
           "История",
           "Обществознание или Иностранный язык или География"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5022"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5022",
+        "budget2026": 233,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -915,7 +1020,9 @@
           "История",
           "Обществознание или Иностранный язык или Информатика или География"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5023"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5023",
+        "budget2026": 256,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -932,7 +1039,9 @@
           "Обществознание",
           "Иностранный язык или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5042"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5042",
+        "budget2026": null,
+        "budgetStatus": "unreported"
       }
     },
     {
@@ -949,7 +1058,9 @@
           "Литература",
           "Внутреннее испытание"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5043"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5043",
+        "budget2026": null,
+        "budgetStatus": "unreported"
       }
     },
     {
@@ -966,7 +1077,9 @@
           "Литература",
           "Обществознание или Иностранный язык"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5044"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5044",
+        "budget2026": null,
+        "budgetStatus": "unreported"
       }
     },
     {
@@ -983,7 +1096,9 @@
           "Обществознание",
           "Профильная математика или Иностранный язык или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5017"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5017",
+        "budget2026": 217,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1000,7 +1115,9 @@
           "История",
           "Обществознание или Иностранный язык или География"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5018"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5018",
+        "budget2026": 207,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1017,7 +1134,9 @@
           "Обществознание",
           "Иностранный язык или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem16998"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem16998",
+        "budget2026": 197,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1034,7 +1153,9 @@
           "Обществознание",
           "Иностранный язык или Литература или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem19437"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem19437",
+        "budget2026": null,
+        "budgetStatus": "missing"
       }
     },
     {
@@ -1051,7 +1172,9 @@
           "Биология",
           "Профильная математика или Обществознание"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem10454"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem10454",
+        "budget2026": 189,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1068,7 +1191,9 @@
           "Обществознание",
           "Профильная математика или Иностранный язык или Информатика или Биология или География"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem17957"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem17957",
+        "budget2026": 191,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1084,7 +1209,9 @@
           "Русский язык",
           "Биология"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26930"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26930",
+        "budget2026": null,
+        "budgetStatus": "missing"
       }
     },
     {
@@ -1101,7 +1228,9 @@
           "Иностранный язык",
           "Обществознание или Литература или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26939"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26939",
+        "budget2026": 200,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1118,7 +1247,9 @@
           "Иностранный язык",
           "Обществознание или Литература или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26940"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26940",
+        "budget2026": null,
+        "budgetStatus": "missing"
       }
     },
     {
@@ -1135,7 +1266,9 @@
           "Обществознание",
           "Иностранный язык или Литература или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem8254"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem8254",
+        "budget2026": null,
+        "budgetStatus": "missing"
       }
     },
     {
@@ -1152,7 +1285,9 @@
           "Иностранный язык",
           "Химия"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26945"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26945",
+        "budget2026": null,
+        "budgetStatus": "noEnrollment"
       }
     },
     {
@@ -1169,7 +1304,9 @@
           "Обществознание",
           "Иностранный язык или Литература или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5045"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5045",
+        "budget2026": 224,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1186,7 +1323,9 @@
           "Обществознание",
           "Иностранный язык или Информатика или География или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem10453"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem10453",
+        "budget2026": 192,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1203,7 +1342,9 @@
           "Химия",
           "Профильная математика или Обществознание или Иностранный язык или Информатика или Биология"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem10455"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem10455",
+        "budget2026": 169,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1220,7 +1361,9 @@
           "Литература",
           "Обществознание или Иностранный язык"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26941"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26941",
+        "budget2026": null,
+        "budgetStatus": "missing"
       }
     },
     {
@@ -1237,7 +1380,9 @@
           "Литература",
           "Обществознание или Иностранный язык"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5047"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5047",
+        "budget2026": 227,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1254,7 +1399,9 @@
           "Иностранный язык",
           "Обществознание или Литература или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26942"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26942",
+        "budget2026": 234,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1271,7 +1418,9 @@
           "Иностранный язык",
           "Обществознание или Литература или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem19436"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem19436",
+        "budget2026": 246,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1288,7 +1437,9 @@
           "История",
           "Обществознание или Иностранный язык или Информатика или География или Литература"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5024"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5024",
+        "budget2026": 222,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1305,7 +1456,9 @@
           "Обществознание",
           "Иностранный язык или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5052"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5052",
+        "budget2026": 202,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1322,7 +1475,9 @@
           "История",
           "Внутреннее испытание"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem8102"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem8102",
+        "budget2026": null,
+        "budgetStatus": "noEnrollment"
       }
     },
     {
@@ -1339,7 +1494,9 @@
           "Химия",
           "Профильная математика или Биология"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5056"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5056",
+        "budget2026": 198,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1356,7 +1513,9 @@
           "Профильная математика",
           "Информатика или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5030"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5030",
+        "budget2026": 216,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1373,7 +1532,9 @@
           "Профильная математика",
           "Информатика или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5040"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5040",
+        "budget2026": 198,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1390,7 +1551,9 @@
           "Профильная математика",
           "Информатика или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26937"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26937",
+        "budget2026": 178,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1407,7 +1570,9 @@
           "Профильная математика",
           "Информатика или География или Химия или Физика"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem19434"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem19434",
+        "budget2026": 173,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1424,7 +1589,9 @@
           "Биология",
           "Химия"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5058"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5058",
+        "budget2026": 165,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1441,7 +1608,9 @@
           "Иностранный язык",
           "Химия"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem9436"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem9436",
+        "budget2026": null,
+        "budgetStatus": "noEnrollment"
       }
     },
     {
@@ -1458,7 +1627,9 @@
           "Биология",
           "Профильная математика или Обществознание"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5049"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5049",
+        "budget2026": 231,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1475,7 +1646,9 @@
           "Профильная математика",
           "Обществознание или Информатика или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5066"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5066",
+        "budget2026": 233,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1492,7 +1665,9 @@
           "Обществознание",
           "Иностранный язык или Информатика или География или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5067"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5067",
+        "budget2026": 243,
+        "budgetStatus": "reported"
       }
     },
     {
@@ -1509,7 +1684,9 @@
           "Обществознание",
           "Информатика или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5071"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5071",
+        "budget2026": null,
+        "budgetStatus": "noEnrollment"
       }
     },
     {
@@ -1526,7 +1703,9 @@
           "Обществознание",
           "Информатика или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5072"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5072",
+        "budget2026": null,
+        "budgetStatus": "noEnrollment"
       }
     },
     {
@@ -1543,7 +1722,9 @@
           "Обществознание",
           "Информатика или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5072"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5072",
+        "budget2026": null,
+        "budgetStatus": "noEnrollment"
       }
     },
     {
@@ -1560,7 +1741,9 @@
           "Иностранный язык",
           "Обществознание или Литература или История"
         ],
-        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26943"
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26943",
+        "budget2026": null,
+        "budgetStatus": "noEnrollment"
       }
     }
   ],
@@ -10202,5 +10385,15 @@
         "p5038_1"
       ]
     }
+  },
+  "budgetSource2026": {
+    "title": "Итоги приёма в ПГНИУ на 25 сентября 2026 года",
+    "pages": [
+      1,
+      2,
+      3
+    ],
+    "mode": "Очная",
+    "funding": "Бюджет"
   }
 }

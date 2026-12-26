@@ -75,12 +75,28 @@
     let limit=9;
     $('filters').innerHTML=groups.map((label,i)=>'<div><h3>'+esc(label)+'</h3>'+[...new Set(jobs.flatMap(j=>j.tags[i]))].sort((a,b)=>a.localeCompare(b,'ru')).map(t=>'<button aria-pressed="false">'+esc(t)+'</button>').join('')+'</div>').join('');
     function card({j,hits}){return '<button class="job-card" data-job="'+j.id+'"><small>'+esc(j.area)+'</small><strong>'+esc(j.name)+' ↗</strong><span>'+esc(j.description)+'</span><small>'+(hits.length?'Совпало · '+esc(hits.join(', ')):'Подробнее')+'</small></button>';}
+    const schoolSubjects=new Set(jobs.flatMap(j=>j.tags[0]));
+    function rankProfessions(){
+      const bySubject=[...selected].some(t=>schoolSubjects.has(t));
+      const ranked=[];
+      for(const j of jobs){
+        const subjects=j.tags[0].filter(t=>selected.has(t));
+        if(bySubject && !subjects.length) continue;
+        const preferences=j.tags.slice(1).flat().filter(t=>selected.has(t));
+        if(!bySubject && !preferences.length) continue;
+        const extra=preferences.reduce((sum,t)=>sum+j.weights[t],0);
+        const weights=subjects.map(t=>j.weights[t]).sort((a,b)=>b-a);
+        // Keep single-subject routes, reward a strong second subject and
+        // cap the effect of preferences even when many tags are selected.
+        const score=bySubject
+          ? weights.reduce((sum,w,i)=>sum+w*(i===0?1:0.6**i),0)+40*extra/(80+extra)
+          : extra;
+        ranked.push({j,hits:[...subjects,...preferences],score});
+      }
+      return ranked.sort((a,b)=>b.score-a.score||b.hits.length-a.hits.length);
+    }
     function show(){
-      const ranked=jobs.map(j=>{
-        const hits=j.tags.flat().filter(t=>selected.has(t));
-        const score=hits.reduce((sum,t)=>sum+j.weights[t],0);
-        return {j,hits,score};
-      }).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||b.hits.length-a.hits.length);
+      const ranked=rankProfessions();
       $('count').textContent=selected.size?'Подходящие профессии · '+ranked.length:'Выбери хотя бы один тег';
       $('jump').hidden=$('clearTags').hidden=!selected.size;
       $('jump').textContent='К профессиям · '+ranked.length+' ↓';
@@ -237,7 +253,7 @@
       }
     };
   }
-  fetch('assets/json/works.json?v=4').then(r=>r.json()).then(init).catch(e=>{
+  fetch('assets/json/works.json?v=5').then(r=>r.json()).then(init).catch(e=>{
     $('loading').hidden=false;
     $('loading').textContent='Не удалось загрузить справочник. Обнови страницу.';
     console.error(e);

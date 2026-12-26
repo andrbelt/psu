@@ -66,3 +66,9 @@ a.study:hover{background:#ffe4e9}
 .traits{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px}
 .career dl>div:nth-child(2){grid-column:1/-1;grid-row:1}
 @media(max-width:850px){.answers,#quizJobs{grid-template-columns:1fr}.answers button{padding:10px}.quizBox p{margin-bottom:14px}.quizBox progress{margin-bottom:12px}}
+.career .entry-info{display:grid;grid-template-columns:minmax(135px,28%) 1fr;gap:8px 18px;font-size:16px;line-height:1.35;margin-top:14px;padding-top:12px;border-top:1px solid #211f2920}
+.entry-info>span:nth-child(odd){color:#645f68}
+.career .entry-info strong{font:700 18px/1.35 PermianSans,Arial,sans-serif;letter-spacing:normal}
+.career a.study>span{flex:1;min-width:0}
+#intro .entry-info{margin-bottom:24px}
+@media(max-width:600px){.career .entry-info{grid-template-columns:1fr;gap:3px}.entry-info>span:nth-child(odd){font-size:14px}.entry-info>span:nth-child(odd):not(:first-child){margin-top:7px}.career a.study{align-items:flex-start}}

@@ -7,7 +7,15 @@
       "profile": "Математические методы цифровых технологий",
       "level": "Бакалавриат",
       "faculty": "Физико-математический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5025"
+      }
     },
     {
       "id": "p5026_1",
@@ -16,7 +24,16 @@
       "profile": "Программа широкого профиля",
       "level": "Бакалавриат",
       "faculty": "Институт компьютерных наук и технологий",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или Физика"
+        ],
+        "source": "program.html",
+        "budget2026": 201
+      }
     },
     {
       "id": "p5026_2",
@@ -25,7 +42,15 @@
       "profile": "Искусственный интеллект и большие данные (программа реализуется в сетевой форме)",
       "level": "Бакалавриат",
       "faculty": "Институт компьютерных наук и технологий",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5026"
+      }
     },
     {
       "id": "p5060_1",
@@ -34,7 +59,15 @@
       "profile": "Анализ данных и искусственный интеллект в цифровой экономике",
       "level": "Бакалавриат",
       "faculty": "Экономический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5060"
+      }
     },
     {
       "id": "p5027_1",
@@ -43,7 +76,15 @@
       "profile": "Математическое и компьютерное моделирование механических систем и динамических процессов",
       "level": "Бакалавриат",
       "faculty": "Физико-математический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5027"
+      }
     },
     {
       "id": "p26944_1",
@@ -52,7 +93,15 @@
       "profile": "Интеллектуальный анализ данных, программирование и искусственный интеллект",
       "level": "Бакалавриат",
       "faculty": "Физико-математический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26944"
+      }
     },
     {
       "id": "p26946_1",
@@ -61,7 +110,15 @@
       "profile": "Управление данными в экономике",
       "level": "Бакалавриат",
       "faculty": "Экономический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26946"
+      }
     },
     {
       "id": "p26948_1",
@@ -70,7 +127,15 @@
       "profile": "Маркетинг и менеджмент (для иностранных граждан, на английском языке)",
       "level": "Бакалавриат",
       "faculty": "Экономический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Иностранный язык"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26948"
+      }
     },
     {
       "id": "p5028_1",
@@ -79,7 +144,15 @@
       "profile": "Программа широкого профиля",
       "level": "Бакалавриат",
       "faculty": "Институт компьютерных наук и технологий",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5028"
+      }
     },
     {
       "id": "p5037_1",
@@ -88,7 +161,15 @@
       "profile": "Квантовые вычисления и кибербезопасность",
       "level": "Бакалавриат",
       "faculty": "Физико-математический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5037"
+      }
     },
     {
       "id": "p5038_1",
@@ -97,7 +178,15 @@
       "profile": "Фундаментальная физика и математическое моделирование",
       "level": "Бакалавриат",
       "faculty": "Физико-математический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Физика",
+          "Профильная математика или Информатика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5038"
+      }
     },
     {
       "id": "p5039_1",
@@ -106,7 +195,15 @@
       "profile": "Микро- и наноэлектроника. Радиофотоника",
       "level": "Бакалавриат",
       "faculty": "Физико-математический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Физика",
+          "Профильная математика или Информатика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5039"
+      }
     },
     {
       "id": "p5054_1",
@@ -115,7 +212,15 @@
       "profile": "Аналитическая химия",
       "level": "Бакалавриат",
       "faculty": "Химический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Химия",
+          "Профильная математика или Биология"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5054"
+      }
     },
     {
       "id": "p5054_2",
@@ -124,7 +229,15 @@
       "profile": "Биомедицинские технологии",
       "level": "Бакалавриат",
       "faculty": "Химический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Химия",
+          "Профильная математика или Биология"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5054"
+      }
     },
     {
       "id": "p5054_3",
@@ -133,7 +246,15 @@
       "profile": "Технология и переработка полимеров и композитов",
       "level": "Бакалавриат",
       "faculty": "Химический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Химия",
+          "Профильная математика или Биология"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5054"
+      }
     },
     {
       "id": "p5054_4",
@@ -142,7 +263,15 @@
       "profile": "Химическая технология и промышленная безопасность",
       "level": "Бакалавриат",
       "faculty": "Химический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Химия",
+          "Профильная математика или Биология"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5054"
+      }
     },
     {
       "id": "p5054_5",
@@ -151,7 +280,15 @@
       "profile": "Химия",
       "level": "Бакалавриат",
       "faculty": "Химический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Химия",
+          "Профильная математика или Биология"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5054"
+      }
     },
     {
       "id": "p5055_1",
@@ -160,7 +297,15 @@
       "profile": "Функциональные, конструкционные материалы и наноматериалы",
       "level": "Бакалавриат",
       "faculty": "Химический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Химия",
+          "Профильная математика или Информатика или Биология или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5055"
+      }
     },
     {
       "id": "p5019_1",
@@ -169,7 +314,15 @@
       "profile": "Геология",
       "level": "Бакалавриат",
       "faculty": "Геологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или География или Химия или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5019"
+      }
     },
     {
       "id": "p5019_2",
@@ -178,7 +331,15 @@
       "profile": "Геология и геохимия горючих ископаемых",
       "level": "Бакалавриат",
       "faculty": "Геологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или География или Химия или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5019"
+      }
     },
     {
       "id": "p5019_3",
@@ -187,7 +348,15 @@
       "profile": "Геофизика",
       "level": "Бакалавриат",
       "faculty": "Геологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или География или Химия или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5019"
+      }
     },
     {
       "id": "p5019_4",
@@ -196,7 +365,15 @@
       "profile": "Гидрогеология и инженерная геология",
       "level": "Бакалавриат",
       "faculty": "Геологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или География или Химия или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5019"
+      }
     },
     {
       "id": "p26933_1",
@@ -205,7 +382,14 @@
       "profile": "География и территориальное развитие (для иностранных граждан)",
       "level": "Бакалавриат",
       "faculty": "Географический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "География"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26933"
+      }
     },
     {
       "id": "p5011_1",
@@ -214,7 +398,15 @@
       "profile": "География и территориальное развитие",
       "level": "Бакалавриат",
       "faculty": "Географический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "География",
+          "Профильная математика или Информатика или Биология или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5011"
+      }
     },
     {
       "id": "p5012_1",
@@ -223,7 +415,15 @@
       "profile": "Геоинформатика",
       "level": "Бакалавриат",
       "faculty": "Географический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "География",
+          "Профильная математика или Информатика или Биология или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5012"
+      }
     },
     {
       "id": "p5014_1",
@@ -232,7 +432,15 @@
       "profile": "Гидрометеорологические изыскания в строительстве",
       "level": "Бакалавриат",
       "faculty": "Географический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "География",
+          "Профильная математика или Информатика или Биология или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5014"
+      }
     },
     {
       "id": "p8237_1",
@@ -241,7 +449,15 @@
       "profile": "Экологическая инженерия и новая энергетика (программа, реализуемая на английском языке)",
       "level": "Бакалавриат",
       "faculty": "Географический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Иностранный язык",
+          "География"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem8237"
+      }
     },
     {
       "id": "p5008_1",
@@ -250,7 +466,15 @@
       "profile": "Управление земельными ресурсами и биологический контроль окружающей среды",
       "level": "Бакалавриат",
       "faculty": "Биологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Биология",
+          "Профильная математика или Информатика или География или Химия или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5008"
+      }
     },
     {
       "id": "p5015_1",
@@ -259,7 +483,15 @@
       "profile": "Прикладная экология и охрана природы",
       "level": "Бакалавриат",
       "faculty": "Географический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "География",
+          "Профильная математика или Информатика или Биология или Химия или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5015"
+      }
     },
     {
       "id": "p5009_1",
@@ -268,7 +500,15 @@
       "profile": "Биомедицинские технологии",
       "level": "Бакалавриат",
       "faculty": "Биологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Биология",
+          "Профильная математика или Информатика или Химия или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5009"
+      }
     },
     {
       "id": "p5009_2",
@@ -277,7 +517,15 @@
       "profile": "Биоразнообразие и живые системы",
       "level": "Бакалавриат",
       "faculty": "Биологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Биология",
+          "Профильная математика или Информатика или Химия или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5009"
+      }
     },
     {
       "id": "p5009_3",
@@ -286,7 +534,15 @@
       "profile": "Биотехнология",
       "level": "Бакалавриат",
       "faculty": "Биологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Биология",
+          "Профильная математика или Информатика или Химия или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5009"
+      }
     },
     {
       "id": "p5009_4",
@@ -295,7 +551,15 @@
       "profile": "Экспериментальная биология",
       "level": "Бакалавриат",
       "faculty": "Биологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Биология",
+          "Профильная математика или Информатика или Химия или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5009"
+      }
     },
     {
       "id": "p5029_1",
@@ -304,7 +568,15 @@
       "profile": "Программа широкого профиля",
       "level": "Бакалавриат",
       "faculty": "Институт компьютерных наук и технологий",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5029"
+      }
     },
     {
       "id": "p23285_1",
@@ -313,7 +585,15 @@
       "profile": "Программа широкого профиля",
       "level": "Бакалавриат",
       "faculty": "Институт компьютерных наук и технологий",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem23285"
+      }
     },
     {
       "id": "p5031_1",
@@ -322,7 +602,15 @@
       "profile": "Инфокоммуникационные технологии в сервисах и услугах связи",
       "level": "Бакалавриат",
       "faculty": "Институт компьютерных наук и технологий",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5031"
+      }
     },
     {
       "id": "p23286_1",
@@ -331,7 +619,15 @@
       "profile": "Навигация, фотоника и интеллектуальные системы",
       "level": "Бакалавриат",
       "faculty": "Физико-математический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Физика",
+          "Профильная математика или Информатика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem23286"
+      }
     },
     {
       "id": "p17958_1",
@@ -340,7 +636,15 @@
       "profile": "Дистанционное зондирование",
       "level": "Бакалавриат",
       "faculty": "Географический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или География или Химия или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem17958"
+      }
     },
     {
       "id": "p5041_1",
@@ -349,7 +653,15 @@
       "profile": "Материалы микро- и наносистемной техники",
       "level": "Бакалавриат",
       "faculty": "Физико-математический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5041"
+      }
     },
     {
       "id": "p5048_1",
@@ -358,7 +670,15 @@
       "profile": "Без профиля",
       "level": "Бакалавриат",
       "faculty": "Философско-социологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Биология",
+          "Профильная математика или Обществознание"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5048"
+      }
     },
     {
       "id": "p5069_1",
@@ -367,7 +687,15 @@
       "profile": "Урегулирование конфликтов в социально-правовой сфере",
       "level": "Бакалавриат",
       "faculty": "Юридический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Профильная математика или Биология или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5069"
+      }
     },
     {
       "id": "p5059_1",
@@ -376,7 +704,15 @@
       "profile": "Экономика и финансы в бизнесе",
       "level": "Бакалавриат",
       "faculty": "Экономический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Обществознание или Иностранный язык или Информатика или География или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5059"
+      }
     },
     {
       "id": "p5062_1",
@@ -385,7 +721,15 @@
       "profile": "Менеджмент и маркетинг в бизнесе",
       "level": "Бакалавриат",
       "faculty": "Экономический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Обществознание или Иностранный язык или Информатика или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5062"
+      }
     },
     {
       "id": "p5021_1",
@@ -394,7 +738,15 @@
       "profile": "Государственное и муниципальное управление",
       "level": "Бакалавриат",
       "faculty": "Историко-политологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Профильная математика или Иностранный язык или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5021"
+      }
     },
     {
       "id": "p5064_1",
@@ -403,7 +755,15 @@
       "profile": "Бизнес-аналитика",
       "level": "Бакалавриат",
       "faculty": "Экономический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Обществознание или Информатика или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5064"
+      }
     },
     {
       "id": "p5050_1",
@@ -412,7 +772,15 @@
       "profile": "Без профиля",
       "level": "Бакалавриат",
       "faculty": "Философско-социологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Профильная математика или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5050"
+      }
     },
     {
       "id": "p5070_1",
@@ -421,7 +789,15 @@
       "profile": "Система социальной защиты и социально-правовой патронаж",
       "level": "Бакалавриат",
       "faculty": "Юридический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Литература или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5070"
+      }
     },
     {
       "id": "p5051_1",
@@ -430,7 +806,15 @@
       "profile": "Без профиля",
       "level": "Бакалавриат",
       "faculty": "Философско-социологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5051"
+      }
     },
     {
       "id": "p5068_1",
@@ -439,7 +823,15 @@
       "profile": "Гражданское право",
       "level": "Бакалавриат",
       "faculty": "Юридический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Профильная математика или Иностранный язык или Информатика или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5068"
+      }
     },
     {
       "id": "p5068_2",
@@ -448,7 +840,15 @@
       "profile": "Уголовное право",
       "level": "Бакалавриат",
       "faculty": "Юридический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Профильная математика или Иностранный язык или Информатика или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5068"
+      }
     },
     {
       "id": "p5068_3",
@@ -457,7 +857,15 @@
       "profile": "Программа широкого профиля",
       "level": "Бакалавриат",
       "faculty": "Юридический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Профильная математика или Иностранный язык или Информатика или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5068"
+      }
     },
     {
       "id": "p26938_1",
@@ -466,7 +874,15 @@
       "profile": "Политика и история стран Восточной Азии",
       "level": "Бакалавриат",
       "faculty": "Историко-политологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "История",
+          "Обществознание или Иностранный язык или География"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26938"
+      }
     },
     {
       "id": "p5022_1",
@@ -475,7 +891,15 @@
       "profile": "Аналитика и коммуникации в современной политике",
       "level": "Бакалавриат",
       "faculty": "Историко-политологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "История",
+          "Обществознание или Иностранный язык или География"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5022"
+      }
     },
     {
       "id": "p5023_1",
@@ -484,7 +908,15 @@
       "profile": "Новая многополярность и современный мировой порядок",
       "level": "Бакалавриат",
       "faculty": "Историко-политологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "История",
+          "Обществознание или Иностранный язык или Информатика или География"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5023"
+      }
     },
     {
       "id": "p5042_1",
@@ -493,7 +925,15 @@
       "profile": "Без профиля",
       "level": "Бакалавриат",
       "faculty": "Факультет филологии и коммуникации",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Иностранный язык или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5042"
+      }
     },
     {
       "id": "p5043_1",
@@ -502,7 +942,15 @@
       "profile": "Без профиля",
       "level": "Бакалавриат",
       "faculty": "Факультет филологии и коммуникации",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Литература",
+          "Внутреннее испытание"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5043"
+      }
     },
     {
       "id": "p5044_1",
@@ -511,7 +959,15 @@
       "profile": "Контент-менеджмент",
       "level": "Бакалавриат",
       "faculty": "Факультет филологии и коммуникации",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Литература",
+          "Обществознание или Иностранный язык"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5044"
+      }
     },
     {
       "id": "p5017_1",
@@ -520,7 +976,15 @@
       "profile": "Социально-культурный сервис",
       "level": "Бакалавриат",
       "faculty": "Географический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Профильная математика или Иностранный язык или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5017"
+      }
     },
     {
       "id": "p5018_1",
@@ -529,7 +993,15 @@
       "profile": "Технология и организация туроператорских и турагентских услуг",
       "level": "Бакалавриат",
       "faculty": "Географический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "История",
+          "Обществознание или Иностранный язык или География"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5018"
+      }
     },
     {
       "id": "p16998_1",
@@ -538,7 +1010,15 @@
       "profile": "Гостиничная деятельность",
       "level": "Бакалавриат",
       "faculty": "Географический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Иностранный язык или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem16998"
+      }
     },
     {
       "id": "p19437_1",
@@ -547,7 +1027,15 @@
       "profile": "Русский язык как иностранный (китайско-русские коммуникации) (для иностранных граждан)",
       "level": "Бакалавриат",
       "faculty": "Факультет филологии и коммуникации",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Иностранный язык или Литература или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem19437"
+      }
     },
     {
       "id": "p10454_1",
@@ -556,7 +1044,15 @@
       "profile": "Без профиля",
       "level": "Бакалавриат",
       "faculty": "Философско-социологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Биология",
+          "Профильная математика или Обществознание"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem10454"
+      }
     },
     {
       "id": "p17957_1",
@@ -565,7 +1061,15 @@
       "profile": "Биология и Физическая культура",
       "level": "Бакалавриат",
       "faculty": "Биологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Профильная математика или Иностранный язык или Информатика или Биология или География"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem17957"
+      }
     },
     {
       "id": "p26930_1",
@@ -574,7 +1078,14 @@
       "profile": "Биология и Физическая культура (для иностранных граждан)",
       "level": "Бакалавриат",
       "faculty": "Биологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Биология"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26930"
+      }
     },
     {
       "id": "p26939_1",
@@ -583,7 +1094,15 @@
       "profile": "Иностранные языки и Литература",
       "level": "Бакалавриат",
       "faculty": "Факультет филологии и коммуникации",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Иностранный язык",
+          "Обществознание или Литература или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26939"
+      }
     },
     {
       "id": "p26940_1",
@@ -592,7 +1111,15 @@
       "profile": "Иностранные языки и Литература (для иностранных граждан)",
       "level": "Бакалавриат",
       "faculty": "Факультет филологии и коммуникации",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Иностранный язык",
+          "Обществознание или Литература или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26940"
+      }
     },
     {
       "id": "p8254_1",
@@ -601,7 +1128,15 @@
       "profile": "Русский язык и Литература (для иностранных граждан)",
       "level": "Бакалавриат",
       "faculty": "Факультет филологии и коммуникации",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Иностранный язык или Литература или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem8254"
+      }
     },
     {
       "id": "p26945_1",
@@ -610,7 +1145,15 @@
       "profile": "Химия и Биология (для иностранных граждан)",
       "level": "Бакалавриат",
       "faculty": "Химический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Иностранный язык",
+          "Химия"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26945"
+      }
     },
     {
       "id": "p5045_1",
@@ -619,7 +1162,15 @@
       "profile": "Русский язык как иностранный и Китайский язык",
       "level": "Бакалавриат",
       "faculty": "Факультет филологии и коммуникации",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Иностранный язык или Литература или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5045"
+      }
     },
     {
       "id": "p10453_1",
@@ -628,7 +1179,15 @@
       "profile": "История и География",
       "level": "Бакалавриат",
       "faculty": "Историко-политологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Иностранный язык или Информатика или География или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem10453"
+      }
     },
     {
       "id": "p10455_1",
@@ -637,7 +1196,15 @@
       "profile": "Химия и Биология",
       "level": "Бакалавриат",
       "faculty": "Химический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Химия",
+          "Профильная математика или Обществознание или Иностранный язык или Информатика или Биология"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem10455"
+      }
     },
     {
       "id": "p26941_1",
@@ -646,7 +1213,15 @@
       "profile": "Русская филология (для иностранных граждан)",
       "level": "Бакалавриат",
       "faculty": "Факультет филологии и коммуникации",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Литература",
+          "Обществознание или Иностранный язык"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26941"
+      }
     },
     {
       "id": "p5047_1",
@@ -655,7 +1230,15 @@
       "profile": "Русская филология",
       "level": "Бакалавриат",
       "faculty": "Факультет филологии и коммуникации",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Литература",
+          "Обществознание или Иностранный язык"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5047"
+      }
     },
     {
       "id": "p26942_1",
@@ -664,7 +1247,15 @@
       "profile": "Иностранные языки и межкультурная коммуникация (английский язык)",
       "level": "Бакалавриат",
       "faculty": "Факультет филологии и коммуникации",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Иностранный язык",
+          "Обществознание или Литература или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26942"
+      }
     },
     {
       "id": "p19436_1",
@@ -673,7 +1264,15 @@
       "profile": "Восточные языки (китайский и японский)",
       "level": "Бакалавриат",
       "faculty": "Факультет филологии и коммуникации",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Иностранный язык",
+          "Обществознание или Литература или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem19436"
+      }
     },
     {
       "id": "p5024_1",
@@ -682,7 +1281,15 @@
       "profile": "Без профиля",
       "level": "Бакалавриат",
       "faculty": "Историко-политологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "История",
+          "Обществознание или Иностранный язык или Информатика или География или Литература"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5024"
+      }
     },
     {
       "id": "p5052_1",
@@ -691,7 +1298,15 @@
       "profile": "Без профиля",
       "level": "Бакалавриат",
       "faculty": "Философско-социологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Иностранный язык или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5052"
+      }
     },
     {
       "id": "p8102_1",
@@ -700,7 +1315,15 @@
       "profile": "Графический дизайн",
       "level": "Бакалавриат",
       "faculty": "Философско-социологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "История",
+          "Внутреннее испытание"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem8102"
+      }
     },
     {
       "id": "p5056_1",
@@ -709,7 +1332,15 @@
       "profile": "Без профиля",
       "level": "Специалитет",
       "faculty": "Химический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Химия",
+          "Профильная математика или Биология"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5056"
+      }
     },
     {
       "id": "p5030_1",
@@ -718,7 +1349,15 @@
       "profile": "Разработка защищенного программного обеспечения",
       "level": "Специалитет",
       "faculty": "Институт компьютерных наук и технологий",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5030"
+      }
     },
     {
       "id": "p5040_1",
@@ -727,7 +1366,15 @@
       "profile": "Безопасность значимых объектов критической информационной инфраструктуры (по отрасли или в сфере профессиональной деятельности)",
       "level": "Специалитет",
       "faculty": "Институт компьютерных наук и технологий",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5040"
+      }
     },
     {
       "id": "p26937_1",
@@ -736,7 +1383,15 @@
       "profile": "Информационная безопасность финансовых и экономических структур",
       "level": "Специалитет",
       "faculty": "Институт компьютерных наук и технологий",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26937"
+      }
     },
     {
       "id": "p19434_1",
@@ -745,7 +1400,15 @@
       "profile": "Геофизические методы поисков и разведки месторождений полезных ископаемых",
       "level": "Специалитет",
       "faculty": "Геологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Информатика или География или Химия или Физика"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem19434"
+      }
     },
     {
       "id": "p5058_1",
@@ -754,7 +1417,15 @@
       "profile": "Без профиля",
       "level": "Специалитет",
       "faculty": "Химический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Биология",
+          "Химия"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5058"
+      }
     },
     {
       "id": "p9436_1",
@@ -763,7 +1434,15 @@
       "profile": "Фармация (программа, реализуемая на английском языке)",
       "level": "Специалитет",
       "faculty": "Химический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Иностранный язык",
+          "Химия"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem9436"
+      }
     },
     {
       "id": "p5049_1",
@@ -772,7 +1451,15 @@
       "profile": "Патопсихологическая диагностика и психотерапия",
       "level": "Специалитет",
       "faculty": "Философско-социологический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Биология",
+          "Профильная математика или Обществознание"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5049"
+      }
     },
     {
       "id": "p5066_1",
@@ -781,7 +1468,15 @@
       "profile": "Экономическая безопасность бизнеса и государства",
       "level": "Специалитет",
       "faculty": "Экономический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Профильная математика",
+          "Обществознание или Информатика или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5066"
+      }
     },
     {
       "id": "p5067_1",
@@ -790,7 +1485,15 @@
       "profile": "Внешнеэкономическая деятельность",
       "level": "Специалитет",
       "faculty": "Экономический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Иностранный язык или Информатика или География или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5067"
+      }
     },
     {
       "id": "p5071_1",
@@ -799,7 +1502,15 @@
       "profile": "Криминалистические экспертизы",
       "level": "Специалитет",
       "faculty": "Юридический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Информатика или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5071"
+      }
     },
     {
       "id": "p5072_1",
@@ -808,7 +1519,15 @@
       "profile": "Судебная деятельность",
       "level": "Специалитет",
       "faculty": "Юридический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Информатика или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5072"
+      }
     },
     {
       "id": "p5072_2",
@@ -817,7 +1536,15 @@
       "profile": "Прокурорская деятельность",
       "level": "Специалитет",
       "faculty": "Юридический факультет",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Обществознание",
+          "Информатика или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem5072"
+      }
     },
     {
       "id": "p26943_1",
@@ -826,7 +1553,15 @@
       "profile": "Лингвистическое обеспечение межгосударственных отношений (английский, китайский и корейский языки)",
       "level": "Специалитет",
       "faculty": "Факультет филологии и коммуникации",
-      "status": "draft"
+      "status": "draft",
+      "entrance": {
+        "subjects": [
+          "Русский язык",
+          "Иностранный язык",
+          "Обществознание или Литература или История"
+        ],
+        "source": "https://tabiturient.ru/vuzu/psu/proxodnoi/#elem26943"
+      }
     }
   ],
   "professions": [

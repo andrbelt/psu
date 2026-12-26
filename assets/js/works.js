@@ -16,6 +16,31 @@
     $('loading').hidden=true;
     const profiles = new Map(programs.map(p=>[p.id,p]));
     const name = p => ['Без профиля','Программа широкого профиля',p.direction].includes(p.profile)?p.direction:p.profile;
+    // Keep the 2026 result separate from the current exam requirements.
+    const catalog=window.ADMISSIONS_DATA;
+    const subjects=new Map(catalog.catalogs.subjects.map(s=>[s.id,s.label]));
+    const offers=new Map();
+    for(const [id,entry] of Object.entries(exams)){
+      const offer=catalog.offers.find(o=>o.programId===id && o.studyMode==='fullTime');
+      if(offer)for(const pid of entry.profiles)offers.set(pid,{offer,shared:entry.profiles.length>1});
+    }
+    function entrance(p){
+      const {offer,shared}=offers.get(p.id)||{};
+      const row=offer && catalog.admissionResults.find(r=>r.year===2026 && r.funding==='budget' && r.offerIds.includes(offer.id));
+      const score=p.entrance.budget2026 ?? (row?.status==='reported'?row.passingScore:null);
+      const note=score==null?'Нет данных':score+(shared?' · по направлению':'');
+      const req=offer && catalog.competitions.find(c=>c.id===offer.competitionIds.budget)?.examRequirements;
+      let examsList=p.entrance.subjects.filter(s=>s!=='Внутреннее испытание');
+      let extra=p.entrance.subjects.find(s=>s==='Внутреннее испытание');
+      if(req){
+        const groups=[[req.russian],[req.primary],req.choice];
+        examsList=groups.map(group=>group.filter(e=>e.type==='ege').map(e=>subjects.get(e.subjectId)).join(' или ')).filter(Boolean);
+        extra=groups.flat().find(e=>e.type==='dvi')?.title;
+      }
+      const labels=examsList.map(s=>s.includes(' или ')?'('+s+')':s).join(' + ');
+      return '<span class="entry-info"><span>Проходной балл · бюджет 2026 · очно</span><strong>'+esc(note)+'</strong><span>ЕГЭ</span><span>'+esc(labels)+'</span>'+
+        (extra?'<span>Дополнительно</span><span>'+esc(extra)+'</span>':'')+'</span>';
+    }
     const key = new URLSearchParams(location.search).get('program');
     if(key){
       const exam=Object.hasOwn(exams,key)?exams[key]:null;
@@ -24,7 +49,7 @@
       document.title=title+' — ПГНИУ';
       $('intro').innerHTML='<a class="backlink" href="works.html">← К выбору профессии</a><br><br><h1>'+esc(title)+'</h1>'+list.map(p=>{
         const careers=jobs.filter(j=>j.programs[p.id]).sort((a,b)=>b.programs[p.id]-a.programs[p.id]);
-        return '<h3>'+esc(p.code+' · '+p.direction)+'</h3><p>'+esc(p.level+' · '+p.faculty)+'</p><p>Профиль — '+esc(p.profile)+'</p><b>Возможные профессии</b>'+careers.map(j=>'<div class="study"><span>'+esc(j.name)+'<small>'+esc(j.description)+'</small></span></div>').join('');
+        return '<h3>'+esc(p.code+' · '+p.direction)+'</h3><p>'+esc(p.level+' · '+p.faculty)+'</p><p>Профиль — '+esc(p.profile)+'</p>'+entrance(p)+'<b>Возможные профессии</b>'+careers.map(j=>'<div class="study"><span>'+esc(j.name)+'<small>'+esc(j.description)+'</small></span></div>').join('');
       }).join('')+'<aside>Предварительные сведения. Перечень профилей уточняется.</aside>';
       return;
     }
@@ -40,9 +65,9 @@
     fixLinks();
     function bio(j){
       const fields=[['Полезные предметы',j.tags[0]],['Чем заниматься',j.activityText],['Условия работы',j.work_conditions],['Где работать',j.employer_types]];
-      return '<small>'+esc(j.area)+'</small><h2 id="jobTitle">'+esc(j.name)+'</h2><p>'+esc(j.description)+'</p><dl>'+fields.map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+esc(Array.isArray(v)?v.join(', '):v)+'</dd></div>').join('')+'</dl><h3>Программы ПГНИУ</h3><aside>Балл показывает близость программы к профессии. Оценки предварительные.</aside>'+Object.entries(j.programs).sort((a,b)=>b[1]-a[1]).map(([id,v])=>{
+      return '<small>'+esc(j.area)+'</small><h2 id="jobTitle">'+esc(j.name)+'</h2><p>'+esc(j.description)+'</p><dl>'+fields.map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+esc(Array.isArray(v)?v.join(', '):v)+'</dd></div>').join('')+'</dl><h3>Программы ПГНИУ</h3>'+Object.entries(j.programs).sort((a,b)=>b[1]-a[1]).map(([id])=>{
         const p=profiles.get(id);
-        return '<a class="study" href="'+link(id)+'"><span><small>'+esc(p.code+' · '+p.level+' · '+p.faculty)+'</small>'+esc(name(p))+'</span><b>'+v+' / 100 ↗</b></a>';
+        return '<a class="study" href="'+link(id)+'"><span><small>'+esc(p.code+' · '+p.level+' · '+p.faculty)+'</small>'+esc(name(p)) +entrance(p)+'</span><b aria-hidden="true">↗</b></a>';
       }).join('');
     }
     const selected=new Set();
@@ -211,7 +236,7 @@
       }
     };
   }
-  fetch('assets/json/works.json?v=2').then(r=>r.json()).then(init).catch(e=>{
+  fetch('assets/json/works.json?v=3').then(r=>r.json()).then(init).catch(e=>{
     $('loading').hidden=false;
     $('loading').textContent='Не удалось загрузить справочник. Обнови страницу.';
     console.error(e);

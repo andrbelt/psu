@@ -89,6 +89,25 @@
  .geo h2{margin-bottom:18px}
  .geo summary{font-size:22px}
 }
+
+.geo #news{padding:clamp(32px,4vw,60px) 0;border-top:1px solid var(--line)}
+.geo .news-head{display:flex;align-items:center;gap:8px;margin-bottom:22px}
+.geo .news-head h2{margin:0 auto 0 0}
+.geo .news-head button{display:grid;place-items:center;cursor:pointer;background:white;color:var(--accent);border:1px solid currentColor;width:44px;height:44px;padding:0}
+.geo .news-head button:enabled:hover{color:white;background:var(--accent);border-color:var(--accent)}
+.geo .news-head button:disabled{color:#a5b7ad;cursor:default}
+.geo #news-range{margin-right:10px;font-size:16px;font-variant-numeric:tabular-nums}
+.geo #news-track{--gap:24px;--count:3;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% + var(--gap))/var(--count) - var(--gap));gap:var(--gap);overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#94bfa6 transparent;padding-bottom:12px}
+.geo #news-track article{scroll-snap-align:start;min-width:0}
+.geo #news-track a{display:block;height:100%;padding:18px 22px 26px;background:#f6f5eb;border-top:3px solid var(--accent);color:var(--ink);text-decoration:none}
+.geo #news-track a:focus-visible{outline-offset:-3px}
+.geo #news-track a:hover{background:#edf5ee}
+.geo #news-track a:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.geo #news-track a div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;color:var(--accent);font-size:16px;margin-bottom:20px}
+.geo #news-track time{color:#53675d}
+.geo #news-track h3{margin:0;font:700 clamp(20px,1.55vw,24px)/1.26 PermianSlab, sans-serif}
+@media(max-width:980px){.geo #news-track{--count:2;--gap:18px}}
+@media(max-width:640px){.geo #news-track{--count:1;--gap:14px}.geo #news-range{margin-right:0;font-size:14px}.geo .news-head{gap:5px}}
 </style>
 </head>
 <body>
@@ -1012,7 +1031,7 @@
 </div>
 </section>
 <nav aria-label="Разделы географического факультета"><div class="container">
-<a href="#field">Практики</a><a href="#students">Студентам</a><a href="#degrees">Поступающим</a><a href="#labs">Исследования</a><a href="#departments">Кафедры</a><a href="#office">Деканат</a>
+<a href="#field">Практики</a><a href="#students">Студентам</a><a href="#news">Новости</a><a href="#degrees">Поступающим</a><a href="#labs">Исследования</a><a href="#departments">Кафедры</a><a href="#office">Деканат</a>
 </div></nav>
 <div class="container">
 <section class="spread">
@@ -1026,7 +1045,90 @@
 <a href="https://psu.ru/fakultety/geograficheskiy-fakultet/dekanat/#documents">Документы деканата</a>
 <a href="mailto:geography@psu.ru?subject=Справка">Запросить справку по почте</a>
 <a href="#egis">Консультации по курсовым и ВКР</a>
-</aside></section></div>
+</aside></section>
+<section id="news" aria-labelledby="news-title">
+  <div class="news-head">
+    <h2 id="news-title">Новости</h2>
+    <span id="news-range" aria-live="polite" aria-atomic="true"></span>
+    <button type="button" aria-label="Предыдущая новость" aria-controls="news-track" disabled>
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+    </button>
+    <button type="button" aria-label="Следующая новость" aria-controls="news-track">
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+    </button>
+  </div>
+  <div id="news-track" tabindex="0" role="group" aria-label="Новости факультета">
+    <article>
+      <a href="https://psu.ru/news/uchenyy-geograficheskogo-fakulteta-udostoen-prestizhnoy-premii-v-oblasti-paleogeografii/">
+        <div><time datetime="2026-10-15">15.10.2026</time><span>Награды</span></div>
+        <h3>Ученый географического факультета удостоен престижной премии в области палеогеографии</h3>
+      </a>
+    </article>
+    <article>
+      <a href="https://psu.ru/news/v-vizit-tsentrakh-zelenogo-koltsa-prokhodit-nedelya-geografii-ot-ekspertov-pgniu/">
+        <div><time datetime="2026-09-22">22.09.2026</time><span>События</span></div>
+        <h3>В визит-центрах «Зеленого кольца» проходит неделя географии от экспертов ПГНИУ</h3>
+      </a>
+    </article>
+    <article>
+      <a href="https://psu.ru/news/uchenyy-permskogo-universiteta-priglashaet-uslyshat-letuchikh-myshey/">
+        <div><time datetime="2026-09-17">17.09.2026</time><span>События</span></div>
+        <h3>Ученый Пермского университета приглашает услышать летучих мышей</h3>
+      </a>
+    </article>
+    <article>
+      <a href="https://psu.ru/news/professor-andrey-shikhov-prinyal-uchastie-v-sozdanii-bazy-dannykh-dlya-prognozirovaniya-razrushiteln/">
+        <div><time datetime="2026-09-17">17.09.2026</time><span>Метеорология</span></div>
+        <h3>Профессор Андрей Шихов принял участие в создании базы данных для прогнозирования разрушительных шквалов</h3>
+      </a>
+    </article>
+    <article>
+      <a href="https://psu.ru/news/uchyenye-pgniu-sozdayut-tsifrovoy-portal-po-uchyetu-letuchikh-myshey-permskogo-kraya/">
+        <div><time datetime="2026-08-28">28.08.2026</time><span>Проекты</span></div>
+        <h3>Учёные ПГНИУ создают цифровой портал по учёту летучих мышей Пермского края</h3>
+      </a>
+    </article>
+    <article>
+      <a href="https://psu.ru/news/ekologi-pgniu-proveli-biomonitoring-kachestva-vozdukha-v-solikamske-bereznikakh-i-gubakhe/">
+        <div><time datetime="2026-08-19">19.08.2026</time><span>Экология</span></div>
+        <h3>Экологи ПГНИУ провели биомониторинг качества воздуха в Соликамске, Березниках и Губахе</h3>
+      </a>
+    </article>
+  </div>
+</section>
+<script>
+(() => {
+  const track = document.getElementById('news-track');
+  const range = document.getElementById('news-range');
+  const [prev, next] = document.querySelectorAll('.news-head button');
+  const cards = track.children;
+  const step = () => cards[1].getBoundingClientRect().left - cards[0].getBoundingClientRect().left;
+  const current = () => Math.round(track.scrollLeft / step());
+  function update() {
+    const count = Number(getComputedStyle(track).getPropertyValue('--count'));
+    const first = current();
+    prev.disabled = first === 0;
+    next.disabled = first + count >= cards.length;
+    const label = (count === 1 ? first + 1 : (first + 1) + '–' + (first + count)) + ' из ' + cards.length;
+    if (range.textContent !== label) range.textContent = label;
+  }
+  function move(delta) {
+    track.scrollTo({left: (current() + delta) * step(),
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+  }
+  prev.onclick = () => move(-1);
+  next.onclick = () => move(1);
+  track.addEventListener('keydown', event => {
+    if (event.target !== track || !['ArrowRight','ArrowLeft'].includes(event.key)) return;
+    event.preventDefault();
+    move(event.key === 'ArrowRight' ? 1 : -1);
+  });
+  track.addEventListener('scroll', update, {passive:true});
+  new ResizeObserver(update).observe(track);
+  update();
+})();
+</script>
+</div>
 <section class="study" id="degrees"><div class="container">
 <header><h2>Направления подготовки</h2><a href="index.html#programs">Подбор по предметам ЕГЭ</a></header>
 

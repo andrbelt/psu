@@ -14,52 +14,79 @@
   <link rel="stylesheet" href="assets/css/admissions-page.css?v=8">
   <script src="assets/js/main.js" defer></script>
 <style>
-/* Локальные стили факультета. Остальные компоненты общие с index.html. */
-.geo {font:18px/1.45 PermianSans,sans-serif;--red:var(--admission-red)}
-.geo .admissions-hero{min-height:clamp(390px,35vw,550px)}
-.geo .admissions-hero-content{padding-block:58px}
-.geo .admissions-hero h1{font-size:clamp(31px,6.1vw,96px);font-weight:700}
-.geo .admissions-hero::after{background:linear-gradient(90deg,#18171ae6,#17141a88 52%,#17141a22)}
-.geo .admissions-hero p{margin:22px 0 0;max-width:570px;font:inherit;color:white}
-.geo .geo-section{padding-block:clamp(38px,5vw,76px)}
-.geo h2{font:700 clamp(32px,3.8vw,60px)/1.08 PermianSans,sans-serif;margin:0 0 30px;text-transform:none}
-.geo h2 span,.geo sup,.geo-link:hover,.geo summary:hover{color:var(--red)}
-.geo-grid,.geo-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px}
-.geo-stats{grid-template-columns:repeat(4,1fr);padding-block:30px;border-bottom:1px solid #ccc}
-.geo-stats strong{display:block;color:var(--red);font-size:clamp(36px,4vw,60px);line-height:1.1}
-.geo-link,.geo summary{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px 0;border-top:1px solid #ccc;color:inherit;text-decoration:none;font:700 22px/1.2 PermianSans,sans-serif;cursor:pointer}
-.geo-link:after,.geo summary:after{content:"↗";color:var(--red);font:26px Arial}
-.geo-link small{display:block;font:17px/1.35 PermianSans,sans-serif;color:#555;margin-top:8px}
-.geo summary{justify-content:flex-start;font-size:26px;list-style:none}
-.geo summary::-webkit-details-marker{display:none}
-.geo summary:after{content:"+";margin-left:auto}
-.geo details[open]>summary:after{content:"−"}
-.geo sup{font-size:16px}
-.geo .geo-extra summary{font-size:18px}
-.geo-band{background:#f2f2f2}
-.geo-box{padding:clamp(22px,3vw,46px);background:white;display:flex;flex-direction:column;align-items:flex-start}
-.geo-box h3{font:700 28px/1.12 PermianSans,sans-serif;margin:0}
-.geo-box p,.geo-contact p{margin:18px 0 28px;font:inherit}
-.geo-box a{margin-top:auto;color:var(--red);font-weight:bold}
-.geo-contact{background:var(--red);color:white}
-.geo-contact a,.geo-contact h2,.geo-contact p{color:white}
-.geo-contact a:after{color:white}
-.geo-contact a:hover{text-decoration:underline}
-.geo-contact a:focus-visible{outline-color:white}
+/* Палитра ПГНИУ. Для каждого факультета выбирается свой акцент. */
+.geo {
+ --university:#ce1531; --biology:#6fb738; --geography:#0b7e42; --geology:#eda01e;
+ --iknt:#0077bf; --history:#d8432b; --philology:#01405c; --physics-math:#e0572b;
+ --sociology:#136db8; --chemistry:#0099e2; --economics:#00808f; --law:#51255c;
+ --accent:var(--geography); --ink:#153e34; --line:#c9d9cf;
+ color:var(--ink);font:19px/1.48 PermianSans,sans-serif;background:white;
+}
+.geo :is(h1,h2,h3,p,section,figure){margin:0;color:inherit;text-transform:none;letter-spacing:normal}
+.geo p{font:inherit}
+.geo a{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;text-decoration-color:#8fbd9f}
+.geo a:hover{color:var(--ink);text-decoration-color:currentColor}
+.geo :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.geo [id]{scroll-margin-top:calc(var(--header-height,86px) + 32px)}
+.geo .scene{background:#f6f5eb;position:relative;isolation:isolate;overflow:hidden}
+.geo .land{position:absolute;height:100%;width:auto;right:0;bottom:0;z-index:-1;max-width:none}
+.geo .intro{padding-block:clamp(44px,5vw,88px)}
+.geo h1{font-size:clamp(42px,5.25vw,102px);line-height:1.04;font-weight:700;color:#104b36}
+.geo .intro p{max-width:38%;margin-top:24px;font-size:clamp(18px,1.52vw,25px);line-height:1.38}
+.geo .intro a{display:inline-block;margin:26px 26px 0 0;font-weight:bold}
+.geo nav{background:var(--accent)}
+.geo nav div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px;padding-block:15px}
+.geo nav a{color:white;font-weight:bold;text-decoration:none}
+.geo nav a:hover{text-decoration:underline}
+.geo nav a:focus-visible{outline-color:white}
+.geo .spread,.geo .geo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5vw}
+.geo .spread{grid-template-columns:1.65fr 1fr;padding-block:clamp(40px,5vw,82px)}
+.geo h2{font-size:clamp(32px,3.2vw,56px);line-height:1.12;margin-bottom:24px}
+.geo h3{font:700 24px/1.2 PermianSans,sans-serif;margin-bottom:10px}
+.geo article p{margin-bottom:18px;max-width:62ch}
+.geo aside{border-left:1px solid var(--line);padding-left:4vw}
+.geo aside a,.geo .list a{display:block;margin-bottom:12px}
+.geo aside h2,.geo .list h3{color:var(--accent)}
+.geo .study{background:#eef5ed;padding-block:clamp(40px,5vw,72px)}
+.geo .study header{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;margin-bottom:18px;gap:10px}
+.geo .study h2{margin-bottom:0}
+.geo summary{font:700 25px/1.25 PermianSans,sans-serif;cursor:pointer;padding:18px 0;border-top:1px solid #b5caba}
+.geo summary::marker,.geo sup{color:var(--accent)}
+.geo sup{font-size:15px;margin-left:6px}
+.geo .geo-extra summary{border:0;font-size:18px;padding-top:0}
+.geo .geo-link{display:block;margin:0 0 20px;font-size:20px;text-decoration:none}
+.geo .geo-link:hover span{text-decoration:underline}
+.geo small{display:block;color:#465c52;font:16px/1.3 PermianSans,sans-serif;margin-top:3px}
+.geo #labs article+article{margin-top:28px}
+.geo #departments{border-top:1px solid var(--line);padding-block:46px}
+.geo #departments .geo-grid{grid-auto-flow:column;grid-template-rows:repeat(4,auto)}
+.geo #departments a{text-decoration:underline}
+.geo .office{background:#f6f5eb}
+.geo .office p{margin-bottom:14px}
+.geo a,.geo summary{overflow-wrap:anywhere}
+@media(min-width:1650px){.geo .land{height:100%;width:66%;bottom:0}}
+@media(max-width:1100px){.geo .land{right:-10%}.geo .intro p{max-width:44%}.geo nav{font-size:17px}}
+@media(max-width:920px){
+ .geo .land{height:100%;width:80%;bottom:0;right:-11%}
+ .geo .intro{background:linear-gradient(90deg,#f6f5eb 32%,transparent 66%)}
+ .geo .scene{background:linear-gradient(#b9deda 50%,#f6f5eb 50%)}
+ .geo .intro p{max-width:49%}
+}
 @media(max-width:760px){
-.geo-grid{grid-template-columns:100%}
-.geo-link span,.geo-box{min-width:0;overflow-wrap:anywhere}
-.geo .admissions-hero::after{background:#12141aa6}
-.geo .admissions-nav{position:static}
-.geo .admissions-nav-inner{flex-wrap:wrap;column-gap:16px;row-gap:0;padding-block:6px}
-.geo .admissions-nav a{min-height:34px;font-size:15px}
-.geo-stats{grid-template-columns:1fr 1fr;gap:22px 10px;font-size:16px}
-.geo .admissions-hero h1{font-size:8.5vw}
-.geo .admissions-hero-content{padding-block:36px}
-.geo .admissions-hero-links a{width:100%}
-.geo .geo-box+.geo-box{margin-top:16px}
-.geo-link,.geo summary{font-size:20px}
-
+ .geo{font-size:18px}
+ .geo .scene{background:#f6f5eb;display:flex;flex-direction:column-reverse}
+ .geo .intro{padding-block:28px 0;background:none}
+ .geo .intro p{max-width:100%;margin-top:14px}
+ .geo .intro a{margin:14px 18px 0 0}
+ .geo h1{font-size:8.8vw}
+ .geo .land{position:static;height:auto;width:120%;margin:12px 0 0 -20%;mask-image:linear-gradient(transparent,#000 21%)}
+ .geo nav div{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ .geo .spread,.geo .geo-grid{grid-template-columns:100%}
+ .geo aside{border:0;padding:0;margin-top:36px}
+ .geo #departments .geo-grid{grid-auto-flow:row}
+ .geo .study header{margin-bottom:24px}
+ .geo h2{margin-bottom:18px}
+ .geo summary{font-size:22px}
 }
 </style>
 </head>
@@ -937,25 +964,71 @@
 
         </header>
 
-<main id="main-content" class="admissions geo">
-<nav class="admissions-nav" aria-label="Географический факультет">
-<div class="container admissions-nav-inner">
-<a href="#about">О факультете</a><a href="#degrees">Поступающим</a><a href="#students">Студентам</a><a href="#departments">Кафедры</a><a href="#labs">Наука и лаборатории</a><a href="#office">Деканат</a>
-</div></nav>
-<section id="about" class="admissions-hero">
-<img class="admissions-hero-image" src="assets/images/admissions/campus.jpg" alt="" fetchpriority="high">
-<div class="container admissions-hero-content">
+
+<main id="main-content" class="geo">
+<section id="about" class="scene">
+<svg class="land" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b9deda"/><stop offset=".58" stop-color="#fff5ce"/></linearGradient>
+<linearGradient id="river" x2="0" y2="1"><stop stop-color="#fff1bc"/><stop offset="1" stop-color="#73b9b2"/></linearGradient>
+<linearGradient id="mist"><stop stop-color="#f6f5eb"/><stop offset=".45" stop-color="#f6f5eb" stop-opacity="0"/></linearGradient>
+<path id="fir" d="M0 0l-3 15 2-1-5 12 3-1-6 13 5-2-8 16 11-2v6h2v-6l11 2-8-16 5 2-6-13 3 1-5-12 2 1z"/>
+<pattern id="woods" width="72" height="80" patternUnits="userSpaceOnUse">
+<use href="#fir" transform="translate(9 5) scale(.8)"/><use href="#fir" transform="translate(27 11) scale(.65)"/><use href="#fir" transform="translate(45 0) scale(1.1)"/><use href="#fir" transform="translate(63 7) scale(.9)"/><path d="M0 40h72v40H0z"/></pattern>
+<filter id="print"><feTurbulence type="fractalNoise" baseFrequency=".54" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<path fill="url(#sky)" d="M0 0h920v470H0z"/>
+<circle cx="552" cy="127" r="72" fill="#ffdb83"/>
+<path fill="#fffbed" opacity=".8" d="M84 105h412l-134-6-33-8-61 1-26-8-80 14zM564 153h231l-143-10zM593 60h252l-98-9-28 4-27-1z"/>
+<path fill="#9dc5b6" d="M0 181L165 108 272 135 335 164 423 150 465 163 514 158 600 190 762 113 920 102V300H0Z"/>
+<path fill="#67a99c" d="M0 148L173 145 238 174 288 168 334 177 389 200 472 212 515 206 571 198 701 156 920 185V300H0Z"/>
+<path fill="#387f76" d="M0 166Q173 155 319 224L462 247 573 229 658 189 920 119V312H0Z"/>
+<path fill="url(#river)" d="M0 271H920V470H0Z"/>
+<path fill="#24695a" d="M530 270l89-39 73-64 76-72 56-23 96-36v287l-259-36z"/>
+<g fill="#205948"><use href="#fir" transform="translate(600 204) scale(0.60)"/><use href="#fir" transform="translate(606 214) scale(0.33)"/><use href="#fir" transform="translate(612 182) scale(0.88)"/><use href="#fir" transform="translate(618 180) scale(0.85)"/><use href="#fir" transform="translate(624 184) scale(0.71)"/><use href="#fir" transform="translate(630 177) scale(0.77)"/><use href="#fir" transform="translate(636 198) scale(0.31)"/><use href="#fir" transform="translate(642 188) scale(0.42)"/><use href="#fir" transform="translate(648 183) scale(0.46)"/><use href="#fir" transform="translate(654 163) scale(0.77)"/><use href="#fir" transform="translate(660 175) scale(0.48)"/><use href="#fir" transform="translate(666 160) scale(0.69)"/><use href="#fir" transform="translate(672 151) scale(0.81)"/><use href="#fir" transform="translate(678 175) scale(0.27)"/><use href="#fir" transform="translate(684 169) scale(0.31)"/><use href="#fir" transform="translate(690 134) scale(0.92)"/><use href="#fir" transform="translate(696 140) scale(0.73)"/><use href="#fir" transform="translate(702 133) scale(0.81)"/><use href="#fir" transform="translate(708 157) scale(0.27)"/><use href="#fir" transform="translate(714 139) scale(0.56)"/><use href="#fir" transform="translate(720 146) scale(0.35)"/><use href="#fir" transform="translate(726 137) scale(0.46)"/><use href="#fir" transform="translate(732 133) scale(0.46)"/><use href="#fir" transform="translate(738 110) scale(0.85)"/><use href="#fir" transform="translate(744 122) scale(0.54)"/><use href="#fir" transform="translate(750 116) scale(0.60)"/><use href="#fir" transform="translate(756 98) scale(0.87)"/><use href="#fir" transform="translate(762 94) scale(0.87)"/><use href="#fir" transform="translate(768 96) scale(0.77)"/><use href="#fir" transform="translate(774 111) scale(0.40)"/><use href="#fir" transform="translate(780 113) scale(0.31)"/><use href="#fir" transform="translate(786 87) scale(0.73)"/><use href="#fir" transform="translate(792 103) scale(0.37)"/><use href="#fir" transform="translate(798 79) scale(0.75)"/><use href="#fir" transform="translate(804 78) scale(0.71)"/><use href="#fir" transform="translate(810 63) scale(0.92)"/><use href="#fir" transform="translate(816 86) scale(0.42)"/><use href="#fir" transform="translate(822 81) scale(0.44)"/><use href="#fir" transform="translate(828 61) scale(0.75)"/><use href="#fir" transform="translate(834 50) scale(0.90)"/><use href="#fir" transform="translate(840 46) scale(0.90)"/><use href="#fir" transform="translate(846 65) scale(0.48)"/><use href="#fir" transform="translate(852 55) scale(0.60)"/><use href="#fir" transform="translate(858 64) scale(0.37)"/><use href="#fir" transform="translate(864 45) scale(0.65)"/><use href="#fir" transform="translate(870 51) scale(0.48)"/><use href="#fir" transform="translate(876 31) scale(0.79)"/><use href="#fir" transform="translate(882 28) scale(0.79)"/><use href="#fir" transform="translate(888 50) scale(0.29)"/><use href="#fir" transform="translate(894 36) scale(0.50)"/><use href="#fir" transform="translate(900 44) scale(0.27)"/><use href="#fir" transform="translate(906 27) scale(0.52)"/><use href="#fir" transform="translate(912 4) scale(0.90)"/><use href="#fir" transform="translate(918 3) scale(0.85)"/><use href="#fir" transform="translate(924 1) scale(0.83)"/></g>
+<path fill="#d0af82" d="M620 262l17-75 21-10 2-22 41-9 13-27 38-3 9 23 14-3 6-37 33-14 3-13 44 2 28-23 31 16v243z"/>
+<path fill="#f3d9a1" d="M641 194l16-9-15 58-10 8zm25-34l24-4-10 38-30 52zm54-34l28-5-26 77-31 31zm68-20l24-10-12 42-19 29zm37-26h31l-20 99-26 23zm56-13l18-6-29 89z"/>
+<path fill="#816f58" d="M692 151l9-5-16 95 31-20-19 56-51-7 32-59zm61-32l8 24-19 67 31-47-21 77 37-54-16 94-56-8 16-70zm62-26l-7 79 9-9-20 105-22-9 29-121zm43-15l13-8-24 115 56-90-11 110-72 61z"/>
+<path fill="none" stroke="#674e41" opacity=".55" stroke-width="2" d="M709 159l43-6m-50 26 58-12m25-43 104-17m-105 27 58-6m-204 73 32-6m88 12 94-22m-184 19 45-9m32 35 87-18"/>
+<path fill="#155c4b" d="M505 274l71-18 50-7 66-13 46 12 65-19 117-104v192z"/>
+<g fill="#155c4b"><use href="#fir" transform="translate(550 242) scale(0.46)"/><use href="#fir" transform="translate(555 240) scale(0.50)"/><use href="#fir" transform="translate(560 242) scale(0.44)"/><use href="#fir" transform="translate(565 238) scale(0.52)"/><use href="#fir" transform="translate(570 243) scale(0.40)"/><use href="#fir" transform="translate(575 240) scale(0.46)"/><use href="#fir" transform="translate(580 208) scale(1.08)"/><use href="#fir" transform="translate(585 209) scale(1.04)"/><use href="#fir" transform="translate(590 234) scale(0.56)"/><use href="#fir" transform="translate(595 227) scale(0.67)"/><use href="#fir" transform="translate(600 234) scale(0.54)"/><use href="#fir" transform="translate(605 211) scale(0.98)"/><use href="#fir" transform="translate(610 209) scale(1.00)"/><use href="#fir" transform="translate(615 218) scale(0.83)"/><use href="#fir" transform="translate(620 240) scale(0.38)"/><use href="#fir" transform="translate(625 209) scale(0.98)"/><use href="#fir" transform="translate(630 234) scale(0.50)"/><use href="#fir" transform="translate(635 230) scale(0.56)"/><use href="#fir" transform="translate(640 234) scale(0.48)"/><use href="#fir" transform="translate(645 210) scale(0.92)"/><use href="#fir" transform="translate(650 228) scale(0.58)"/><use href="#fir" transform="translate(655 206) scale(1.00)"/><use href="#fir" transform="translate(660 213) scale(0.85)"/><use href="#fir" transform="translate(665 203) scale(1.04)"/><use href="#fir" transform="translate(670 231) scale(0.48)"/><use href="#fir" transform="translate(675 225) scale(0.60)"/><use href="#fir" transform="translate(680 207) scale(0.94)"/><use href="#fir" transform="translate(685 215) scale(0.77)"/><use href="#fir" transform="translate(690 206) scale(0.94)"/><use href="#fir" transform="translate(695 226) scale(0.54)"/><use href="#fir" transform="translate(700 234) scale(0.38)"/><use href="#fir" transform="translate(705 229) scale(0.48)"/><use href="#fir" transform="translate(710 235) scale(0.35)"/><use href="#fir" transform="translate(715 198) scale(1.06)"/><use href="#fir" transform="translate(720 236) scale(0.31)"/><use href="#fir" transform="translate(725 213) scale(0.75)"/><use href="#fir" transform="translate(730 220) scale(0.62)"/><use href="#fir" transform="translate(735 231) scale(0.38)"/><use href="#fir" transform="translate(740 210) scale(0.79)"/><use href="#fir" transform="translate(745 232) scale(0.35)"/><use href="#fir" transform="translate(750 226) scale(0.46)"/><use href="#fir" transform="translate(755 201) scale(0.94)"/><use href="#fir" transform="translate(760 224) scale(0.48)"/><use href="#fir" transform="translate(765 227) scale(0.42)"/><use href="#fir" transform="translate(770 193) scale(1.06)"/><use href="#fir" transform="translate(775 208) scale(0.77)"/><use href="#fir" transform="translate(780 200) scale(0.92)"/><use href="#fir" transform="translate(785 231) scale(0.31)"/><use href="#fir" transform="translate(790 222) scale(0.48)"/><use href="#fir" transform="translate(795 211) scale(0.67)"/><use href="#fir" transform="translate(800 196) scale(0.87)"/><use href="#fir" transform="translate(805 219) scale(0.35)"/><use href="#fir" transform="translate(810 206) scale(0.52)"/><use href="#fir" transform="translate(815 178) scale(0.98)"/><use href="#fir" transform="translate(820 200) scale(0.48)"/><use href="#fir" transform="translate(825 196) scale(0.48)"/><use href="#fir" transform="translate(830 192) scale(0.48)"/><use href="#fir" transform="translate(835 191) scale(0.40)"/><use href="#fir" transform="translate(840 177) scale(0.60)"/><use href="#fir" transform="translate(845 168) scale(0.69)"/><use href="#fir" transform="translate(850 171) scale(0.56)"/><use href="#fir" transform="translate(855 157) scale(0.75)"/><use href="#fir" transform="translate(860 160) scale(0.62)"/><use href="#fir" transform="translate(865 160) scale(0.54)"/><use href="#fir" transform="translate(870 159) scale(0.46)"/><use href="#fir" transform="translate(875 158) scale(0.40)"/><use href="#fir" transform="translate(880 143) scale(0.62)"/><use href="#fir" transform="translate(885 152) scale(0.37)"/><use href="#fir" transform="translate(890 146) scale(0.40)"/><use href="#fir" transform="translate(895 135) scale(0.54)"/><use href="#fir" transform="translate(900 128) scale(0.58)"/><use href="#fir" transform="translate(905 103) scale(0.98)"/><use href="#fir" transform="translate(910 114) scale(0.69)"/><use href="#fir" transform="translate(915 110) scale(0.69)"/><use href="#fir" transform="translate(920 103) scale(0.75)"/><use href="#fir" transform="translate(925 99) scale(0.75)"/></g>
+<path fill="#266f67" opacity=".6" d="M534 280l386 30v135l-108-41 56-1-119-46 20-6-96-23 35-2z"/>
+<path fill="#fbf4d0" d="M270 282h321l-107 4 120 6-211 1 159 6-135 4 93 9-151 1 75 13-121 2zM357 341h192l-133 4zm137 19h94l-136 4zm170-44h123l-45 3z"/>
+<path fill="#f5d894" d="M0 258q636 15 352 39t-55 67l81 106H0Z"/>
+<path fill="#247464" d="M0 228q650 43 309 63T300 412l34 58H0Z"/>
+<g fill="#125444"><use href="#fir" transform="translate(90 225) scale(0.58)"/><use href="#fir" transform="translate(95 243) scale(0.23)"/><use href="#fir" transform="translate(100 234) scale(0.42)"/><use href="#fir" transform="translate(105 219) scale(0.71)"/><use href="#fir" transform="translate(110 229) scale(0.54)"/><use href="#fir" transform="translate(115 240) scale(0.33)"/><use href="#fir" transform="translate(120 216) scale(0.81)"/><use href="#fir" transform="translate(125 232) scale(0.50)"/><use href="#fir" transform="translate(130 244) scale(0.29)"/><use href="#fir" transform="translate(135 227) scale(0.62)"/><use href="#fir" transform="translate(140 236) scale(0.44)"/><use href="#fir" transform="translate(145 229) scale(0.60)"/><use href="#fir" transform="translate(150 232) scale(0.54)"/><use href="#fir" transform="translate(155 226) scale(0.67)"/><use href="#fir" transform="translate(160 222) scale(0.75)"/><use href="#fir" transform="translate(165 215) scale(0.90)"/><use href="#fir" transform="translate(170 220) scale(0.81)"/><use href="#fir" transform="translate(175 251) scale(0.23)"/><use href="#fir" transform="translate(180 214) scale(0.94)"/><use href="#fir" transform="translate(185 214) scale(0.96)"/><use href="#fir" transform="translate(190 222) scale(0.81)"/><use href="#fir" transform="translate(195 235) scale(0.56)"/><use href="#fir" transform="translate(200 246) scale(0.37)"/><use href="#fir" transform="translate(205 221) scale(0.85)"/><use href="#fir" transform="translate(210 251) scale(0.29)"/><use href="#fir" transform="translate(215 247) scale(0.37)"/><use href="#fir" transform="translate(220 225) scale(0.81)"/><use href="#fir" transform="translate(225 227) scale(0.77)"/><use href="#fir" transform="translate(230 243) scale(0.48)"/><use href="#fir" transform="translate(235 252) scale(0.31)"/><use href="#fir" transform="translate(240 240) scale(0.54)"/><use href="#fir" transform="translate(245 219) scale(0.96)"/><use href="#fir" transform="translate(250 254) scale(0.29)"/><use href="#fir" transform="translate(255 240) scale(0.58)"/><use href="#fir" transform="translate(260 242) scale(0.54)"/><use href="#fir" transform="translate(265 226) scale(0.87)"/><use href="#fir" transform="translate(270 249) scale(0.42)"/><use href="#fir" transform="translate(275 259) scale(0.25)"/><use href="#fir" transform="translate(280 240) scale(0.62)"/><use href="#fir" transform="translate(285 229) scale(0.85)"/><use href="#fir" transform="translate(290 246) scale(0.52)"/><use href="#fir" transform="translate(295 248) scale(0.48)"/><use href="#fir" transform="translate(300 255) scale(0.37)"/><use href="#fir" transform="translate(305 241) scale(0.63)"/><use href="#fir" transform="translate(310 234) scale(0.79)"/><use href="#fir" transform="translate(315 257) scale(0.35)"/><use href="#fir" transform="translate(320 250) scale(0.50)"/><use href="#fir" transform="translate(325 242) scale(0.65)"/><use href="#fir" transform="translate(330 257) scale(0.38)"/><use href="#fir" transform="translate(335 262) scale(0.29)"/><use href="#fir" transform="translate(340 262) scale(0.31)"/><use href="#fir" transform="translate(345 233) scale(0.87)"/><use href="#fir" transform="translate(350 258) scale(0.38)"/><use href="#fir" transform="translate(355 235) scale(0.85)"/><use href="#fir" transform="translate(360 255) scale(0.46)"/><use href="#fir" transform="translate(365 252) scale(0.54)"/><use href="#fir" transform="translate(370 235) scale(0.87)"/><use href="#fir" transform="translate(375 251) scale(0.58)"/><use href="#fir" transform="translate(380 236) scale(0.87)"/><use href="#fir" transform="translate(385 253) scale(0.56)"/><use href="#fir" transform="translate(390 243) scale(0.75)"/><use href="#fir" transform="translate(395 265) scale(0.33)"/><use href="#fir" transform="translate(400 242) scale(0.79)"/><use href="#fir" transform="translate(405 263) scale(0.38)"/></g>
+<path fill="#0c463c" d="M0 250Q193 252 411 470H0zm548 220q124-73 207-91l165-112v203z"/>
+<g fill="#0c463c"><use href="#fir" transform="translate(646 331) scale(2.23)"/><use href="#fir" transform="translate(658 393) scale(0.92)"/><use href="#fir" transform="translate(670 345) scale(1.71)"/><use href="#fir" transform="translate(682 308) scale(2.31)"/><use href="#fir" transform="translate(694 302) scale(2.29)"/><use href="#fir" transform="translate(706 346) scale(1.33)"/><use href="#fir" transform="translate(718 330) scale(1.50)"/><use href="#fir" transform="translate(730 314) scale(1.69)"/><use href="#fir" transform="translate(742 319) scale(1.46)"/><use href="#fir" transform="translate(754 318) scale(1.37)"/><use href="#fir" transform="translate(766 336) scale(0.88)"/><use href="#fir" transform="translate(778 310) scale(1.27)"/><use href="#fir" transform="translate(790 309) scale(1.15)"/><use href="#fir" transform="translate(802 234) scale(2.48)"/><use href="#fir" transform="translate(814 219) scale(2.63)"/><use href="#fir" transform="translate(826 245) scale(2.02)"/><use href="#fir" transform="translate(838 244) scale(1.90)"/><use href="#fir" transform="translate(850 202) scale(2.60)"/><use href="#fir" transform="translate(862 266) scale(1.23)"/><use href="#fir" transform="translate(874 259) scale(1.25)"/><use href="#fir" transform="translate(886 218) scale(1.90)"/><use href="#fir" transform="translate(898 224) scale(1.67)"/><use href="#fir" transform="translate(910 232) scale(1.38)"/><use href="#fir" transform="translate(922 244) scale(1.04)"/><use href="#fir" transform="translate(934 194) scale(1.87)"/><use href="#fir" transform="translate(946 172) scale(2.17)"/><use href="#fir" transform="translate(120 204) scale(2.10)"/><use href="#fir" transform="translate(130 202) scale(2.25)"/><use href="#fir" transform="translate(140 211) scale(2.19)"/><use href="#fir" transform="translate(150 263) scale(1.31)"/><use href="#fir" transform="translate(160 219) scale(2.27)"/><use href="#fir" transform="translate(170 223) scale(2.31)"/><use href="#fir" transform="translate(180 242) scale(2.06)"/><use href="#fir" transform="translate(190 269) scale(1.65)"/><use href="#fir" transform="translate(200 249) scale(2.15)"/><use href="#fir" transform="translate(210 295) scale(1.38)"/><use href="#fir" transform="translate(220 262) scale(2.13)"/><use href="#fir" transform="translate(230 311) scale(1.31)"/><use href="#fir" transform="translate(240 289) scale(1.85)"/><use href="#fir" transform="translate(250 261) scale(2.50)"/><use href="#fir" transform="translate(260 300) scale(1.87)"/><use href="#fir" transform="translate(270 281) scale(2.35)"/><use href="#fir" transform="translate(280 283) scale(2.42)"/><use href="#fir" transform="translate(290 342) scale(1.40)"/><use href="#fir" transform="translate(300 294) scale(2.44)"/><use href="#fir" transform="translate(310 327) scale(1.92)"/><use href="#fir" transform="translate(320 326) scale(2.06)"/><use href="#fir" transform="translate(330 327) scale(2.15)"/><use href="#fir" transform="translate(340 352) scale(1.79)"/><use href="#fir" transform="translate(350 373) scale(1.50)"/><use href="#fir" transform="translate(360 331) scale(2.42)"/></g>
+<g fill="none" stroke="#153c36" stroke-width="2.4"><path d="M415 88q13-2 19 6 6-12 19-13m-72 31q9-2 16 5 6-10 14-10m54 2q6-1 11 4 5-8 13-9"/></g>
+<path filter="url(#print)" opacity=".15" d="M0 0H920V470H0Z"/>
+<path fill="url(#mist)" d="M0 0h920v470H0Z"/>
+</svg>
+
+<div class="container intro">
 <h1>Географический<br>факультет</h1>
-<p>Изучаем климат и реки Прикамья, создаём цифровые карты, исследуем природные территории и разрабатываем туристические маршруты.</p>
-<div class="admissions-hero-links">
-<a class="entry-button entry-button-red" href="#degrees">Выбрать программу <span>↓</span></a>
-<a class="entry-button entry-button-light" href="#office">Связаться с деканатом <span>↓</span></a>
-</div></div></section>
-<div class="container"><div class="geo-stats">
-<div><strong>900+</strong>студентов и аспирантов</div><div><strong>7</strong>кафедр</div><div><strong>8</strong>направлений бакалавриата</div><div><strong>5</strong>программ магистратуры</div>
-</div></div>
-<section class="container geo-section" id="degrees">
-<h2>Направления <span>подготовки</span></h2>
+<p>На Вишере изучаем природу Северного Урала, в городах Прикамья исследуем качество воздуха, в лабораториях создаём цифровые карты.</p>
+<a href="https://psu.ru/fakultety/geograficheskiy-fakultet/?show_section=6215">Факультет сегодня</a><a href="https://psu.ru/fakultety/geograficheskiy-fakultet/?show_section=6214">История</a>
+</div>
+</section>
+<nav aria-label="Разделы географического факультета"><div class="container">
+<a href="#field">Практики</a><a href="#students">Студентам</a><a href="#degrees">Поступающим</a><a href="#labs">Исследования</a><a href="#departments">Кафедры</a><a href="#office">Деканат</a>
+</div></nav>
+<div class="container">
+<section class="spread">
+<article id="field"><h2>Полевые практики</h2>
+<p>От Калининграда до Камчатки — студенты геофака проходят практику в заповедниках и национальных парках, научных институтах и на предприятиях.</p>
+<p>Как устроена работа в поле? Один из примеров — <a href="https://psu.ru/news/v-permskom-krae-proydet-kompleksnaya-geograficheskaya-ekspeditsiya-na-visheru/">комплексная географическая экспедиция на Вишеру</a>.</p>
+<a href="https://psu.ru/fakultety/geograficheskiy-fakultet/?show_section=6217">Где проходят учебные и производственные практики</a>
+</article>
+<aside id="students"><h2>Студентам</h2>
+<a href="https://student.psu.ru/">Расписание и оценки в ЕТИС</a>
+<a href="https://psu.ru/fakultety/geograficheskiy-fakultet/dekanat/#documents">Документы деканата</a>
+<a href="mailto:geography@psu.ru?subject=Справка">Запросить справку по почте</a>
+<a href="#egis">Консультации по курсовым и ВКР</a>
+</aside></section></div>
+<section class="study" id="degrees"><div class="container">
+<header><h2>Направления подготовки</h2><a href="index.html#programs">Подбор по предметам ЕГЭ</a></header>
+
 <details name="degree" open><summary>Бакалавриат <sup>8</sup></summary><div class="geo-grid"><a class="geo-link" href="https://psu.ru/programms/geografiya/"><span>География<small>География и территориальное развитие</small></span></a>
 <a class="geo-link" href="https://psu.ru/programms/prikladnaya-gidrometeorologiya/"><span>Прикладная гидрометеорология<small>Гидрометеорологические изыскания в строительстве</small></span></a>
 <a class="geo-link" href="https://psu.ru/programms/kartografiya-i-geoinformatika/"><span>Картография и геоинформатика<small>Геоинформатика</small></span></a>
@@ -981,20 +1054,24 @@
 <a class="geo-link" href="https://psu.ru/programms/geoekologiya-geograficheskie-nauki/"><span>Геоэкология (географические науки)</span></a>
 </div></details>
 
-<a class="entry-button entry-button-red" style="margin-top:24px" href="index.html#programs">Подобрать программу по ЕГЭ <span>→</span></a>
+
+</div></section>
+<div class="container">
+<section class="spread" id="labs">
+<div><h2>Лаборатории</h2>
+<article id="egis"><h3><a href="https://psu.ru/fakultety/geograficheskiy-fakultet/laboratory/laboratoriya-ekologo-geoinformatsionnykh-sistem-egis/">Эколого-геоинформационные системы</a></h3>
+<p>Где в Перми растут деревья и как меняются границы охраняемых территорий? В ЭГИС ведут базы пространственных данных и консультируют студентов по курсовым и выпускным работам.</p>
+<p>Корпус 8, аудитория 331</p></article>
+<article><h3><a href="https://psu.ru/fakultety/geograficheskiy-fakultet/laboratory/laboratoriya-biotekhnologiy-hi-bio/">Биотехнологии Hi-Bio</a></h3><p>По реакции микроводорослей и дафний исследователи определяют токсичность воды, почв и донных отложений.</p>
+<p>Ул. Дзержинского, 4, второй этаж</p></article>
+</div>
+<aside><h2>Исследования Прикамья</h2>
+<a href="https://psu.ru/news/ekologi-pgniu-proveli-biomonitoring-kachestva-vozdukha-v-solikamske-bereznikakh-i-gubakhe/">Биомониторинг воздуха в Соликамске, Березниках и Губахе</a>
+<a href="https://psu.ru/news/uchyenye-pgniu-sozdayut-tsifrovoy-portal-po-uchyetu-letuchikh-myshey-permskogo-kraya/">Цифровой портал для учёта летучих мышей Пермского края</a>
+<a href="https://psu.ru/news/v-vizit-tsentrakh-zelenogo-koltsa-prokhodit-nedelya-geografii-ot-ekspertov-pgniu/">Географы ПГНИУ в визит-центрах «Зелёного кольца»</a>
+</aside>
 </section>
-<section class="geo-band" id="students"><div class="container geo-section">
-<h2>Студентам</h2><div class="geo-grid">
-<a class="geo-link" href="https://student.psu.ru/"><span>Личный кабинет ЕТИС<small>Расписание и успеваемость</small></span></a>
-
-<a class="geo-link" href="https://psu.ru/fakultety/geograficheskiy-fakultet/?show_section=6217"><span>Практики<small>Полевые и учебные практики факультета</small></span></a>
-
-<a class="geo-link" href="mailto:geography@psu.ru?subject=Справка"><span>Запросить справку<small>Напишите в деканат, укажите курс и группу</small></span></a>
-
-<a class="geo-link" href="#labs"><span>Курсовая работа и ВКР<small>Возможности лабораторий факультета</small></span></a>
-
-</div></div></section>
-<section class="container geo-section" id="departments"><h2>Кафедры <span>факультета</span></h2>
+<section id="departments"><h2>Кафедры</h2>
 <div class="geo-grid"><a class="geo-link" href="https://psu.ru/fakultety/geograficheskiy-fakultet/departments/kafedra-biogeotsenologii-i-okhrany-prirody/"><span>Биогеоценологии и охраны природы</span></a>
 <a class="geo-link" href="https://psu.ru/fakultety/geograficheskiy-fakultet/departments/kafedra-gidrologii-i-okhrany-vodnykh-resursov/"><span>Гидрологии и охраны водных ресурсов</span></a>
 <a class="geo-link" href="https://psu.ru/fakultety/geograficheskiy-fakultet/departments/kafedra-kartografii-i-geoinformatiki/"><span>Картографии и геоинформатики</span></a>
@@ -1003,24 +1080,13 @@
 <a class="geo-link" href="https://psu.ru/fakultety/geograficheskiy-fakultet/departments/kafedra-turizma/"><span>Туризма</span></a>
 <a class="geo-link" href="https://psu.ru/fakultety/geograficheskiy-fakultet/departments/kafedra-fizicheskoy-geografii-i-landshaftnoy-ekologii/"><span>Физической географии и ландшафтной экологии</span></a>
 </div></section>
-<section class="geo-band" id="labs"><div class="container geo-section">
-<h2>Наука и <span>лаборатории</span></h2>
-<div class="geo-grid">
-<article class="geo-box"><h3>Эколого-геоинформационные системы</h3><p>В лаборатории ЭГИС собирают данные о природных территориях и зелёных насаждениях Перми. Студентам помогают с картами и анализом данных для курсовых и ВКР.</p><a href="https://psu.ru/fakultety/geograficheskiy-fakultet/laboratory/laboratoriya-ekologo-geoinformatsionnykh-sistem-egis/">Лаборатория ЭГИС ↗</a></article>
-<article class="geo-box"><h3>Биотехнологии Hi-Bio</h3><p>Исследователи оценивают качество окружающей среды. По реакции живых организмов они определяют токсичность воды, почв и донных отложений.</p><a href="https://psu.ru/fakultety/geograficheskiy-fakultet/laboratory/laboratoriya-biotekhnologiy-hi-bio/">Лаборатория Hi-Bio ↗</a></article>
-</div></div></section>
-<section class="container geo-section"><h2>О факультете</h2><div class="geo-grid">
-<a class="geo-link" href="https://psu.ru/fakultety/geograficheskiy-fakultet/?show_section=6215"><span>Факультет сегодня</span></a>
-<a class="geo-link" href="https://psu.ru/fakultety/geograficheskiy-fakultet/?show_section=6214"><span>История факультета</span></a>
-
-</div></section>
-<section class="geo-contact" id="office"><div class="container geo-section geo-grid">
-<div><h2>Деканат</h2><p>Декан — Андрей Аркадьевич Зайцев<br>Корпус 8, аудитории 428–434</p><a href="https://psu.ru/fakultety/geograficheskiy-fakultet/dekanat/">Сотрудники и документы ↗</a></div>
-<div><a class="geo-link" href="tel:+73422396582"><span>+7 (342) 239-65-82</span></a>
-<a class="geo-link" href="tel:+73422396590"><span>+7 (342) 239-65-90</span></a>
-<a class="geo-link" href="mailto:geography@psu.ru"><span>geography@psu.ru</span></a>
-<a class="geo-link" href="https://vk.com/geofac_psu"><span>Факультет ВКонтакте</span></a>
 </div>
+<section class="office" id="office"><div class="container spread">
+<div><h2>Деканат</h2><p>Декан — Андрей Аркадьевич Зайцев<br>Корпус 8, аудитории 428–434</p>
+<a href="https://psu.ru/fakultety/geograficheskiy-fakultet/dekanat/">Сотрудники деканата</a></div>
+<aside><a href="tel:+73422396582">+7 (342) 239-65-82</a>
+<a href="tel:+73422396590">+7 (342) 239-65-90</a>
+<a href="mailto:geography@psu.ru">geography@psu.ru</a><a href="https://vk.com/geofac_psu">Факультет ВКонтакте</a></aside>
 </div></section>
 </main>
 <footer class="footer" data-footer="">

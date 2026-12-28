@@ -28,13 +28,15 @@ nav a{gap:10px}
 .to-main{border-radius:40px;padding:11px 20px;border:1.5px solid var(--ink)}
 .to-main .icon{width:17px}
 .to-main:hover{background:var(--ink);color:white}
-.sky{height:clamp(535px,42.5vw,810px);background:#d4ede9 url(../images/works2-kama.webp) 50% 50%/100% 100% no-repeat}
+.sky{height:clamp(535px,42.5vw,810px);--campus:url(../images/works2-campus.webp);position:relative;isolation:isolate;background:#d4ede9 var(--campus) left top/135% 100% no-repeat}
+/* Allow the campus skyline to move independently of the clear sky behind the title. */
+.sky::after{content:"";position:absolute;inset:0 0 0 13%;background:var(--campus) left top/108% 100% no-repeat;mask-image:linear-gradient(to right,transparent,#000 22%);z-index:-1}
 .question{padding-top:clamp(127px,9.65vw,192px)}
 .question h1{font-size:clamp(70px,6.6vw,124px);letter-spacing:-.05em;line-height:.98}
 .question em{font-style:normal;color:var(--red);position:relative}
 .question em svg{position:absolute;left:1%;width:100%;height:.18em;bottom:-.055em}
 .question p{margin-top:clamp(28px,2.25vw,48px);max-width:23em;font-size:clamp(19px,1.6vw,30px);line-height:1.34;text-wrap:balance}
-.routes{position:relative;margin-top:clamp(-112px,-6vw,-72px);display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,1.36vw,26px)}
+.routes{position:relative;margin-top:clamp(-75px,-3.6vw,-42px);display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,1.36vw,26px)}
 .route,.job-card,.study,#filters>div,.quizBox,#chosen:not(:empty),.program-picker,.program-card{border:1px solid #153f4d18;border-radius:20px;background:#fff;box-shadow:0 6px 16px #173a4b09,0 1px 2px #173a4b08}
 .route,.job-card{position:relative;display:flex;flex-direction:column;align-items:start;text-align:left;padding:clamp(20px,1.9vw,36px);transition:box-shadow .2s,transform .2s,border-color .2s}
 .route{--hue:#ffe3d8}
@@ -120,13 +122,13 @@ footer a:hover{text-decoration:underline}
   .question h1{font-size:min(6vw,104px)}
 }
 @media(min-width:1900px){
-  .sky{background-size:100% 100%}
   .question h1{font-size:110px}
   .question p{max-width:20em}
 }
 @media(max-width:1120px){
   .wrap{width:90%}
-  .sky{height:510px;background-size:1200px 510px;background-position:60% 100%}
+  .sky{height:510px}
+  .sky::after{left:16%;background-size:115% 100%}
   .routes{gap:12px}
   .route{padding:18px}
   .route span{font-size:16px}
@@ -141,7 +143,8 @@ footer a:hover{text-decoration:underline}
   .route i{display:none}
   .question h1{font-size:6.7vw}
   .question p{max-width:47%}
-  .sky{background-size:1100px 510px;background-position:min(54%, 100% + 145px) 100%}
+  .sky{height:clamp(460px,56vw,510px);background-size:150% 100%}
+  .sky::after{left:18%;background-size:125% 100%}
   .answers{grid-template-columns:1fr}
   .answers button{padding:12px}
   #filters{grid-template-columns:1fr}
@@ -152,12 +155,15 @@ footer a:hover{text-decoration:underline}
   nav{font-size:15px;gap:14px}
   #openCatalog .icon{display:none}
   .to-main{padding:8px 12px;gap:4px}
-  .sky{background-size:1040px 442px;background-position:min(64%, 100% + 132px) bottom;height:530px;background-color:#b0dceb}
-  .sky:before{content:'';position:absolute;inset:0 0 auto;height:164px;background:linear-gradient(180deg,#aadcec 14%,#c9e8ef 54%,transparent 100%);pointer-events:none}
-  .question{position:relative;padding-top:100px}
-  .question h1{font-size:49px}
-  .question p{font-size:18px;max-width:54%}
-  .routes{margin-top:-52px}
+  .sky{height:530px;background:#b0dceb var(--campus) 76% bottom/850px 330px no-repeat}
+  .sky::after{display:none}
+  .sky:before{content:'';position:absolute;inset:0 0 auto;height:268px;background:linear-gradient(180deg,#aadcec 10%,#d1eaf1 75%,transparent 100%);pointer-events:none}
+  .question{position:relative;padding-top:82px}
+  .question h1 br{display:none}
+  .question h1 em:before{content:" "}
+  .question h1{font-size:8vw}
+  .question p{font-size:18px;max-width:92%}
+  .routes{margin-top:-26px}
   .route{padding:16px}
   .sticker{position:static;width:51px;margin:0 0 12px}
   .route i{display:grid;top:17px;right:14px;width:30px;height:30px}
@@ -180,8 +186,6 @@ footer a:hover{text-decoration:underline}
   .sky:before{height:244px;background:linear-gradient(180deg,#b2e0ed 0%,#e0f0ef 80%,transparent 100%)}
   .question{padding-top:77px}
   .question h1{font-size:clamp(28px,8.9vw,48px)}
-  .question h1 br{display:none}
-  .question h1 em:before{content:" "}
   .question p{max-width:100%;font-size:17px;margin-top:19px;text-wrap:balance}
   .routes{gap:10px}
   .route{padding:clamp(11px,3.5vw,16px)}

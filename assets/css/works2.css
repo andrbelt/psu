@@ -141,7 +141,7 @@ footer a:hover{text-decoration:underline}
   .route i{display:none}
   .question h1{font-size:6.7vw}
   .question p{max-width:47%}
-  .sky{background-position:54% 100%}
+  .sky{background-size:1100px 510px;background-position:min(54%, 100% + 145px) 100%}
   .answers{grid-template-columns:1fr}
   .answers button{padding:12px}
   #filters{grid-template-columns:1fr}
@@ -152,7 +152,7 @@ footer a:hover{text-decoration:underline}
   nav{font-size:15px;gap:14px}
   #openCatalog .icon{display:none}
   .to-main{padding:8px 12px;gap:4px}
-  .sky{background-size:1040px 442px;background-position:64% bottom;height:530px;background-color:#b0dceb}
+  .sky{background-size:1040px 442px;background-position:min(64%, 100% + 132px) bottom;height:530px;background-color:#b0dceb}
   .sky:before{content:'';position:absolute;inset:0 0 auto;height:164px;background:linear-gradient(180deg,#aadcec 14%,#c9e8ef 54%,transparent 100%);pointer-events:none}
   .question{position:relative;padding-top:100px}
   .question h1{font-size:49px}

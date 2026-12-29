@@ -65,7 +65,7 @@ nav a{gap:10px}
 #filters button,#more,#nextJobs,.tools button,.backlink,.traits span{display:inline-block;background:white;border:1px solid var(--line);border-radius:32px;padding:10px 16px;font-size:16px;line-height:1.15}
 #filters button{margin:6px 6px 0 0}
 #filters button:hover,#more:hover,#nextJobs:hover,.tools button:hover,.backlink:hover{border-color:var(--blue)}
-#filters button[aria-pressed=true],#jump,#nextQ,.answers button[aria-pressed=true],.picker-submit{color:white;background:var(--blue);border-color:var(--blue)}
+#filters button[aria-pressed=true],#jump,#nextQ,.picker-submit{color:white;background:var(--blue);border-color:var(--blue)}
 .tools,.traits{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
 #count{scroll-margin:20px}
 .job-card{gap:12px;overflow-wrap:anywhere}
@@ -100,13 +100,35 @@ body:has(#detail[open]){overflow:hidden}
 .program-view #intro{padding-top:40px}
 .program-view h1{font-size:clamp(36px,4.2vw,68px)}
 .program-view #intro .entry-info{margin-bottom:24px}
-.quizBox{max-width:1050px;margin:auto}
-.quizBox progress{accent-color:var(--blue);display:block;width:100%;height:13px;margin:10px 0 24px}
-.quizBox h2{font-size:clamp(25px,2.3vw,38px);margin-top:12px}
-.answers{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
-.answers button{background:#edf5f5;padding:16px 10px;border:1px solid transparent;border-radius:14px;line-height:1.2}
-.answers button:hover{border-color:var(--blue)}
+.quizBox{max-width:1070px;margin:auto}
+.quiz-top,.quiz-nav{display:flex;align-items:center;justify-content:space-between;gap:6px 16px;flex-wrap:wrap}
+.quiz-top b{color:var(--blue)}
+.quiz-progress{display:flex;gap:6px;margin:12px 0 24px}
+.quiz-progress>div{flex:1;background:#e3efef;height:8px;border-radius:6px}
+.quiz-progress i{height:100%;display:block;background:var(--blue);border-radius:inherit}
+.quizBox h2{font-size:clamp(25px,2.2vw,36px);line-height:1.16;outline:none}
+.quizBox .quiz-hint{margin:12px 0 18px;font-size:17px}
+#quiz-state{display:inline-block;color:var(--blue)}
+#quiz-hint{display:flex;flex-wrap:wrap;gap:0 16px}
+.answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.quiz-answer{display:flex;align-items:center;gap:14px;cursor:pointer;background:#f4f8f8;padding:15px 16px;border:1px solid #d9e7e8;border-radius:14px;line-height:1.27}
+.quiz-answer input{appearance:auto;flex:none;width:21px;height:21px;margin:0;accent-color:var(--blue);cursor:pointer}
+.quiz-answer:hover,.quiz-answer:focus-within{border-color:var(--blue)}
+.quiz-answer:has(:checked){background:#dff3ef;border-color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue)}
+.quiz-answer:has(:disabled){background:#fafafa;border-color:#eee;color:var(--muted);cursor:default}
+.quiz-nav #nextQ{margin-left:auto;font-size:18px;padding:12px 23px}
 #nextQ:disabled{background:#ebece9;border-color:transparent;color:var(--muted)}
+.quiz-leaders{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px;margin:20px 0}
+.quiz-leaders>div,.quiz-practice{background:#e8f5f3;border-radius:16px;padding:20px}
+.quiz-leaders h3{margin:0;color:var(--blue)}
+.quiz-leaders small{display:block;color:var(--blue);margin-bottom:4px}
+.quiz-traits{margin:24px 0}
+.quiz-traits ul{margin:8px 0;padding-left:22px}
+.quiz-traits li{margin-top:5px}
+.quiz-practice{background:#f9f4e8;margin:16px 0}
+.quiz-practice p:last-child{margin-bottom:0}
+.portrait h2{margin-top:8px}
+.portrait .traits{margin:10px 0 20px}
 .traits span{background:#fff0d6;border:0}
 .picker-submit{display:flex;align-items:center;border-radius:32px}
 .subject-option span,.picker-check input{border-radius:10px}
@@ -146,7 +168,10 @@ footer a:hover{text-decoration:underline}
   .sky{height:clamp(460px,56vw,510px);background-size:150% 100%}
   .sky::after{left:18%;background-size:125% 100%}
   .answers{grid-template-columns:1fr}
-  .answers button{padding:12px}
+  .quiz-answer{padding:11px;gap:10px;font-size:17px}
+  .answers{gap:9px}
+  .quiz-progress{margin-bottom:16px}
+  .quiz-leaders>div,.quiz-practice{padding:15px}
   #filters{grid-template-columns:1fr}
 }
 @media(max-width:730px){
@@ -198,7 +223,7 @@ footer a:hover{text-decoration:underline}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 .job-card strong .icon{display:inline-block;width:.78em;height:.78em;color:var(--blue)}
-#filters button,#area,.route,.answers button,.job-card,.study{-webkit-tap-highlight-color:transparent}
+#filters button,#area,.route,.quiz-answer,.job-card,.study{-webkit-tap-highlight-color:transparent}
 @media(max-width:350px){
   .brand svg{width:110px}nav{font-size:13px;gap:6px}
   .to-main{padding-inline:7px}

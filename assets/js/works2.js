@@ -250,95 +250,189 @@
       if(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom)modal.close();
     };
     modal.onclose=()=>{$('bio').innerHTML=''};
-    // Four situations per area. Each quality occurs three times.
-    const areas = [
-      ['Исследования','Тебе может понравиться проверять гипотезы и искать объяснения природным явлениям.'],
-      ['Техника и данные','Попробуй задачи, где из наблюдений и расчётов получается работающая модель или устройство.'],
-      ['Творчество и языки','Тебе может быть интересно выражать идеи через тексты, изображения и истории.'],
-      ['Помощь и обучение','Присмотрись к работе, где можно понять другого человека и помочь ему освоиться или чему-то научиться.'],
-      ['Организация и бизнес','Попробуй собрать команду и довести общий проект от идеи до результата.'],
-      ['Право и общество','Тебе могут подойти задачи, в которых важно понять позиции разных людей и обосновать решение.']
-    ];
-    const questions = [
-      [0,'Любознательность','Химия','В лаборатории два похожих раствора ведут себя по-разному. Хочется разобраться, почему?'],
-      [2,'Креативность','Изобразительное искусство','Тебе было бы интересно придумать афишу музыкального фестиваля с нуля?'],
-      [4,'Организованность','В команде','Класс собирается в поездку. Возьмёшься распределить задачи и составить план?'],
-      [1,'Логическое мышление','Информатика','Хочется написать программу, которая сама составляет расписание без накладок?'],
-      [3,'Эмпатия','Помогать людям','У новичка в классе пока нет друзей. Тебе хотелось бы помочь ему освоиться?'],
-      [5,'Внимательность','Защищать права','Интернет-магазин отказался вернуть деньги. Тебе интересно проверить условия покупки и найти нужный пункт закона?'],
-      [1,'Усидчивость','За компьютером','В игре иногда пропадает звук. Хочется ли тебе снова и снова проверять разные настройки, чтобы найти причину?'],
-      [3,'Общительность','Передавать знания','Тебе нравится объяснять сложную тему младшим ребятам и отвечать на их вопросы?'],
-      [0,'Внимательность','Биология','Хочешь наблюдать за растениями и отмечать даже небольшие изменения в их росте?'],
-      [5,'Любознательность','История','Тебе интересно по архивным фотографиям и письмам узнать, как раньше жили в твоём городе?'],
-      [4,'Логическое мышление','Развивать бизнес','Тебе интересно рассчитать цены для школьной ярмарки, чтобы покрыть расходы и собрать деньги на поездку?'],
-      [2,'Усидчивость','Русский язык','Нравится дорабатывать текст, пока каждое предложение не станет точным и понятным?'],
-      [5,'Эмпатия','Обществознание','Во дворе спорят о новой площадке. Хочешь выслушать обе стороны и разобраться, что волнует каждую?'],
-      [0,'Усидчивость','География','Интересно несколько недель отмечать на карте изменения берега реки по спутниковым снимкам?'],
-      [3,'Креативность','Передавать знания','Хочешь придумать игру, с которой одноклассникам станет легче запомнить трудную тему?'],
-      [2,'Общительность','Иностранный язык','Тебе интересно взять интервью у студента из другой страны на его родном языке?'],
-      [1,'Внимательность','Математика','Две таблицы показывают разные итоги. Тебе захочется сверить числа и найти ошибку?'],
-      [4,'Эмпатия','С людьми','Хочешь расспросить посетителей школьного кафе, чтобы понять, что стоит изменить в обслуживании?'],
-      [2,'Любознательность','Литература','Хочешь разобраться, почему режиссёр изменил финал книги, и написать об этом обзор?'],
-      [4,'Креативность','Создавать новое','Интересно придумать необычный способ привлечь людей на благотворительную ярмарку?'],
-      [5,'Общительность','Влиять на решения','Хочешь представить предложения класса на школьном совете и отстоять их в обсуждении?'],
-      [0,'Логическое мышление','Физика','Интересно рассчитать траекторию мяча и сравнить прогноз с видеозаписью броска?'],
-      [1,'Организованность','На производстве','Тебе хочется продумать порядок сборки и проверки деталей для школьной мастерской?'],
-      [3,'Организованность','Помогать людям','Возьмёшься организовать дежурства волонтёров, чтобы каждый подопечный получил помощь?']
-    ];
-    const quiz=$('way3'), answers=[];
-    let step=0;
-    const choices=['Совсем не хочется','Скорее нет','Пока не знаю','Скорее да','Очень хочется'];
-    function question(){
-      const n=questions.length;
-      quiz.innerHTML='<div class="quizBox"><small>Вопрос '+(step+1)+' из '+n+'</small><progress max="'+n+'" value="'+step+'"></progress><h2>'+questions[step][3]+'</h2><p>Представь, что можно попробовать без подготовки. Выбери один ответ.</p><div class="answers">'+choices.map((t,i)=>'<button data-answer="'+i+'" aria-pressed="'+(answers[step]===i)+'">'+t+'</button>').join('')+'</div><div class="tools">'+(step?'<button data-back>← Назад</button>':'')+'<button id="nextQ" '+(answers[step]===undefined?'disabled':'')+'>'+(step===n-1?'Мой портрет':'Дальше →')+'</button></div><aside>Пробный тест для знакомства с профессиями. Ответы остаются на этой странице.</aside></div>';
-    }
-    function result(){
-      const interests=areas.map(()=>0), traits={}, signals={};
-      questions.forEach(([area,quality,tag],i)=>{
-        const v=answers[i]-2;
-        interests[area]+=v;
-        traits[quality]=(traits[quality]||0)+v;
-        signals[tag]=(signals[tag]||0)+v;
-      });
-      const top=Math.max(...interests);
-      const leaders=areas.filter((_,i)=>interests[i]===top);
-      const broad=leaders.length>2||top<=0;
-      const strengths=Object.entries(traits).filter(([,v])=>v>0).sort((a,b)=>b[1]-a[1]).slice(0,4);
-      const title=broad?'Твой портрет':'Твой портрет · '+leaders.map(a=>a[0]).join(' · ');
-      const summary=top<=0?'Пока трудно выделить главное направление. Сравни разные профессии и отметь, какие занятия тебе ближе.':broad?'Тебя привлекают разные направления. Начни с нескольких областей и сравни повседневные занятия специалистов.':leaders.map(a=>a[1]).join(' ');
-      const prefs={...signals};
-      for(const [t,v] of Object.entries(traits))prefs[t]=v*0.35;
-      const scored=jobs.map(j=>{
-        const tags=Object.keys(j.weights);
-        const score=interests[j.quizArea]*52+tags.reduce((s,t)=>s+(prefs[t]||0)*j.weights[t],0)/Math.sqrt(tags.length);
-        const hits=tags.filter(t=>prefs[t]>0).sort((a,b)=>prefs[b]*j.weights[b]-prefs[a]*j.weights[a]);
-        if(!hits.length&&interests[j.quizArea]>0)hits.push(areas[j.quizArea][0]);
-        return {j,hits,score};
-      }).filter(x=>x.score>0).sort((a,b)=>b.score-a.score);
-      const explore=!scored.length||answers.every(a=>a===answers[0]);
-      const picks=explore?['Химик','Программист','Журналист','Психолог','Маркетолог','Юрист'].map(name=>({j:jobs.find(j=>j.name===name),hits:[]})):scored.slice(0,6);
-      quiz.innerHTML='<div class="quizBox"><small>Тест завершён · '+questions.length+' ответа</small><h2>'+title+'</h2><p>'+summary+'</p>'+
-        (strengths.length?'<b>Твои возможные сильные стороны</b><div class="traits">'+strengths.map(([t])=>'<span>'+t+'</span>').join('')+'</div>':'<p>Пока недостаточно ответов, чтобы выделить личные качества.</p>')+
-        '<aside>Это ориентир для выбора. Качества связаны с понравившимися ситуациями. Тест не измеряет способности и не является психологической диагностикой.</aside></div><h3>'+(explore?'Профессии для знакомства':'Тебе могут подойти')+'</h3><div id="quizJobs">'+picks.map(card).join('')+'</div><div class="tools"><button data-back>Изменить ответы</button><button data-restart>Пройти заново</button></div>';
-      $('quizJobs').onclick=$('matches').onclick;
-    }
-    quiz.onclick=e=>{
-      const b=e.target.closest('button');
-      if(!b)return;
-      if(b.hasAttribute('data-answer')){
-        answers[step]=Number(b.dataset.answer);
-        quiz.querySelectorAll('[data-answer]').forEach(x=>x.setAttribute('aria-pressed',x===b));
-        $('nextQ').disabled=false;
-        return;
+    // The test uses the same profession profiles and program cards as the directory.
+    const quiz=$('way3');
+    async function loadQuiz(){
+      try{
+        const response=await fetch('assets/json/works2-quiz.json?v=1');
+        if(!response.ok)throw Error('Не удалось загрузить вопросы');
+        setupQuiz(await response.json());
+      }catch(error){
+        console.error(error);
+        quiz.innerHTML='<p>Вопросы не загрузились.</p><div class="tools"><button>Попробовать ещё раз</button></div>';
+        quiz.querySelector('button').onclick=loadQuiz;
       }
-      if(b.id==='nextQ'&&answers[step]!==undefined)step++;
-      else if(b.hasAttribute('data-back'))step--;
-      else if(b.hasAttribute('data-restart')){step=0;answers.length=0}
-      else return;
-      if(step===questions.length)result();else question();
-      quiz.focus({preventScroll:true});quiz.scrollIntoView();
-    };
-    question();
+    }
+    loadQuiz();
+    function setupQuiz({questions,sections,areas}){
+      const total=questions.length;
+      const blockSize=total/sections.length;
+      // Use option references, so editing early choices cannot silently
+      // switch a follow-up answer when its position in the list changes.
+      const answers=questions.map(()=>new Set());
+      let step=0;
+      function optionsFor(q){
+        return q.options || q.revisit.flatMap(i=>questions[i].options.filter(o=>answers[i].has(o)));
+      }
+      function question(){
+        const q=questions[step], selected=answers[step];
+        const section=Math.floor(step/blockSize);
+        const multiple=q.max>1;
+        const prompt=multiple?(q.max===2?'Выбери один или два варианта':'Выбери от 1 до 3 вариантов'):'Выбери один вариант';
+        const options=optionsFor(q);
+        quiz.innerHTML=`
+          <div class="quizBox">
+            <div class="quiz-top"><b>${section+1} / ${sections.length} · ${esc(sections[section])}</b><small>Вопрос ${step+1} из ${total}</small></div>
+            <div class="quiz-progress" role="progressbar" aria-label="Пройдено вопросов" aria-valuemin="0" aria-valuemax="${total}">
+              ${sections.map(()=>'<div><i></i></div>').join('')}
+            </div>
+            <h2 tabindex="-1" id="quiz-prompt">${esc(q.prompt)}</h2>
+            <p class="quiz-hint" id="quiz-hint">${prompt}<span id="quiz-state" role="status"></span></p>
+            <div class="answers" role="group" aria-labelledby="quiz-prompt" aria-describedby="quiz-hint">
+              ${options.map((o,i)=>`<label class="quiz-answer"><input name="quiz-choice" data-answer="${i}" type="${multiple?'checkbox':'radio'}" ${selected.has(o)?'checked':''}><span>${esc(o.text)}</span></label>`).join('')}
+            </div>
+            <div class="tools quiz-nav">
+              ${step?'<button data-back>← Назад</button>':''}
+              <button id="nextQ" disabled>${step===total-1?'Мой портрет':'Дальше →'}</button>
+            </div>
+            <aside>Выбирай то, что хочется попробовать, даже если ты пока этого не умеешь. Ответы остаются на этой странице.</aside>
+          </div>`;
+        function refresh(){
+          const full=selected.size===q.max;
+          for(const input of quiz.querySelectorAll('input')){
+            input.disabled=multiple && full && !input.checked;
+          }
+          $('quiz-state').textContent=!multiple?'':full?'Для замены сними отметку':'Отмечено '+selected.size;
+          $('nextQ').disabled=!selected.size;
+          const done=step+Number(selected.size>0);
+          quiz.querySelector('.quiz-progress').setAttribute('aria-valuenow',done);
+          quiz.querySelectorAll('.quiz-progress i').forEach((el,k)=>{
+            el.style.width=100*Math.min(1,Math.max(0,done/blockSize-k))+'%';
+          });
+        }
+        quiz.querySelector('.answers').onchange=e=>{
+          const input=e.target, option=options[Number(input.dataset.answer)];
+          if(!multiple)selected.clear();
+          if(input.checked)selected.add(option);
+          else selected.delete(option);
+          // Drop a final choice only if it was actually withdrawn.
+          if(questions[total-1].revisit.includes(step)){
+            const valid=optionsFor(questions[total-1]);
+            for(const o of answers[total-1])if(!valid.includes(o))answers[total-1].delete(o);
+          }
+          refresh();
+        };
+        refresh();
+      }
+
+      function analyze(){
+        const profile=areas.map((area,id)=>({...area,id,points:0,examples:[]}));
+        const signals=new Map(),frequency=new Map();
+        answers.forEach((picks,i)=>{
+          // One budget per question. A work setting can suit many careers,
+          // so the last section contributes less to the area than to the tags.
+          const followUp=!!questions[i].revisit;
+          const weight=(followUp?1.5:1)/picks.size;
+          const evidence=new Set();
+          for(const o of picks){
+            const area=profile[o.area];
+            // The last screen reuses earlier choices. It refines the
+            // profession ranking without counting the same area twice.
+            if(!followUp){
+              area.points+=weight*(i>=2*blockSize?0.5:1);
+              area.examples.push({text:o.text,weight});
+            }
+            for(const tag of o.tags){
+              signals.set(tag,(signals.get(tag)||0)+weight);
+              if(!followUp)evidence.add(tag);
+            }
+          }
+          // Repeating a project in the final question is not independent evidence.
+          for(const tag of evidence)frequency.set(tag,(frequency.get(tag)||0)+1);
+        });
+        const strongest=Math.max(...profile.map(a=>a.points));
+        const leaders=profile.filter(a=>a.points>=strongest*0.72)
+          .sort((a,b)=>b.points-a.points);
+        const qualities=optionsByGroup[1].filter(t=>frequency.get(t)>=2)
+          .sort((a,b)=>signals.get(b)-signals.get(a)).slice(0,4);
+        const preferences=optionsByGroup.map(group=>{
+          const peak=Math.max(0,...group.map(t=>signals.get(t)||0));
+          return new Map(group.filter(t=>signals.has(t)).map(t=>[t,signals.get(t)/peak]));
+        });
+        // Use the two strongest signals from each group to avoid favouring
+        // occupations merely because their records have more tags.
+        const ranked=jobs.map(j=>{
+          const area=profile[j.quizArea];
+          const hits=[];
+          const fit=j.interests.map((tags,k)=>{
+            const matches=tags.filter(t=>preferences[k].has(t)).map(t=>({
+              t,value:preferences[k].get(t)*(k===0?j.subjects[t]/100:1)
+            })).sort((a,b)=>b.value-a.value).slice(0,2);
+            hits.push(...matches.map(m=>m.t));
+            return (matches[0]?.value||0)+0.4*(matches[1]?.value||0);
+          });
+          const score=48*area.points/strongest+24*fit[0]+9*fit[1]+7*fit[2]+10*fit[3];
+          return {j,hits,score};
+        }).filter(c=>c.hits.length && profile[c.j.quizArea].points>0)
+          .sort((a,b)=>b.score-a.score||a.j.name.localeCompare(b.j.name,'ru'));
+        // Represent close interests even if a single popular area dominates.
+        const picks=new Set();
+        for(const area of leaders){
+          const best=ranked.find(c=>c.j.quizArea===area.id);
+          if(best)picks.add(best);
+        }
+        for(const c of ranked){
+          if(picks.size>=6)break;
+          picks.add(c);
+        }
+        return {leaders,qualities,picks:[...picks].sort((a,b)=>b.score-a.score)};
+      }
+      function result(){
+        const {leaders,qualities,picks}=analyze();
+        const project=[...answers[total-1]][0];
+        const broad=leaders.length>2;
+        const focus=broad?leaders.find(a=>a.id===project.area)||leaders[0]:leaders[0];
+        const preferences=answers.flatMap(a=>[...a]).filter(o=>o.summary);
+        const examples=leaders.slice(0,2).map(area=>{
+          const sample=area.examples.slice().sort((a,b)=>b.weight-a.weight)
+            .find(e=>e.text!==project.text)||area.examples[0];
+          return `<div><h3>${esc(area.title)}</h3><p>${esc(area.description)}</p><small>Твой выбор</small><div>${esc(sample.text)}</div></div>`;
+        }).join('');
+        quiz.innerHTML=`
+          <div class="quizBox portrait">
+            <small>Тест завершён · ${total} из ${total}</small>
+            <h2 tabindex="-1">Твой портрет</h2>
+            ${broad?`<p>Сразу несколько направлений набрали близкие результаты. Сравни, какие задачи в них тебе интереснее всего.</p><div class="traits">${leaders.map(a=>'<span>'+esc(a.title)+'</span>').join('')}</div>`:'<div class="quiz-leaders">'+examples+'</div>'}
+            <div class="quiz-traits">
+              ${qualities.length?'<b>Какие качества повторяются в твоих ответах</b><div class="traits">'+qualities.map(t=>'<span>'+esc(t)+'</span>').join('')+'</div>':''}
+              <b>Что тебе важно в работе</b>
+              <ul>${preferences.map(o=>'<li>'+esc(o.summary)+'</li>').join('')}</ul>
+            </div>
+            <div class="quiz-practice"><b>Твой проект на месяц</b><p>${esc(project.text)}</p>
+            <b>Ещё одна идея для пробы · ${esc(focus.title)}</b><p>${esc(focus.practice)}</p></div>
+            <aside>Результат отражает твои сегодняшние интересы. Тест помогает выбрать, с какими профессиями познакомиться. Он не измеряет способности и не заменяет психологическую диагностику.</aside>
+          </div>
+          <h3>Профессии, которые стоит изучить</h3>
+          <p>Открой карточку, чтобы посмотреть программы ПГНИУ. Нажми на «?», чтобы узнать, что совпало с твоими ответами.</p>
+          <div id="quizJobs">${picks.map(card).join('')}</div>
+          <div class="tools"><button data-back>← Назад</button><button data-edit>Изменить ответы</button><button data-restart>Пройти заново</button></div>`;
+        $('quizJobs').onclick=$('matches').onclick;
+      }
+      quiz.onclick=e=>{
+        const b=e.target.closest('button');
+        if(!b)return;
+        if(b.id==='nextQ' && answers[step]?.size)step++;
+        else if(b.hasAttribute('data-back'))step--;
+        else if(b.hasAttribute('data-edit'))step=0;
+        else if(b.hasAttribute('data-restart')){step=0;answers.forEach(a=>a.clear())}
+        else return;
+        hideInfo();
+        if(step===total)result();else question();
+        quiz.querySelector('h2').focus({preventScroll:true});
+        quiz.scrollIntoView();
+      };
+      question();
+    }
     // Browse the same registry without having to know a profession's name.
     const directory=$('directory'), area=$('area');
     for (const field of [...new Set(jobs.map(j=>j.area))].sort((a,b)=>a.localeCompare(b,'ru'))) {

@@ -204,12 +204,45 @@ footer a:hover{text-decoration:underline}
   .to-main{padding-inline:7px}
 }
 
-#relax:empty,.tools button[hidden],#more[hidden],#nextJobs[hidden]{display:none}
+.tools button[hidden],#more[hidden],#nextJobs[hidden]{display:none}
 #filters>div{min-width:0}
-#filters button,#relax button{max-width:100%;overflow-wrap:anywhere}
+#filters button{max-width:100%;overflow-wrap:anywhere}
 .related{margin-top:20px;display:flex;align-items:baseline;gap:8px 14px;flex-wrap:wrap}
 .related button{color:var(--blue);text-decoration:underline;text-underline-offset:3px;text-align:left}
 @media(max-width:600px){
   #filters button{font-size:15px;padding:10px 12px}
   #job{font-size:17px}
 }
+
+/* The progress indicator stays in view while the four groups scroll. */
+.selection-bar.tools{position:sticky;top:8px;z-index:3;align-items:center;gap:12px 20px;margin:0 0 18px;padding:15px 20px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 5px 16px #173a4b10}
+.selection-meter{flex:1;min-width:0}
+.selection-label{display:flex;align-items:baseline;justify-content:space-between;gap:4px;line-height:1.2}
+#remaining{color:var(--blue);font-size:16px}
+#selectionProgress{margin-top:8px;height:9px;border-radius:10px;overflow:hidden;background:#e1eeef}
+#selectionProgress>div{height:100%;border-radius:inherit;background:var(--blue);transform-origin:left;transform:scaleX(var(--fraction,0));transition:transform .32s ease-out}
+#selectionProgress[aria-valuenow="10"]>div{background:#198561}
+#clearTags:disabled{opacity:.5}
+#filters button{scroll-margin-top:135px}
+.explained-card{position:relative;min-width:0}
+.explained-card .job-card{width:100%;height:100%;padding-bottom:20px}
+.explained-card .job-card:hover{transform:none}
+.explained-card .job-card small:last-child{padding:10px 52px 10px 0}
+.match-info{position:absolute;bottom:20px;right:20px}
+.why{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;font:700 22px/1 var(--font);color:var(--blue);background:#e2f2f3}
+.why:hover,.why[aria-expanded=true]{background:var(--blue);color:white}
+.match-tip{position:absolute;right:0;bottom:100%;z-index:4;width:min(298px,calc(87vw - 54px));padding:16px 18px;border-radius:16px 16px 4px 16px;background:var(--ink);color:white;font-size:16px;line-height:1.35;box-shadow:0 8px 26px #12345030;overflow:auto;overscroll-behavior:contain}
+.match-tip.below{top:100%;bottom:auto;border-radius:16px 4px 16px 16px}
+.match-tip ul{padding-left:18px;margin:6px 0 0}
+.match-tip li::marker{color:#8edbca}
+@media(min-width:941px) and (max-width:1230px){
+  .match-tip{width:245px}
+}
+@media(max-width:730px){
+  .selection-bar.tools{display:grid;grid-template-columns:1fr auto;padding:12px 14px;gap:10px 8px}
+  .selection-meter{grid-column:1/-1}
+  .selection-label,#remaining{font-size:16px}
+  .selection-bar.tools button{font-size:15px;padding:9px 10px}
+  #clearTags{justify-self:start}
+}
+@media(prefers-reduced-motion:reduce){#selectionProgress>div{transition:none}}

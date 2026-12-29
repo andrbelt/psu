@@ -88,57 +88,122 @@
     const selected=new Set();
     let limit=9;
     $('filters').innerHTML=groups.map((label,i)=>'<div><h3>'+esc(label)+'</h3>'+optionsByGroup[i].map(t=>'<button aria-pressed="false">'+esc(t)+'</button>').join('')+'</div>').join('');
-    function card({j,hits}){return '<button class="job-card" data-job="'+j.id+'"><small>'+esc(j.area)+'</small><strong>'+esc(j.name)+' <svg class="icon" aria-hidden="true"><use href="#out"/></svg></strong><span>'+esc(j.description)+'</span><small>'+(hits.length?'Совпало · '+esc(hits.join(', ')):'Подробнее')+'</small></button>';}
-    function rankProfessions(filters){
-      if(!filters.some(group=>group.length))return [];
-      const ranked=[];
-      for(const j of jobs){
-        const hits=j.interests.map((tags,i)=>tags.filter(t=>filters[i].includes(t)));
-        // Each populated group is required. Choices in a group are alternatives.
-        if(filters.some((group,i)=>group.length && !hits[i].length))continue;
-        const weights=hits[0].map(t=>j.subjects[t]).sort((a,b)=>b-a);
-        // Two core subjects take precedence over a single core subject.
-        // Secondary subjects help break ties without dominating a main subject.
-        const core=weights.filter(w=>w>=75).length;
-        const overlap=core>=2 ? core : 0;
-        const subjectFit=weights.reduce((sum,w,i)=>sum+w*(i===0?1:(w>=75?0.65:0.22)**i),0);
-        const preferenceFit=hits.slice(1).reduce((sum,matched,index)=>{
-          const tags=j.interests[index+1];
-          // Within a profile the most typical traits, settings and goals come first.
-          return sum+matched.reduce((n,t)=>n+1/(1+tags.indexOf(t)*0.35),0)/Math.sqrt(filters[index+1].length||1);
-        },0);
-        ranked.push({j,hits:hits.flat(),overlap,score:subjectFit+preferenceFit*12});
-      }
-      return ranked.sort((a,b)=>b.overlap-a.overlap||b.score-a.score||b.hits.length-a.hits.length||a.j.name.localeCompare(b.j.name,'ru'));
+    // Keep the detail button and the explanation independently operable.
+    let tipId=0;
+    function card({j,hits}){
+      const main='<button class="job-card" data-job="'+j.id+'"><small>'+esc(j.area)+'</small><strong>'+esc(j.name)+' <svg class="icon" aria-hidden="true"><use href="#out"/></svg></strong><span>'+esc(j.description)+'</span><small>Подробнее</small></button>';
+      if(!hits.length)return main;
+      const id='match-tip-'+(++tipId);
+      return '<div class="explained-card">'+main+
+        '<div class="match-info"><button type="button" class="why" aria-label="Почему подходит профессия «'+esc(j.name)+'»" aria-expanded="false" aria-describedby="'+id+'" aria-controls="'+id+'">?</button>'+
+        '<div hidden role="tooltip" class="match-tip" id="'+id+'"><strong>Что совпало</strong><ul>'+
+        hits.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul></div></div></div>';
     }
+
+    let openInfo=null;
+    function hideInfo(){
+      if(!openInfo)return;
+      openInfo.querySelector('button').setAttribute('aria-expanded','false');
+      openInfo.querySelector('.match-tip').hidden=true;
+      openInfo=null;
+    }
+    function showInfo(info){
+      if(openInfo===info)return;
+      hideInfo();
+      openInfo=info;
+      const button=info.querySelector('button');
+      const tip=info.querySelector('.match-tip');
+      button.setAttribute('aria-expanded','true');
+      tip.hidden=false;
+      const rect=button.getBoundingClientRect();
+      const below=innerHeight-rect.bottom;
+      const down=rect.top<tip.scrollHeight+24 && below>rect.top;
+      tip.classList.toggle('below',down);
+      tip.style.maxHeight=Math.max(80,(down?below:rect.top)-18)+'px';
+    }
+    // Use delegation because the cards are rebuilt after each selection.
+    const workspace=document.querySelector('.workspace');
+    workspace.addEventListener('pointerover',e=>{
+      const info=e.target.closest('.match-info');
+      if(info && e.pointerType==='mouse')showInfo(info);
+    });
+    workspace.addEventListener('pointerout',e=>{
+      if(openInfo && e.pointerType==='mouse' && openInfo.contains(e.target) && !openInfo.contains(e.relatedTarget))hideInfo();
+    });
+    workspace.addEventListener('focusin',e=>{
+      if(e.target.matches('.why:focus-visible'))showInfo(e.target.parentElement);
+    });
+    workspace.addEventListener('focusout',e=>{
+      if(openInfo && openInfo.contains(e.target) && !openInfo.contains(e.relatedTarget))hideInfo();
+    });
+    document.addEventListener('click',e=>{
+      const button=e.target.closest('.why');
+      if(button){
+        if(openInfo===button.parentElement && e.pointerType==='touch')hideInfo();
+        else showInfo(button.parentElement);
+      }else if(!openInfo?.contains(e.target))hideInfo();
+    });
+    document.addEventListener('keydown',e=>{if(e.key==='Escape')hideInfo()});
+
+    function rankProfessions(filters){
+      const candidates=[];
+      for(const j of jobs){
+        const matched=j.interests.map((tags,i)=>tags.filter(t=>filters[i].includes(t)));
+        // A selected subject is the only mandatory group. Every subset of
+        // selected subjects is considered through its intersection with this job.
+        if(filters[0].length && !matched[0].length)continue;
+        const hits=matched.flat();
+        if(!hits.length)continue;
+        const weights=matched[0].map(t=>j.subjects[t]).sort((a,b)=>b-a);
+        // Give the strongest pair most of the credit. Further subjects add
+        // smaller bonuses, as do subjects that only support this profession.
+        const subjectFit=weights.reduce((sum,w,i)=>{
+          const factor=i===0?1:i===1?0.72:0.36/(i-1);
+          return sum+w*factor*(i>0 && w<75?0.55:1);
+        },0);
+        // Credit each represented group, then individual matches within it.
+        // Broad choices in one group should not drown out the other groups.
+        const preferenceFit=matched.slice(1).reduce((sum,group,i)=>{
+          if(!group.length)return sum;
+          const tags=j.interests[i+1];
+          const relevance=group.reduce((n,t)=>n+1/(1+tags.indexOf(t)*0.2),0);
+          return sum+18+24*relevance/Math.sqrt(filters[i+1].length);
+        },0);
+        candidates.push({j,hits,exact:hits.length===selected.size,score:subjectFit+preferenceFit});
+      }
+      // If combinations exist, omit isolated hits. For sparse selections
+      // retain the best available single matches instead of an empty screen.
+      const minHits=candidates.some(c=>c.hits.length>=2)?2:1;
+      const ranked=candidates.filter(c=>c.hits.length>=minHits)
+        .sort((a,b)=>Number(b.exact)-Number(a.exact)||b.score-a.score||b.hits.length-a.hits.length||a.j.name.localeCompare(b.j.name,'ru'));
+      // Compare with the best available combination, not a fixed number of
+      // required groups. Keep each chosen subject's best combination in play.
+      const best=Math.max(0,...ranked.map(c=>c.score));
+      const alternatives=new Set(filters[0].map(t=>ranked.find(c=>c.hits.includes(t))));
+      return ranked.filter(c=>c.exact || c.score>=best*0.72 || alternatives.has(c));
+    }
+    const minimum=Number($('selectionProgress').getAttribute('aria-valuemax'));
     function show(){
+      hideInfo();
+      const n=selected.size, left=Math.max(0,minimum-n), ready=!left;
+      $('selectedCount').textContent='Выбрано '+n+(ready?'':' из '+minimum);
+      $('remaining').textContent=ready?'Подбор готов':n?'Ещё '+left:'';
+      $('selectionProgress').setAttribute('aria-valuenow',Math.min(n,minimum));
+      $('selectionProgress').style.setProperty('--fraction',Math.min(n/minimum,1));
+      $('clearTags').disabled=!n;
+      $('interestResults').hidden=$('jump').hidden=!ready;
+      if(!ready){
+        $('count').textContent='';
+        $('matches').replaceChildren();
+        $('more').hidden=true;
+        return;
+      }
       const filters=optionsByGroup.map(group=>group.filter(t=>selected.has(t)));
       const ranked=rankProfessions(filters);
-      $('count').textContent=!selected.size?'Выбери хотя бы один тег':ranked.length?'Подходящие профессии · '+ranked.length:'Пока нет совпадений во всех группах';
-      $('clearTags').hidden=!selected.size;
-      $('jump').hidden=!ranked.length;
+      $('count').textContent='Подходящие профессии · '+ranked.length;
       $('jump').textContent='К профессиям · '+ranked.length+' ↓';
       $('more').hidden=ranked.length<=limit;
       $('matches').innerHTML=ranked.slice(0,limit).map(card).join('');
-      const suggestions=$('relax');
-      suggestions.replaceChildren();
-      if(selected.size && !ranked.length){
-        // Keep the user's choices until they explicitly remove a group.
-        for(const i of [1,2,3,0]){
-          if(!filters[i].length)continue;
-          const count=rankProfessions(filters.map((tags,k)=>k===i?[]:tags)).length;
-          if(!count)continue;
-          const b=document.createElement('button');
-          b.textContent='Убрать «'+groups[i]+'» · '+count;
-          b.onclick=()=>{
-            filters[i].forEach(t=>selected.delete(t));
-            syncFilters();
-            $('count').focus();
-          };
-          suggestions.append(b);
-        }
-        if(!suggestions.childElementCount)suggestions.textContent='Добавь ещё один вариант в выбранную группу или сними часть фильтров.';
-      }
     }
     function syncFilters(){
       $('filters').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',selected.has(b.textContent)));
@@ -154,7 +219,7 @@
     };
     $('clearTags').onclick=()=>{selected.clear();syncFilters()};
     $('more').onclick=()=>{limit+=9;show()};
-    $('jump').onclick=()=>$('count').scrollIntoView();
+    $('jump').onclick=()=>{$('count').focus({preventScroll:true});$('count').scrollIntoView()};
     show();
     const modal=$('detail');
     $('matches').onclick=e=>{

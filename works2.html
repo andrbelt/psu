@@ -8,11 +8,11 @@
   <link rel="preload" href="assets/fonts/PermianSlabSerifTypeface-Bold.otf" as="font" type="font/otf" crossorigin>
   <link rel="preload" href="assets/images/works2-campus.webp" as="image">
   <link rel="stylesheet" href="assets/css/admissions.css">
-  <link rel="stylesheet" href="assets/css/works2.css?v=interests1">
+  <link rel="stylesheet" href="assets/css/works2.css?v=interests2">
   <script defer src="assets/js/admissions-data.js"></script>
   <script defer src="assets/js/admissions-core.js"></script>
   <script defer src="assets/js/admissions.js"></script>
-  <script defer src="assets/js/works2.js?v=interests1"></script>
+  <script defer src="assets/js/works2.js?v=interests2"></script>
 </head>
 <body id="top">
 <a class="skip" href="#routes">Перейти к подбору</a>
@@ -130,9 +130,27 @@
 <noscript>Включи JavaScript для подбора профессий.</noscript>
 <p id="loading" role="status">Загружаем профессии…</p>
 <section class="way" id="way0" tabindex="-1" hidden><h2>Что тебе нравится?</h2>
-<p>Выбери любимые предметы. Сначала покажем профессии, где они сочетаются. Добавь качества, условия работы и цели — оставим варианты с хотя бы одним совпадением в каждой выбранной группе.</p>
-<div id="filters"></div><div class="tools"><button id="jump">К профессиям</button><button id="clearTags">Сбросить выбор</button></div>
-<h3 id="count" tabindex="-1" aria-live="polite"></h3><div id="relax" class="tools"></div><div id="matches"></div><button hidden id="more">Показать ещё</button></section>
+<p>Выбери не меньше 10 параметров из любых групп. В первую очередь ищем профессии на стыке любимых предметов. Если совпало не всё, покажем и близкие варианты.</p>
+<div class="selection">
+  <div class="selection-bar tools">
+    <div class="selection-meter">
+      <div class="selection-label" aria-live="polite" aria-atomic="true">
+        <strong id="selectedCount">Выбрано 0 из 10</strong>
+        <span id="remaining"></span>
+      </div>
+      <div id="selectionProgress" role="progressbar" aria-label="До показа профессий" aria-valuenow="0" aria-valuemin="0" aria-valuemax="10"><div></div></div>
+    </div>
+    <button id="clearTags" disabled>Сбросить</button>
+    <button id="jump" hidden>К профессиям ↓</button>
+  </div>
+  <div id="filters"></div>
+</div>
+<div id="interestResults" hidden>
+  <h3 id="count" tabindex="-1" aria-live="polite"></h3>
+  <div id="matches"></div>
+  <button hidden id="more">Показать ещё</button>
+</div>
+</section>
 <section class="way" id="way1" tabindex="-1" hidden><h2><label for="job">Найди свою профессию</label></h2>
 <input type="search" id="job" placeholder="Например, программист или разработчик" autocomplete="off" role="combobox" aria-controls="options" aria-expanded="false" aria-autocomplete="list"><div id="options" role="listbox"></div><div id="chosen" aria-live="polite"></div>
 <div id="directory">

@@ -86,7 +86,7 @@ small,aside,dt{font:16px/1.35 PermianSans,Arial,sans-serif;color:var(--muted);le
 #detail::backdrop{background:#132e41a1;backdrop-filter:blur(7px)}
 body:has(#detail[open]){overflow:hidden}
 #closeJob{position:sticky;top:0;float:right;border-radius:50%;background:#dfebec;width:42px;height:42px;font-size:28px}
-#chosen dl,#bio dl{display:grid;grid-template-columns:1fr 1fr;gap:19px}
+#chosen dl,#bio dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow-wrap:anywhere;gap:19px}
 #chosen dl>div:nth-child(2),#bio dl>div:nth-child(2){grid-column:1/-1;grid-row:1}
 #chosen dd,#bio dd{margin-top:4px}
 .study{display:flex;justify-content:space-between;align-items:start;margin:12px 0;gap:10px;overflow-wrap:anywhere;font-size:20px}
@@ -202,4 +202,14 @@ footer a:hover{text-decoration:underline}
 @media(max-width:350px){
   .brand svg{width:110px}nav{font-size:13px;gap:6px}
   .to-main{padding-inline:7px}
+}
+
+#relax:empty,.tools button[hidden],#more[hidden],#nextJobs[hidden]{display:none}
+#filters>div{min-width:0}
+#filters button,#relax button{max-width:100%;overflow-wrap:anywhere}
+.related{margin-top:20px;display:flex;align-items:baseline;gap:8px 14px;flex-wrap:wrap}
+.related button{color:var(--blue);text-decoration:underline;text-underline-offset:3px;text-align:left}
+@media(max-width:600px){
+  #filters button{font-size:15px;padding:10px 12px}
+  #job{font-size:17px}
 }

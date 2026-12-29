@@ -8,11 +8,11 @@
   <link rel="preload" href="assets/fonts/PermianSlabSerifTypeface-Bold.otf" as="font" type="font/otf" crossorigin>
   <link rel="preload" href="assets/images/works2-campus.webp" as="image">
   <link rel="stylesheet" href="assets/css/admissions.css">
-  <link rel="stylesheet" href="assets/css/works2.css?v=campus">
+  <link rel="stylesheet" href="assets/css/works2.css?v=interests1">
   <script defer src="assets/js/admissions-data.js"></script>
   <script defer src="assets/js/admissions-core.js"></script>
   <script defer src="assets/js/admissions.js"></script>
-  <script defer src="assets/js/works2.js"></script>
+  <script defer src="assets/js/works2.js?v=interests1"></script>
 </head>
 <body id="top">
 <a class="skip" href="#routes">Перейти к подбору</a>
@@ -130,11 +130,11 @@
 <noscript>Включи JavaScript для подбора профессий.</noscript>
 <p id="loading" role="status">Загружаем профессии…</p>
 <section class="way" id="way0" tabindex="-1" hidden><h2>Что тебе нравится?</h2>
-<p>Выбери один или несколько предметов. Мы учтём их сочетания. Добавь качества, условия работы или цели, чтобы уточнить подбор.</p>
+<p>Выбери любимые предметы. Сначала покажем профессии, где они сочетаются. Добавь качества, условия работы и цели — оставим варианты с хотя бы одним совпадением в каждой выбранной группе.</p>
 <div id="filters"></div><div class="tools"><button id="jump">К профессиям</button><button id="clearTags">Сбросить выбор</button></div>
-<h3 id="count" aria-live="polite"></h3><div id="matches"></div><button hidden id="more">Показать ещё</button></section>
+<h3 id="count" tabindex="-1" aria-live="polite"></h3><div id="relax" class="tools"></div><div id="matches"></div><button hidden id="more">Показать ещё</button></section>
 <section class="way" id="way1" tabindex="-1" hidden><h2><label for="job">Найди свою профессию</label></h2>
-<input type="search" id="job" placeholder="Например, аналитик данных" autocomplete="off" role="combobox" aria-controls="options" aria-expanded="false" aria-autocomplete="list"><div id="options" role="listbox"></div><div id="chosen" aria-live="polite"></div>
+<input type="search" id="job" placeholder="Например, программист или разработчик" autocomplete="off" role="combobox" aria-controls="options" aria-expanded="false" aria-autocomplete="list"><div id="options" role="listbox"></div><div id="chosen" aria-live="polite"></div>
 <div id="directory">
   <div class="toolbar"><h3>Все профессии <small id="total"></small></h3>
   <select id="area" aria-label="Профессиональная область"><option value="">Все области</option></select></div>

@@ -12,7 +12,16 @@
   const clean = s => s.toLowerCase().replaceAll('ё','е').trim();
   const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
   const link = id => 'works2.html?program='+encodeURIComponent(id);
-  function init({groups,programs,professions:jobs,exams}) {
+  function init({groups,programs,professions,exams},{options:optionsByGroup,profiles:interests,additionalProfessions}) {
+    // Preserve the original quiz weights and the shared works.html registry.
+    const jobs=[...professions,...additionalProfessions].map(job=>{
+      const profile=interests[job.id];
+      // A new registry entry can appear before its interests have been reviewed.
+      if(!profile)return {...job,aliases:job.alias?[job.alias]:[],subjects:{},interests:[[],[],[],[]]};
+      const {subjects,qualities,conditions,goals}=profile;
+      return {...job,...profile,name:job.name,interests:[Object.keys(subjects),qualities,conditions,goals]};
+    }).sort((a,b)=>a.name.localeCompare(b.name,'ru'));
+    const byId=new Map(jobs.map(j=>[j.id,j]));
     $('loading').hidden=true;
     const profiles = new Map(programs.map(p=>[p.id,p]));
     const name = p => ['Без профиля','Программа широкого профиля',p.direction].includes(p.profile)?p.direction:p.profile;
@@ -67,57 +76,83 @@
     new MutationObserver(fixLinks).observe($('program-results'),{childList:true});
     fixLinks();
     function bio(j){
-      const fields=[['Полезные предметы',j.tags[0]],['Чем заниматься',j.activityText],['Условия работы',j.work_conditions],['Где работать',j.employer_types]];
-      return '<small>'+esc(j.area)+'</small><h2 id="jobTitle">'+esc(j.name)+'</h2><p>'+esc(j.description)+'</p><dl>'+fields.map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+esc(Array.isArray(v)?v.join(', '):v)+'</dd></div>').join('')+'</dl><h3>Программы ПГНИУ</h3>'+Object.entries(j.programs).sort((a,b)=>b[1]-a[1]).map(([id])=>{
+      const fields=[['Полезные предметы',j.interests[0]],['Чем заниматься',j.activityText],['Условия работы',j.work_conditions],['Где работать',j.employer_types],['Также ищут',j.aliases]].filter(([,v])=>v?.length);
+      const related=(j.related||[]).map(id=>byId.get(id)).filter(Boolean);
+      const note=j.programNote?'<p>'+esc(j.programNote)+'</p>':'';
+      const links=related.length?'<div class="related"><b>Похожие профессии</b> '+related.map(r=>'<button type="button" data-related="'+r.id+'">'+esc(r.name)+'</button>').join(' ')+'</div>':'';
+      return '<small>'+esc(j.area)+'</small><h2 id="jobTitle">'+esc(j.name)+'</h2><p>'+esc(j.description)+'</p><dl>'+fields.map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+esc(Array.isArray(v)?v.join(', '):v)+'</dd></div>').join('')+'</dl>'+links+'<h3>Программы ПГНИУ</h3>'+note+Object.entries(j.programs).sort((a,b)=>b[1]-a[1]).map(([id])=>{
         const p=profiles.get(id);
         return '<a class="study" href="'+link(id)+'"><span><small>'+esc(p.code+' · '+p.level+' · '+p.faculty)+'</small>'+esc(name(p)) +entrance(p)+'</span><b aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#out"/></svg></b></a>';
       }).join('');
     }
     const selected=new Set();
     let limit=9;
-    $('filters').innerHTML=groups.map((label,i)=>'<div><h3>'+esc(label)+'</h3>'+[...new Set(jobs.flatMap(j=>j.tags[i]))].sort((a,b)=>a.localeCompare(b,'ru')).map(t=>'<button aria-pressed="false">'+esc(t)+'</button>').join('')+'</div>').join('');
+    $('filters').innerHTML=groups.map((label,i)=>'<div><h3>'+esc(label)+'</h3>'+optionsByGroup[i].map(t=>'<button aria-pressed="false">'+esc(t)+'</button>').join('')+'</div>').join('');
     function card({j,hits}){return '<button class="job-card" data-job="'+j.id+'"><small>'+esc(j.area)+'</small><strong>'+esc(j.name)+' <svg class="icon" aria-hidden="true"><use href="#out"/></svg></strong><span>'+esc(j.description)+'</span><small>'+(hits.length?'Совпало · '+esc(hits.join(', ')):'Подробнее')+'</small></button>';}
-    const schoolSubjects=new Set(jobs.flatMap(j=>j.tags[0]));
-    function rankProfessions(){
-      const bySubject=[...selected].some(t=>schoolSubjects.has(t));
+    function rankProfessions(filters){
+      if(!filters.some(group=>group.length))return [];
       const ranked=[];
       for(const j of jobs){
-        const subjects=j.tags[0].filter(t=>selected.has(t));
-        if(bySubject && !subjects.length) continue;
-        const preferences=j.tags.slice(1).flat().filter(t=>selected.has(t));
-        if(!bySubject && !preferences.length) continue;
-        const extra=preferences.reduce((sum,t)=>sum+j.weights[t],0);
-        const weights=subjects.map(t=>j.weights[t]).sort((a,b)=>b-a);
-        // Keep single-subject routes, reward a strong second subject and
-        // cap the effect of preferences even when many tags are selected.
-        const score=bySubject
-          ? weights.reduce((sum,w,i)=>sum+w*(i===0?1:0.6**i),0)+40*extra/(80+extra)
-          : extra;
-        ranked.push({j,hits:[...subjects,...preferences],score});
+        const hits=j.interests.map((tags,i)=>tags.filter(t=>filters[i].includes(t)));
+        // Each populated group is required. Choices in a group are alternatives.
+        if(filters.some((group,i)=>group.length && !hits[i].length))continue;
+        const weights=hits[0].map(t=>j.subjects[t]).sort((a,b)=>b-a);
+        // Two core subjects take precedence over a single core subject.
+        // Secondary subjects help break ties without dominating a main subject.
+        const core=weights.filter(w=>w>=75).length;
+        const overlap=core>=2 ? core : 0;
+        const subjectFit=weights.reduce((sum,w,i)=>sum+w*(i===0?1:(w>=75?0.65:0.22)**i),0);
+        const preferenceFit=hits.slice(1).reduce((sum,matched,index)=>{
+          const tags=j.interests[index+1];
+          // Within a profile the most typical traits, settings and goals come first.
+          return sum+matched.reduce((n,t)=>n+1/(1+tags.indexOf(t)*0.35),0)/Math.sqrt(filters[index+1].length||1);
+        },0);
+        ranked.push({j,hits:hits.flat(),overlap,score:subjectFit+preferenceFit*12});
       }
-      return ranked.sort((a,b)=>b.score-a.score||b.hits.length-a.hits.length);
+      return ranked.sort((a,b)=>b.overlap-a.overlap||b.score-a.score||b.hits.length-a.hits.length||a.j.name.localeCompare(b.j.name,'ru'));
     }
     function show(){
-      const ranked=rankProfessions();
-      $('count').textContent=selected.size?'Подходящие профессии · '+ranked.length:'Выбери хотя бы один тег';
-      $('jump').hidden=$('clearTags').hidden=!selected.size;
+      const filters=optionsByGroup.map(group=>group.filter(t=>selected.has(t)));
+      const ranked=rankProfessions(filters);
+      $('count').textContent=!selected.size?'Выбери хотя бы один тег':ranked.length?'Подходящие профессии · '+ranked.length:'Пока нет совпадений во всех группах';
+      $('clearTags').hidden=!selected.size;
+      $('jump').hidden=!ranked.length;
       $('jump').textContent='К профессиям · '+ranked.length+' ↓';
       $('more').hidden=ranked.length<=limit;
       $('matches').innerHTML=ranked.slice(0,limit).map(card).join('');
+      const suggestions=$('relax');
+      suggestions.replaceChildren();
+      if(selected.size && !ranked.length){
+        // Keep the user's choices until they explicitly remove a group.
+        for(const i of [1,2,3,0]){
+          if(!filters[i].length)continue;
+          const count=rankProfessions(filters.map((tags,k)=>k===i?[]:tags)).length;
+          if(!count)continue;
+          const b=document.createElement('button');
+          b.textContent='Убрать «'+groups[i]+'» · '+count;
+          b.onclick=()=>{
+            filters[i].forEach(t=>selected.delete(t));
+            syncFilters();
+            $('count').focus();
+          };
+          suggestions.append(b);
+        }
+        if(!suggestions.childElementCount)suggestions.textContent='Добавь ещё один вариант в выбранную группу или сними часть фильтров.';
+      }
+    }
+    function syncFilters(){
+      $('filters').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',selected.has(b.textContent)));
+      limit=9;
+      show();
     }
     $('filters').onclick=e=>{
       const b=e.target.closest('button');
       if(!b)return;
       const tag=b.textContent;
       if(!selected.delete(tag))selected.add(tag);
-      b.setAttribute('aria-pressed',selected.has(tag));
-      limit=9;show();
+      syncFilters();
     };
-    $('clearTags').onclick=()=>{
-      selected.clear();
-      $('filters').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed','false'));
-      show();
-    };
+    $('clearTags').onclick=()=>{selected.clear();syncFilters()};
     $('more').onclick=()=>{limit+=9;show()};
     $('jump').onclick=()=>$('count').scrollIntoView();
     show();
@@ -128,6 +163,21 @@
       $('bio').innerHTML=bio(j);
       modal.showModal();modal.scrollTop=0;
     };
+    for(const box of [$('bio'),$('chosen')]){
+      box.onclick=e=>{
+        const next=byId.get(e.target.closest('[data-related]')?.dataset.related);
+        if(!next)return;
+        if(box===$('bio')){
+          box.innerHTML=bio(next);
+          modal.scrollTop=0;
+          $('closeJob').focus({preventScroll:true});
+        }else{
+          choose(next);
+          input.focus({preventScroll:true});
+          input.scrollIntoView({block:'center'});
+        }
+      };
+    }
     $('closeJob').onclick=()=>modal.close();
     modal.onclick=e=>{
       if(e.target!==modal)return;
@@ -259,17 +309,44 @@
       directory.hidden=true;input.value=j.name;dismiss();
       $('chosen').innerHTML=bio(j).replace('jobTitle','chosenTitle');
     }
+    // Index each name separately, so a query never straddles two aliases.
+    const normalize=s=>clean(s).normalize('NFKC').replace(/[^a-zа-я0-9]+/g,' ').trim();
+    const compact=s=>s.replaceAll(' ','');
+    const index=jobs.map(j=>({j,names:[j.name,...j.aliases,...(j.terms||[])].map(label=>{
+      const key=normalize(label);
+      return {key,label,short:compact(key)};
+    })}));
+    function search(query){
+      const short=compact(query),words=query.split(' ');
+      const matches=[];
+      for(const {j,names} of index){
+        let best;
+        for(const [i,name] of names.entries()){
+          const rank=name.short===short?0:name.short.startsWith(short)?1:
+            name.key.includes(' '+query)?2:name.short.includes(short)?3:
+            words.length>1&&words.every(w=>name.key.includes(w))?4:5;
+          if(rank===5)continue;
+          const score=rank*2+Number(i>0);
+          if(!best||score<best.score)best={j,score,via:i?name.label:''};
+        }
+        if(best)matches.push(best);
+      }
+      return matches.sort((a,b)=>a.score-b.score||a.j.name.localeCompare(b.j.name,'ru'));
+    }
     input.oninput=()=>{
       dismiss();$('chosen').replaceChildren();
-      const q=clean(input.value);
+      const q=normalize(input.value);
       directory.hidden=!!q;
-      found=jobs.filter(j=>clean(j.name+' '+(j.alias||'')).includes(q)).sort((a,b)=>Number(clean(b.name).startsWith(q))-Number(clean(a.name).startsWith(q)));
       if(!q)return;
-      const exact=found.find(j=>[j.name,j.alias||''].some(s=>clean(s)===q));
-      if(exact){const typed=input.value;choose(exact);input.value=typed;}
-      if(!found.length){$('chosen').textContent='Такой профессии пока нет. Попробуй другое название.';return}
-      if(exact&&found.length===1)return;
-      options.innerHTML=found.map((j,i)=>'<button role="option" tabindex="-1" id="opt'+i+'" data-i="'+i+'">'+esc(j.name)+'</button>').join('');
+      const items=search(q);
+      found=items.map(x=>x.j);
+      if(!items.length){$('chosen').textContent='Такой профессии пока нет. Попробуй другое название.';return}
+      // Shared aliases such as «репортёр» must leave the choice to the reader.
+      if(items[0].score<2 && items[0].score!==items[1]?.score){
+        const typed=input.value;choose(found[0]);input.value=typed;
+        if(items.length===1)return;
+      }
+      options.innerHTML=items.map(({j,via},i)=>'<button role="option" tabindex="-1" id="opt'+i+'" data-i="'+i+'">'+esc(j.name)+(via?' <small> · '+esc(via)+'</small>':'')+'</button>').join('');
       input.setAttribute('aria-expanded','true');
     };
     options.onclick=e=>{if(e.target.dataset.i)choose(found[e.target.dataset.i])};
@@ -287,7 +364,11 @@
     };
     if(location.hash==='#catalog')openCatalog();
   }
-  fetch('assets/json/works.json?v=5').then(r=>r.json()).then(init).catch(e=>{
+  Promise.all(['works.json?v=5','works2-interests.json?v=1'].map(async file=>{
+    const response=await fetch('assets/json/'+file);
+    if(!response.ok)throw Error('Не удалось загрузить '+file);
+    return response.json();
+  })).then(data=>init(...data)).catch(e=>{
     $('loading').hidden=false;
     $('loading').textContent='Не удалось загрузить справочник. Обнови страницу.';
     console.error(e);

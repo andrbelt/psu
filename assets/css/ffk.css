@@ -1,0 +1,87 @@
+/* Факультет филологии и коммуникации. Общая сетка и шрифты в fakultet2.css. */
+:root{--accent:#01405c;--deep:#01364c;--ink:#122f3d;--line:#c6d9df}
+.hero{background:#002b3f;min-height:clamp(650px,83svh,950px)}
+.hero:before{
+ background:linear-gradient(180deg,#021a26ee,#021a26a8 21%,transparent 42%,#081e2b8c),
+ linear-gradient(76deg,#021d29fa 3%,#002536ce 40%,#061c2851 71%,transparent)
+}
+.backdrop img:first-child{object-position:65% 54%}
+.backdrop img:nth-child(2){object-position:82% 34%}
+.backdrop img:nth-child(3){object-position:66% 38%}
+.hero h1{font-size:min(5.42vw,91px);line-height:1.04}
+.hero h2{font-size:min(6.1vw,106px);line-height:1.04}
+.hero .btn,.wide .btn{color:white;background:var(--accent);border-color:#6594a9}
+.actions .btn:hover{color:var(--deep);background:white;border-color:white}
+.pager button{background:#03273570}
+.news{background:#faf8f3}
+.tint,nav details a:hover{background:#eef5f7}
+.meta,.contact p,.geo-link small,.research-grid p{color:#435c67}
+.wide:before{background:linear-gradient(82deg,#011d2df7 4%,#052c3ece 44%,#09233122 90%)}
+.wide img{object-position:65% 54%}
+.wide h2{font-size:clamp(40px,4.7vw,80px)}
+.wide p{max-width:27em}
+#departments summary{font-size:clamp(20px,1.58vw,26px);line-height:1.25}
+.directory a{display:block;color:var(--accent)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.contact p{margin:12px 0 4px}
+.contact address a{margin-top:4px}
+.contact .more{margin-top:14px}
+.contact h3{margin-top:6px}
+.footer-row{flex-wrap:wrap}
+.credits{color:#d7e9ed}
+input{border-color:var(--line)}
+dialog::backdrop{background:#022234ce}
+
+@media(min-width:941px) and (max-width:1120px){
+ .hero .actions a,.wide .actions a{padding:13px 15px;gap:10px}
+}
+@media(max-width:940px){
+ .hero h1{font-size:6.85vw}
+ .hero h2{font-size:7.6vw}
+ .hero{min-height:max(600px,85svh)}
+ .hero:before{background:linear-gradient(#012032df,#0b2a3440 22%,#022732d9 48%,#022b3bed)}
+ .wide:before{background:linear-gradient(#002b3ea8,#052c3de5)}
+}
+@media(max-width:640px){
+ .backdrop img{height:61%;mask-image:linear-gradient(#000 61%,transparent)}
+ .hero h1{font-size:8.35vw;line-height:1.06}
+ .hero h2{font-size:9.6vw;line-height:1.07}
+ .hero{min-height:clamp(645px,88svh,830px);padding-top:155px}
+ .hero p,.wide p{font-size:18px}
+ .actions{align-items:flex-start;flex-direction:column;gap:5px}
+ .actions a.secondary{margin-left:0;padding:9px 0}
+ .wide h2{font-size:9vw}
+ .footer-row .brand{margin-right:35%}
+}
+#degrees .geo-extra{border-top:1px solid var(--line)}
+#degrees .geo-extra summary{padding:16px 0;line-height:1.28}
+#specialist .geo-grid{grid-template-columns:1fr}
+.directory{font-size:18px;margin:0 0 24px;max-width:38em}
+.directory .dept-link{margin-top:12px;font-weight:bold}
+.contact address a{overflow-wrap:anywhere}
+.contact address .more{display:inline-flex}
+.portrait{aspect-ratio:1;overflow:hidden;margin:0}
+.portrait img{width:169%;max-width:none;transform:translate(-20%,-5%)}
+.news .frame{aspect-ratio:1.62}
+.news .frame img{height:100%;object-fit:cover}
+.news .photo-7275 img,.news .photo-7188 img,.news .photo-6679 img{width:120%;margin-left:-10%;object-position:center 21%}
+.news .photo-7188 img{object-position:center 20%}
+.news .photo-6679 img{object-position:center 24%}
+.news .photo-8715522 img{object-position:center 43%}
+.news .photo-6836 img{object-position:center 35%}
+.news .more{margin-top:18px}
+.research-grid .more{display:inline;border-bottom:0;text-decoration:underline;text-underline-offset:.2em}
+.research-grid>article p{margin-bottom:20px}
+.split>img{object-position:55% 52%}
+.hero h1{max-width:100%}
+.hero .slides div:last-child h2{max-width:11em}
+@media(min-width:941px){
+ .backdrop img:nth-child(3){left:16%;width:89%;object-position:70% 41%;mask-image:linear-gradient(90deg,transparent,#000 38%)}
+}
+@media(max-width:640px){
+ .backdrop img:nth-child(2){object-position:90% 44%}
+ .backdrop img:nth-child(3){object-position:67% 38%}
+ .contact h3{hyphens:none}
+ .hero .slides h2{font-size:8.6vw}
+}
+.catalog .geo-link,.directory a,#departments summary,.contact h3,.research-grid .more{overflow-wrap:anywhere}

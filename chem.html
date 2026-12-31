@@ -14,7 +14,8 @@
 <link rel="preload" href="assets/fonts/PermianSlabSerifTypeface-Bold.otf" as="font" type="font/otf" crossorigin>
 <link rel="stylesheet" href="assets/css/fakultet2.css">
 <link rel="stylesheet" href="assets/css/chem.css">
-<script defer src="assets/js/fakultet2.js"></script>
+<link rel="stylesheet" href="assets/css/faculty-sections.css">
+<script defer src="assets/js/fakultet2.js?v=sections"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -73,11 +74,11 @@
    <button id="menu" aria-label="Меню факультета" aria-expanded="false" aria-controls="primary"><span></span></button>
   </div>
   <nav id="primary" aria-label="Химический факультет">
-   <details><summary>О факультете<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#about">Факультет сегодня</a><a href="#office">Деканат</a><a href="#field">Партнёры факультета</a><a href="https://psu.ru/fakultety/khimicheskiy-fakultet/?show_section=8169">Приоритеты факультета</a><a href="https://psu.ru/fakultety/khimicheskiy-fakultet/">Химфак на сайте ПГНИУ</a></div></details>
+   <details><summary>О факультете<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#about">Факультет сегодня</a><a href="#alumni">Наши выпускники</a><a href="#office">Деканат</a><a href="#field">Партнёры факультета</a><a href="https://psu.ru/fakultety/khimicheskiy-fakultet/?show_section=8169">Приоритеты факультета</a><a href="https://psu.ru/fakultety/khimicheskiy-fakultet/">Химфак на сайте ПГНИУ</a></div></details>
    <details><summary>Образование<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#bachelor">Бакалавриат</a><a href="#specialist">Специалитет</a><a href="#master">Магистратура</a><a href="#phd">Аспирантура</a></div></details>
    <details><summary>Наука<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#research">Научные направления</a><a href="#lab">Лаборатория «Бактерицид»</a><a href="#analysis">Аналитическая химия</a><a href="#optics">Материалы для оптики</a></div></details>
    <details><summary>Студентам<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="https://student.psu.ru/">Расписание и оценки в ЕТИС</a><a href="#departments">Контакты кафедр</a><a href="https://psu.ru/sveden/grants/">Стипендии и поддержка</a><a href="https://vk.com/chemfac_psu">Химфак ВКонтакте</a></div></details>
-   <a href="#departments">Кафедры</a><a href="#news">Новости</a>
+   <a href="#departments">Кафедры</a><a href="#news">Новости</a><a href="#events">События</a>
    <a href="index.html">Поступающим <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
    <a class="mobile" href="#office">Контакты</a>
   </nav>
@@ -88,34 +89,22 @@
  <input autofocus type="search" placeholder="Например, фармация" aria-label="Поисковый запрос">
  <div id="results"></div>
 </dialog>
+<dialog id="event-info" aria-labelledby="event-name">
+ <form method="dialog"><h2 id="event-name">Событие</h2><button aria-label="Закрыть">×</button></form>
+ <p class="when"></p><p class="description"></p>
+ <p class="sample-note">Пример события. Расписание и условия посещения уточняйте в университете.</p>
+ <a class="more" href="visit.html#location">Как добраться <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+</dialog>
 <main id="content">
-<section class="hero" aria-label="Знакомство с факультетом">
- <div class="backdrop" aria-hidden="true">
-  <img src="assets/images/faculties/9243540.jpg" alt="" fetchpriority="high">
-  <img src="assets/images/chem/11361813.jpg" alt="" loading="lazy"><img src="assets/images/chem/39191001.jpg" alt="" loading="lazy">
- </div>
+<section class="hero cover" id="chemistry" style="--accent:#0099e2;--button-ink:#061206;--focus:72% 45%" aria-labelledby="faculty-name">
+ <div class="cover-photo" aria-hidden="true"><img src="assets/images/faculties/9243540.jpg" alt="" fetchpriority="high"></div>
  <div class="wrap lead">
-  <div class="slides" aria-live="polite">
-   <div>
-    <h1>Химический<br>факультет</h1>
-    <p>Изучаем строение и свойства веществ. В лабораториях осваиваем методы синтеза и анализа, исследуем материалы и лекарственные соединения.</p>
-    <div class="actions"><a class="btn" href="#degrees">Выбрать программу <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a><a class="secondary" href="#about">О факультете <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-   </div>
-   <div hidden>
-    <h2>Фармация</h2>
-    <p>За пять лет будущие провизоры изучают путь лекарства от разработки и регистрации до производства и контроля качества.</p>
-    <div class="actions"><a class="btn" href="#specialist">Специалитет <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a><a class="secondary" href="#dept-5">О кафедре <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-   </div>
-   <div hidden>
-    <h2>Химия материалов</h2>
-    <p>Как устроены композиты и какими свойствами обладают наноматериалы? На эти вопросы отвечают студенты Краевой инженерной школы.</p>
-    <div class="actions"><a class="btn" href="https://psu.ru/programms/khimiya-fizika-i-mekhanika-materialov/">О программе <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a><a class="secondary" href="#research">Исследования <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-   </div>
+  <h1 id="faculty-name">Химический<br/>факультет</h1>
+  <p>Изучаем строение и свойства веществ. В лабораториях осваиваем методы синтеза и анализа, исследуем материалы и лекарственные соединения.</p>
+  <div class="actions">
+   <a class="btn" href="#degrees">Выбрать программу <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+   <a class="secondary" href="#about">О факультете <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
   </div>
-  <div class="pager"><span aria-hidden="true"><b>01</b><i></i>03</span><div class="controls" role="group" aria-label="Листать сюжеты">
- <button type="button" class="prev" aria-label="Назад"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
- <button type="button" class="next" aria-label="Вперёд"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
- </div></div>
  </div>
 </section>
 <section class="news pad" id="news" aria-labelledby="news-title">
@@ -147,6 +136,66 @@
   </div>
  </div>
 </section>
+<section id="events" aria-labelledby="events-title" style="--button-ink:#061206">
+ <div class="wrap">
+  <div class="heading"><h2 id="events-title">События факультета</h2>
+   <div class="news-nav"><span aria-live="polite"></span><div class="controls" role="group" aria-label="Листать события">
+    <button type="button" class="prev" aria-label="Назад" aria-controls="events-track" disabled><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <button type="button" class="next" aria-label="Вперёд" aria-controls="events-track"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+   </div></div></div>
+  <div class="audiences" role="group" aria-label="Для кого">
+   <button type="button" data-audience="all" aria-pressed="true">Все</button>
+   <button type="button" data-audience="student" aria-pressed="false">Студентам</button>
+   <button type="button" data-audience="school" aria-pressed="false">Школьникам</button>
+   <button type="button" data-audience="city" aria-pressed="false">Жителям города</button>
+  </div>
+  <div id="events-track" class="faculty-strip" tabindex="0" role="region" aria-labelledby="events-title">
+   <article id="event-1" data-groups="school">
+    <a href="#event-1" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/chem/39191000.jpg" alt="" loading="lazy" decoding="async"><time data-days="3" data-hour="15:00">15:00</time></div>
+     <div class="meta"><span class="format">Практикум</span><div class="duration">60 мин</div></div>
+     <h3>Химия цвета</h3><p class="audience">Школьникам с 8-го класса</p>
+    </a>
+    <p class="description" hidden>Узнайте, почему меняют цвет индикаторы, и проследите за серией опытов в учебной лаборатории.</p>
+   </article>
+   <article id="event-2" data-groups="city student school">
+    <a href="#event-2" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/chem/18692575.jpg" alt="" loading="lazy" decoding="async"><time data-days="8" data-hour="18:30">18:30</time></div>
+     <div class="meta"><span class="format">Открытая лекция</span><div class="duration">60 мин</div></div>
+     <h3>Химия в стакане воды</h3><p class="audience">Для всех</p>
+    </a>
+    <p class="description" hidden>Разберёмся, откуда берутся соли в воде, что означает жёсткость и как читать результаты анализа.</p>
+   </article>
+   <article id="event-3" data-groups="student">
+    <a href="#event-3" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/chem/9243513.jpg" alt="" loading="lazy" decoding="async"><time data-days="13" data-hour="16:00">16:00</time></div>
+     <div class="meta"><span class="format">Мастер-класс</span><div class="duration">90 мин</div></div>
+     <h3>Как опознать неизвестное вещество</h3><p class="audience">Студентам</p>
+    </a>
+    <p class="description" hidden>На примере учебных данных сравним спектры и обсудим, как проверить предполагаемый состав образца.</p>
+   </article>
+   <article id="event-4" data-groups="city student school">
+    <a href="#event-4" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/chem/3738388.jpg" alt="" loading="lazy" decoding="async"><time data-days="18" data-hour="12:00">12:00</time></div>
+     <div class="meta"><span class="format">Экскурсия</span><div class="duration">60 мин</div></div>
+     <h3>Путешествие в мир материалов</h3><p class="audience">Для всех</p>
+    </a>
+    <p class="description" hidden>Увидим приборы, с помощью которых исследуют структуру и свойства современных материалов.</p>
+   </article>
+   <article id="event-5" data-groups="school city">
+    <a href="#event-5" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/admissions/faculties.jpg" alt="" loading="lazy" decoding="async"><time data-days="23" data-hour="11:00">11:00</time></div>
+     <div class="meta"><span class="format">Встреча</span><div class="duration">90 мин</div></div>
+     <h3>День открытых дверей</h3><p class="audience">Школьникам и родителям</p>
+    </a>
+    <p class="description" hidden>Студенты расскажут о первом курсе и практике. После встречи можно будет обсудить выбор программы с преподавателями и задать вопросы о поступлении.</p>
+   </article>
+  </div>
+  <div class="section-foot"><p>Пример афиши. Даты и время условные.</p>
+   <a class="more" href="visit.html#events">Афиша университета <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+ </div>
+</section>
+
 <section class="split" id="about">
  <div class="panel dark">
   <h2>О факультете</h2>
@@ -227,6 +276,38 @@
  <div class="directory"><div><strong>Наталья Александровна Медведева</strong><br>Заведующая кафедрой<br>Ауд. 325</div>
  <div><a href="mailto:nata-kladova@yandex.ru">nata-kladova@yandex.ru</a><a class="dept-link" href="https://psu.ru/fakultety/khimicheskiy-fakultet/departments/kafedra-fizicheskoy-khimii/"><span class="sr">Кафедра физической химии · </span>Страница кафедры <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></div></div></details>
 </div></div></section>
+<section id="alumni" aria-labelledby="alumni-title">
+ <div class="wrap">
+  <div class="heading"><h2 id="alumni-title">Наши выпускники</h2>
+   <div class="news-nav"><span aria-live="polite"></span><div class="controls" role="group" aria-label="Листать истории выпускников">
+    <button type="button" class="prev" aria-label="Назад" aria-controls="alumni-track" disabled><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <button type="button" class="next" aria-label="Вперёд" aria-controls="alumni-track"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+   </div></div></div>
+  <div id="alumni-track" class="faculty-strip" tabindex="0" role="region" aria-labelledby="alumni-title">
+   <article>
+    <img src="assets/images/alumni/614810.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2018 года</p><h3>Владислав</h3>
+    <p class="job">Химик-аналитик</p><blockquote>«По крошечному пику на графике мы находим примесь в образце.»</blockquote>
+   </article>
+   <article>
+    <img src="assets/images/alumni/1037915.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2022 года</p><h3>Анастасия</h3>
+    <p class="job">Специалист по качеству</p><blockquote>«В лаборатории я научилась проверять даже привычные измерения.»</blockquote>
+   </article>
+   <article>
+    <img src="assets/images/alumni/3206079.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2016 года</p><h3>Леонид</h3>
+    <p class="job">Химик-технолог</p><blockquote>«Самое интересное — перенести опыт из колбы на производство.»</blockquote>
+   </article>
+   <article>
+    <img src="assets/images/alumni/762020.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2020 года</p><h3>Юлия</h3>
+    <p class="job">Исследователь материалов</p><blockquote>«Первый образец покрытия для диплома я храню до сих пор.»</blockquote>
+   </article>
+  </div>
+  <p class="sample-note">Истории и цитаты вымышлены для прототипа. Фотографии с <a href="https://www.pexels.com/ru-ru/">Pexels</a> служат иллюстрациями.</p>
+ </div>
+</section>
 <section class="wrap pad contact" id="office">
  <div><h2>Деканат</h2><p>Декан химического факультета</p>
  <h3>Ирина Владимировна Машевская</h3>

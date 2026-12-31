@@ -1,0 +1,115 @@
+/* Обложки повторяют масштаб, цвета и кадрирование галереи fakultets.html. */
+.cover.hero{
+  --deep:color-mix(in srgb,var(--accent) 35%,#070d14);
+  min-height:max(635px,100vh);min-height:max(635px,100svh);
+  background:var(--deep);padding-block:212px clamp(58px,9vh,132px);
+}
+.cover .cover-photo{position:absolute;inset:0;overflow:hidden;z-index:-2}
+.cover .cover-photo img{width:100%;height:100%;object-position:var(--focus)}
+.cover.hero:before{
+  background:
+    linear-gradient(180deg,rgba(0,0,0,.62),rgba(0,0,0,.38) 17%,transparent 35%,transparent 63%,rgba(0,0,0,.5)),
+    linear-gradient(72deg,var(--deep) 2%,color-mix(in srgb,var(--deep) 82%,transparent) 30%,transparent 79%);
+}
+.cover.hero:after{content:"";position:absolute;inset:auto 0 0;height:5px;background:var(--accent)}
+.cover.hero h1{font-size:min(6.4vw,108px);line-height:1.04}
+.cover.hero.long h1{font-size:min(5.35vw,94px)}
+.cover.hero.longest h1{font-size:min(4.93vw,87px)}
+.cover.hero p{max-width:min(28em,60vw);text-shadow:0 1px 5px #0005}
+.cover .actions{flex-direction:row;align-items:center;gap:16px}
+.cover .actions a{padding:14px 23px;font-size:18px;gap:24px}
+.cover .actions .btn{background:var(--accent);border-color:var(--accent);color:var(--button-ink)}
+.cover .actions .secondary{background:#0002}
+.cover .actions a:hover{color:var(--deep);background:white;border-color:white}
+#computer-science .cover-photo img{
+  position:absolute;bottom:0;right:0;width:72%;height:94%;
+  mask-image:linear-gradient(to right,transparent,#000 32%),linear-gradient(to bottom,transparent,#000 15%);
+  mask-composite:intersect;
+}
+@media(min-width:941px){
+ .mast{background:linear-gradient(180deg,#0003,transparent)}
+ #computer-science h1{font-size:min(4.85vw,88px)}
+ :is(#biology,#geology,#history-politics,#philosophy-sociology) .cover-photo img{
+   margin-left:auto;width:83%;mask-image:linear-gradient(to right,transparent,#000 26%);
+ }
+}
+@media(max-width:1100px){
+ .cover.hero p{max-width:560px}
+}
+@media(max-width:940px){
+ .cover.hero{min-height:max(600px,100svh);padding-block:142px 42px}
+ .cover.hero h1{font-size:8vw}
+ .cover.hero.long h1{font-size:6.7vw}
+ .cover.hero.longest h1{font-size:5.7vw}
+ .cover.hero:before{background:linear-gradient(#000a,transparent 27%,color-mix(in srgb,var(--deep) 75%,transparent) 60%,var(--deep))}
+ #computer-science .cover-photo img{top:4%;width:100%;height:65%;object-position:51% 5%;mask-image:linear-gradient(transparent,#000 18%,#000 69%,transparent)}
+}
+@media(max-width:640px){
+ .cover.hero{padding-block:160px 32px;min-height:max(590px,100svh)}
+ .cover.hero:before{background:linear-gradient(#000b,transparent 23%,color-mix(in srgb,var(--deep) 72%,transparent) 48%,var(--deep) 96%)}
+ .cover.hero h1{font-size:9.55vw;line-height:1.08;overflow-wrap:normal}
+ .cover.hero.long h1,.cover.hero.longest h1{font-size:8.25vw}
+ .cover.hero p{max-width:none;line-height:1.33;font-size:18px}
+ .cover .actions{align-items:flex-start;flex-direction:column;gap:6px}
+ .cover .actions a{padding:12px 16px;gap:17px;font-size:16px}
+ .cover .actions .secondary{padding:9px 0;margin-left:0;border-color:transparent;background:none;gap:6px}
+ .cover .actions .secondary:hover{color:white;text-decoration:underline}
+ #computer-science{padding-top:clamp(290px,44svh,410px)}
+ #computer-science h1{font-size:8vw}
+}
+@media(max-width:365px){
+ .cover .actions a{font-size:15px}
+ .cover.hero p{font-size:17px}
+}
+/* Ленты событий и историй */
+.faculty-strip{--gap:clamp(16px,2.25vw,42px);--count:3;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% + var(--gap))/var(--count) - var(--gap));gap:var(--gap);overflow:auto;scrollbar-width:none;scroll-snap-type:x mandatory;overscroll-behavior-x:contain}
+.faculty-strip::-webkit-scrollbar{display:none}
+.faculty-strip article{scroll-snap-align:start}
+.faculty-strip a{display:block;padding-bottom:10px}
+.faculty-strip a:focus-visible{outline-offset:-3px}
+#events,#alumni{--tone:color-mix(in srgb,var(--accent) 40%,var(--ink));padding-block:clamp(46px,4.2vw,80px)}
+#events{background:white}
+#events .heading{margin-bottom:20px}
+.audiences{display:flex;flex-wrap:wrap;gap:6px clamp(18px,2.4vw,38px);margin-bottom:28px;border-bottom:1px solid var(--line);font-size:18px}
+.audiences button{padding:5px 0 9px;border-bottom:3px solid transparent}
+.audiences button[aria-pressed=true]{border-color:var(--accent);font-weight:bold;color:var(--tone)}
+.audiences button:hover{text-decoration:underline;text-underline-offset:4px}
+#events .frame{position:relative;aspect-ratio:1.62}
+#events .frame img{height:100%;filter:none}
+#events time{position:absolute;left:0;bottom:0;background:var(--accent);color:var(--button-ink);padding:7px 15px;font-size:18px;font-weight:bold}
+#events .meta{flex-wrap:wrap;gap:4px 10px;margin-top:16px;color:var(--ink)}
+#events .meta span,#events article a:hover{color:var(--tone)}
+#events .audience{margin:8px 0 0;font-size:17px}
+.section-foot{display:flex;justify-content:space-between;align-items:baseline;gap:10px 24px;flex-wrap:wrap;margin-top:22px}
+.section-foot p,.sample-note{font-size:16px;color:color-mix(in srgb,var(--ink) 80%,white)}
+.section-foot .more{margin-top:0;color:var(--tone)}
+#alumni{background:color-mix(in srgb,var(--accent) 4%,white);border-block:1px solid var(--line)}
+#alumni img{aspect-ratio:10/7;object-position:center 30%}
+#alumni .meta{color:var(--tone);font-weight:bold;margin:17px 0 5px}
+#alumni .job{margin:6px 0 13px;font-size:18px}
+#alumni blockquote{margin:0;padding:0 12px 0 15px;border-left:3px solid var(--accent);font:16px/1.45 PermianSans,sans-serif}
+#alumni .sample-note{margin-top:28px}
+.sample-note a{text-decoration:underline;text-underline-offset:3px}
+#event-info{max-height:88dvh}
+#event-info form{gap:20px;align-items:flex-start}
+#event-info button{line-height:.85}
+#event-info p{margin-block:18px}
+#event-info .more{margin:0;color:var(--ink)}
+#event-info .when{font-weight:bold;padding-block:12px;border-block:1px solid var(--line)}
+html:has(#event-info[open]){overflow:hidden}
+@media(max-width:940px){.faculty-strip{--count:2}}
+@media(max-width:640px){
+ .faculty-strip{--count:1}
+ .audiences{font-size:16px;column-gap:16px;margin-bottom:19px}
+ #events .heading h2,#alumni .heading h2{font-size:clamp(23px,6.6vw,32px)}
+ #event-info{padding:22px}
+ #event-info h2{font-size:24px}
+}
+@media(min-width:941px) and (max-width:1020px){
+ #primary{gap:9px}
+ #primary summary,#primary>a{gap:5px}
+}
+@media(max-width:455px){
+ .audiences{display:grid;grid-template-columns:repeat(2,1fr);column-gap:12px}
+ .audiences button{padding:7px 0}
+}

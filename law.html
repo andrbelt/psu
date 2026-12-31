@@ -14,7 +14,8 @@
 <link rel="preload" href="assets/fonts/PermianSlabSerifTypeface-Bold.otf" as="font" type="font/otf" crossorigin>
 <link rel="stylesheet" href="assets/css/fakultet2.css">
 <link rel="stylesheet" href="assets/css/law.css">
-<script defer src="assets/js/fakultet2.js"></script>
+<link rel="stylesheet" href="assets/css/faculty-sections.css">
+<script defer src="assets/js/fakultet2.js?v=sections"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -73,11 +74,11 @@
    <button id="menu" aria-label="Меню факультета" aria-expanded="false" aria-controls="primary"><span></span></button>
   </div>
   <nav id="primary" aria-label="Юридический факультет">
-   <details><summary>О факультете<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#about">Факультет сегодня</a><a href="https://psu.ru/fakultety/yuridicheskiy-fakultet/?show_section=6414">История факультета</a><a href="#office">Деканат</a><a href="#clinic">Юридическая клиника</a><a href="https://psu.ru/fakultety/yuridicheskiy-fakultet/">Юрфак на сайте ПГНИУ</a></div></details>
+   <details><summary>О факультете<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#about">Факультет сегодня</a><a href="#alumni">Наши выпускники</a><a href="https://psu.ru/fakultety/yuridicheskiy-fakultet/?show_section=6414">История факультета</a><a href="#office">Деканат</a><a href="#clinic">Юридическая клиника</a><a href="https://psu.ru/fakultety/yuridicheskiy-fakultet/">Юрфак на сайте ПГНИУ</a></div></details>
    <details><summary>Образование<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#bachelor">Бакалавриат</a><a href="#specialist">Специалитет</a><a href="#master">Магистратура</a><a href="#phd">Аспирантура</a></div></details>
    <details><summary>Наука<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#research">Научные направления</a><a href="#congress">Конгресс учёных-юристов</a><a href="#history">История права</a><a href="#civil">Гражданское право</a></div></details>
    <details><summary>Студентам<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="https://student.psu.ru/">Расписание и оценки в ЕТИС</a><a href="#office">Очное и заочное обучение</a><a href="#departments">Контакты кафедр</a><a href="https://psu.ru/sveden/grants/">Стипендии и поддержка</a><a href="https://vk.com/psulaw">Юрфак ВКонтакте</a></div></details>
-   <a href="#departments">Кафедры</a><a href="#news">Новости</a>
+   <a href="#departments">Кафедры</a><a href="#news">Новости</a><a href="#events">События</a>
    <a href="index.html">Поступающим <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
    <a class="mobile" href="#office">Контакты</a>
   </nav>
@@ -88,34 +89,22 @@
  <input autofocus type="search" placeholder="Например, судебная экспертиза" aria-label="Поисковый запрос">
  <div id="results"></div>
 </dialog>
+<dialog id="event-info" aria-labelledby="event-name">
+ <form method="dialog"><h2 id="event-name">Событие</h2><button aria-label="Закрыть">×</button></form>
+ <p class="when"></p><p class="description"></p>
+ <p class="sample-note">Пример события. Расписание и условия посещения уточняйте в университете.</p>
+ <a class="more" href="visit.html#location">Как добраться <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+</dialog>
 <main id="content">
-<section class="hero" aria-label="Знакомство с факультетом">
- <div class="backdrop" aria-hidden="true">
-  <img src="assets/images/faculties/6077665.jpg" alt="" fetchpriority="high">
-  <img src="assets/images/law/10481324.jpg" alt="" loading="lazy"><img src="assets/images/law/7876205.jpg" alt="" loading="lazy">
- </div>
+<section class="hero cover" id="law" style="--accent:#51255c;--button-ink:#fff;--focus:75% 48%" aria-labelledby="faculty-name">
+ <div class="cover-photo" aria-hidden="true"><img src="assets/images/faculties/6077665.jpg" alt="" fetchpriority="high"></div>
  <div class="wrap lead">
-  <div class="slides" aria-live="polite">
-   <div>
-    <h1>Юридический<br>факультет</h1>
-    <p>Изучаем право на примерах из судебной практики. Учимся разбирать споры, составлять документы и защищать интересы людей.</p>
-    <div class="actions"><a class="btn" href="#degrees">Выбрать программу <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a><a class="secondary" href="#clinic">Юридическая клиника <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-   </div>
-   <div hidden>
-    <h2>Судебная<br>экспертиза</h2>
-    <p>Какие следы помогают установить обстоятельства дела? На специалитете изучают методы криминалистической экспертизы. Обучение длится пять лет.</p>
-    <div class="actions"><a class="btn" href="https://psu.ru/programms/sudebnaya-ekspertiza/">О программе<span class="sr"> «Судебная экспертиза» · Специалитет</span> <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a><a class="secondary" href="#specialist">Специалитет <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-   </div>
-   <div hidden>
-    <h2>Конфликтология</h2>
-    <p>Как помочь сторонам спора договориться? Студенты учатся распознавать причины конфликта и подбирать способы его разрешения.</p>
-    <div class="actions"><a class="btn" href="https://psu.ru/programms/konfliktologiya/">О программе<span class="sr"> «Конфликтология» · Бакалавриат</span> <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a><a class="secondary" href="#dept-4">О кафедре<span class="sr"> социальной работы и конфликтологии</span> <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-   </div>
+  <h1 id="faculty-name">Юридический<br/>факультет</h1>
+  <p>Изучаем право на примерах из судебной практики. Учимся разбирать споры, составлять документы и защищать интересы людей.</p>
+  <div class="actions">
+   <a class="btn" href="#degrees">Выбрать программу <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+   <a class="secondary" href="#about">О факультете <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
   </div>
-  <div class="pager"><span aria-hidden="true"><b>01</b><i></i>03</span><div class="controls" role="group" aria-label="Листать сюжеты">
- <button type="button" class="prev" aria-label="Назад"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
- <button type="button" class="next" aria-label="Вперёд"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
- </div></div>
  </div>
 </section>
 <section class="news pad" id="news" aria-labelledby="news-title">
@@ -147,6 +136,66 @@
   </div>
  </div>
 </section>
+<section id="events" aria-labelledby="events-title" style="--button-ink:#fff">
+ <div class="wrap">
+  <div class="heading"><h2 id="events-title">События факультета</h2>
+   <div class="news-nav"><span aria-live="polite"></span><div class="controls" role="group" aria-label="Листать события">
+    <button type="button" class="prev" aria-label="Назад" aria-controls="events-track" disabled><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <button type="button" class="next" aria-label="Вперёд" aria-controls="events-track"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+   </div></div></div>
+  <div class="audiences" role="group" aria-label="Для кого">
+   <button type="button" data-audience="all" aria-pressed="true">Все</button>
+   <button type="button" data-audience="student" aria-pressed="false">Студентам</button>
+   <button type="button" data-audience="school" aria-pressed="false">Школьникам</button>
+   <button type="button" data-audience="city" aria-pressed="false">Жителям города</button>
+  </div>
+  <div id="events-track" class="faculty-strip" tabindex="0" role="region" aria-labelledby="events-title">
+   <article id="event-1" data-groups="school">
+    <a href="#event-1" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/law/7876040.jpg" alt="" loading="lazy" decoding="async"><time data-days="5" data-hour="15:00">15:00</time></div>
+     <div class="meta"><span class="format">Практикум</span><div class="duration">90 мин</div></div>
+     <h3>Судебное заседание</h3><p class="audience">Школьникам с 9-го класса</p>
+    </a>
+    <p class="description" hidden>Познакомьтесь с работой юристов и разберите учебное дело в ролях судьи, истца и ответчика.</p>
+   </article>
+   <article id="event-2" data-groups="city student school">
+    <a href="#event-2" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/law/10481324.jpg" alt="" loading="lazy" decoding="async"><time data-days="10" data-hour="18:30">18:30</time></div>
+     <div class="meta"><span class="format">Открытая лекция</span><div class="duration">60 мин</div></div>
+     <h3>Права покупателя в интернете</h3><p class="audience">Для всех</p>
+    </a>
+    <p class="description" hidden>Разберём примеры онлайн-покупок, порядок возврата товара и способы обращения к продавцу.</p>
+   </article>
+   <article id="event-3" data-groups="student">
+    <a href="#event-3" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/law/7648043.jpg" alt="" loading="lazy" decoding="async"><time data-days="15" data-hour="16:00">16:00</time></div>
+     <div class="meta"><span class="format">Мастер-класс</span><div class="duration">90 мин</div></div>
+     <h3>Как составить правовое заключение</h3><p class="audience">Студентам</p>
+    </a>
+    <p class="description" hidden>Выделим факты учебного дела, сопоставим их с нормами права и объясним выводы понятным языком.</p>
+   </article>
+   <article id="event-4" data-groups="city student school">
+    <a href="#event-4" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/law/clinic.jpg" alt="" loading="lazy" decoding="async"><time data-days="20" data-hour="12:00">12:00</time></div>
+     <div class="meta"><span class="format">Экскурсия</span><div class="duration">60 мин</div></div>
+     <h3>Один день в юридической клинике</h3><p class="audience">Для всех</p>
+    </a>
+    <p class="description" hidden>Познакомимся с работой консультантов на примере учебного обращения и узнаем, как устроена практика студентов.</p>
+   </article>
+   <article id="event-5" data-groups="school city">
+    <a href="#event-5" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/admissions/students.jpg" alt="" loading="lazy" decoding="async"><time data-days="25" data-hour="11:00">11:00</time></div>
+     <div class="meta"><span class="format">Встреча</span><div class="duration">90 мин</div></div>
+     <h3>День открытых дверей</h3><p class="audience">Школьникам и родителям</p>
+    </a>
+    <p class="description" hidden>Студенты расскажут о первом курсе и практике. После встречи можно будет обсудить выбор программы с преподавателями и задать вопросы о поступлении.</p>
+   </article>
+  </div>
+  <div class="section-foot"><p>Пример афиши. Даты и время условные.</p>
+   <a class="more" href="visit.html#events">Афиша университета <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+ </div>
+</section>
+
 <section class="split" id="about">
  <div class="panel dark">
   <h2>О факультете</h2>
@@ -240,6 +289,38 @@
  <div class="directory"><div><strong>Юлия Валерьевна Васильева</strong><br>Заведующая кафедрой<br>Ауд. 247</div>
  <div><a href="tel:+73422396549">+7 (342) 239 65 49</a><a href="mailto:vasilev95@list.ru">vasilev95@list.ru</a><a class="dept-link" href="https://psu.ru/fakultety/yuridicheskiy-fakultet/departments/kafedra-trudovogo-i-mezhdunarodnogo-prava/"><span class="sr">Кафедра трудового и международного права · </span>Страница кафедры <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></div></div></details>
 </div></div></section>
+<section id="alumni" aria-labelledby="alumni-title">
+ <div class="wrap">
+  <div class="heading"><h2 id="alumni-title">Наши выпускники</h2>
+   <div class="news-nav"><span aria-live="polite"></span><div class="controls" role="group" aria-label="Листать истории выпускников">
+    <button type="button" class="prev" aria-label="Назад" aria-controls="alumni-track" disabled><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <button type="button" class="next" aria-label="Вперёд" aria-controls="alumni-track"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+   </div></div></div>
+  <div id="alumni-track" class="faculty-strip" tabindex="0" role="region" aria-labelledby="alumni-title">
+   <article>
+    <img src="assets/images/alumni/2182970.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2012 года</p><h3>Константин</h3>
+    <p class="job">Адвокат</p><blockquote>«В юридической клинике я научился начинать консультацию с простого вопроса.»</blockquote>
+   </article>
+   <article>
+    <img src="assets/images/alumni/3756679.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2017 года</p><h3>Екатерина</h3>
+    <p class="job">Юрист по трудовым спорам</p><blockquote>«Иногда один пункт договора помогает разрешить спор до суда.»</blockquote>
+   </article>
+   <article>
+    <img src="assets/images/alumni/1516680.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2018 года</p><h3>Олег</h3>
+    <p class="job">Корпоративный юрист</p><blockquote>«На учебном процессе я впервые защищал обе стороны одного дела.»</blockquote>
+   </article>
+   <article>
+    <img src="assets/images/alumni/773371.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2019 года</p><h3>Виктория</h3>
+    <p class="job">Медиатор</p><blockquote>«Первый шаг к соглашению — услышать, чего хочет каждая сторона.»</blockquote>
+   </article>
+  </div>
+  <p class="sample-note">Истории и цитаты вымышлены для прототипа. Фотографии с <a href="https://www.pexels.com/ru-ru/">Pexels</a> служат иллюстрациями.</p>
+ </div>
+</section>
 <section class="wrap pad contact" id="office">
  <img src="assets/images/law/dean.jpg" alt="Наталья Владимировна Сыропятова" loading="lazy">
  <div><h2>Деканат</h2><p>Декан юридического факультета</p>

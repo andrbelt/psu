@@ -14,7 +14,8 @@
 <link rel="preload" href="assets/fonts/PermianSlabSerifTypeface-Bold.otf" as="font" type="font/otf" crossorigin>
 <link rel="stylesheet" href="assets/css/fakultet2.css">
 <link rel="stylesheet" href="assets/css/bio.css">
-<script defer src="assets/js/fakultet2.js"></script>
+<link rel="stylesheet" href="assets/css/faculty-sections.css">
+<script defer src="assets/js/fakultet2.js?v=sections"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -73,11 +74,11 @@
    <button id="menu" aria-label="Меню факультета" aria-expanded="false" aria-controls="primary"><span></span></button>
   </div>
   <nav id="primary" aria-label="Биологический факультет">
-   <details><summary>О факультете<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#about">Факультет сегодня</a><a href="https://psu.ru/fakultety/biologicheskiy-fakultet/?show_section=5612">История факультета</a><a href="#office">Деканат</a><a href="https://psu.ru/university-life/museums/?faculty=biologicheskiy-fakultet">Музеи факультета</a><a href="https://psu.ru/fakultety/biologicheskiy-fakultet/">Биофак на сайте ПГНИУ</a></div></details>
+   <details><summary>О факультете<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#about">Факультет сегодня</a><a href="#alumni">Наши выпускники</a><a href="https://psu.ru/fakultety/biologicheskiy-fakultet/?show_section=5612">История факультета</a><a href="#office">Деканат</a><a href="https://psu.ru/university-life/museums/?faculty=biologicheskiy-fakultet">Музеи факультета</a><a href="https://psu.ru/fakultety/biologicheskiy-fakultet/">Биофак на сайте ПГНИУ</a></div></details>
    <details><summary>Образование<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#bachelor">Бакалавриат</a><a href="#master">Магистратура</a><a href="#phd">Аспирантура</a><a href="#practice">Практика и карьера</a></div></details>
    <details><summary>Наука<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#research">Научные направления</a><a href="#rivers">Экология водоёмов</a><a href="#flora">Редкие растения</a><a href="#soils">Городские почвы</a></div></details>
    <details><summary>Студентам<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="https://student.psu.ru/">Расписание и оценки в ЕТИС</a><a href="#team">К кому обратиться</a><a href="#departments">Контакты кафедр</a><a href="https://psu.ru/sveden/grants/">Стипендии и поддержка</a><a href="https://vk.com/bio_psu">Биофак ВКонтакте</a></div></details>
-   <a href="#departments">Кафедры</a><a href="#news">Новости</a>
+   <a href="#departments">Кафедры</a><a href="#news">Новости</a><a href="#events">События</a>
    <a href="index.html">Поступающим <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
    <a class="mobile" href="#office">Контакты</a>
   </nav>
@@ -88,34 +89,22 @@
  <input autofocus type="search" placeholder="Например, ботаника" aria-label="Поисковый запрос">
  <div id="results"></div>
 </dialog>
+<dialog id="event-info" aria-labelledby="event-name">
+ <form method="dialog"><h2 id="event-name">Событие</h2><button aria-label="Закрыть">×</button></form>
+ <p class="when"></p><p class="description"></p>
+ <p class="sample-note">Пример события. Расписание и условия посещения уточняйте в университете.</p>
+ <a class="more" href="visit.html#location">Как добраться <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+</dialog>
 <main id="content">
-<section class="hero" aria-label="Знакомство с факультетом">
- <div class="backdrop" aria-hidden="true">
-  <img src="assets/images/faculties/28126296.jpg" alt="" fetchpriority="high">
-  <img src="assets/images/bio/8514600.jpg" alt="" loading="lazy"><img src="assets/images/bio/28248386.jpg" alt="" loading="lazy">
- </div>
+<section class="hero cover" id="biology" style="--accent:#6fb738;--button-ink:#061206;--focus:64% 38%" aria-labelledby="faculty-name">
+ <div class="cover-photo" aria-hidden="true"><img src="assets/images/faculties/28126296.jpg" alt="" fetchpriority="high"></div>
  <div class="wrap lead">
-  <div class="slides" aria-live="polite">
-   <div>
-    <h1>Биологический<br>факультет</h1>
-    <p>Изучаем жизнь от клетки до экосистемы. Наблюдаем за растениями и животными Прикамья, работаем в лабораториях и полевых экспедициях.</p>
-    <div class="actions"><a class="btn" href="#degrees">Выбрать программу <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a><a class="secondary" href="#about">О факультете <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-   </div>
-   <div hidden>
-    <h2>Ботаника</h2>
-    <p>Какие растения нуждаются в охране? Ботаники изучают флору заповедных территорий Прикамья и следят за состоянием редких видов.</p>
-    <div class="actions"><a class="btn" href="#dept-1">О кафедре<span class="sr"> ботаники и генетики растений</span> <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a><a class="secondary" href="#practice">Где проходит практика <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-   </div>
-   <div hidden>
-    <h2>Водная экология</h2>
-    <p>Как деятельность человека меняет реки и водохранилища? Гидробиологи ищут ответы в водоёмах бассейна Камы.</p>
-    <div class="actions"><a class="btn" href="#rivers">Исследования <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a><a class="secondary" href="#dept-2">О кафедре<span class="sr"> зоологии беспозвоночных и водной экологии</span> <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-   </div>
+  <h1 id="faculty-name">Биологический<br/>факультет</h1>
+  <p>Изучаем жизнь от клетки до экосистемы. Наблюдаем за растениями и животными Прикамья, работаем в лабораториях и полевых экспедициях.</p>
+  <div class="actions">
+   <a class="btn" href="#degrees">Выбрать программу <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+   <a class="secondary" href="#about">О факультете <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
   </div>
-  <div class="pager"><span aria-hidden="true"><b>01</b><i></i>03</span><div class="controls" role="group" aria-label="Листать сюжеты">
- <button type="button" class="prev" aria-label="Назад"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
- <button type="button" class="next" aria-label="Вперёд"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
- </div></div>
  </div>
 </section>
 <section class="news pad" id="news" aria-labelledby="news-title">
@@ -147,6 +136,66 @@
   </div>
  </div>
 </section>
+<section id="events" aria-labelledby="events-title" style="--button-ink:#061206">
+ <div class="wrap">
+  <div class="heading"><h2 id="events-title">События факультета</h2>
+   <div class="news-nav"><span aria-live="polite"></span><div class="controls" role="group" aria-label="Листать события">
+    <button type="button" class="prev" aria-label="Назад" aria-controls="events-track" disabled><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <button type="button" class="next" aria-label="Вперёд" aria-controls="events-track"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+   </div></div></div>
+  <div class="audiences" role="group" aria-label="Для кого">
+   <button type="button" data-audience="all" aria-pressed="true">Все</button>
+   <button type="button" data-audience="student" aria-pressed="false">Студентам</button>
+   <button type="button" data-audience="school" aria-pressed="false">Школьникам</button>
+   <button type="button" data-audience="city" aria-pressed="false">Жителям города</button>
+  </div>
+  <div id="events-track" class="faculty-strip" tabindex="0" role="region" aria-labelledby="events-title">
+   <article id="event-1" data-groups="school">
+    <a href="#event-1" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/bio/8514600.jpg" alt="" loading="lazy" decoding="async"><time data-days="3" data-hour="15:00">15:00</time></div>
+     <div class="meta"><span class="format">Практикум</span><div class="duration">60 мин</div></div>
+     <h3>В лаборатории биолога</h3><p class="audience">Школьникам с 7-го класса</p>
+    </a>
+    <p class="description" hidden>Рассмотрите клетки растений под микроскопом, подготовьте собственный препарат и сравните увиденное с гербарными образцами.</p>
+   </article>
+   <article id="event-2" data-groups="city student school">
+    <a href="#event-2" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/bio/38290126.jpg" alt="" loading="lazy" decoding="async"><time data-days="8" data-hour="18:30">18:30</time></div>
+     <div class="meta"><span class="format">Открытая лекция</span><div class="duration">60 мин</div></div>
+     <h3>Как городские птицы переживают зиму</h3><p class="audience">Для всех</p>
+    </a>
+    <p class="description" hidden>Обсудим, какие виды остаются в Перми и как наблюдать за ними во дворе, не мешая птицам.</p>
+   </article>
+   <article id="event-3" data-groups="student">
+    <a href="#event-3" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/bio/29835821.jpg" alt="" loading="lazy" decoding="async"><time data-days="13" data-hour="16:00">16:00</time></div>
+     <div class="meta"><span class="format">Мастер-класс</span><div class="duration">90 мин</div></div>
+     <h3>Полевой дневник ботаника</h3><p class="audience">Студентам</p>
+    </a>
+    <p class="description" hidden>Опишем пробный участок, запишем признаки растений и сверим наблюдения с определителем.</p>
+   </article>
+   <article id="event-4" data-groups="city student school">
+    <a href="#event-4" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/bio/7944396.jpg" alt="" loading="lazy" decoding="async"><time data-days="18" data-hour="12:00">12:00</time></div>
+     <div class="meta"><span class="format">Экскурсия</span><div class="duration">60 мин</div></div>
+     <h3>От гербария до ботанического сада</h3><p class="audience">Для всех</p>
+    </a>
+    <p class="description" hidden>Проследим путь растения от живой коллекции до гербарного листа и прочитаем записи на этикетках.</p>
+   </article>
+   <article id="event-5" data-groups="school city">
+    <a href="#event-5" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/admissions/students.jpg" alt="" loading="lazy" decoding="async"><time data-days="23" data-hour="11:00">11:00</time></div>
+     <div class="meta"><span class="format">Встреча</span><div class="duration">90 мин</div></div>
+     <h3>День открытых дверей</h3><p class="audience">Школьникам и родителям</p>
+    </a>
+    <p class="description" hidden>Студенты расскажут о первом курсе и практике. После встречи можно будет обсудить выбор программы с преподавателями и задать вопросы о поступлении.</p>
+   </article>
+  </div>
+  <div class="section-foot"><p>Пример афиши. Даты и время условные.</p>
+   <a class="more" href="visit.html#events">Афиша университета <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+ </div>
+</section>
+
 <section class="split" id="about">
  <div class="panel dark">
   <h2>О факультете</h2>
@@ -224,6 +273,38 @@
  <div class="directory"><div><strong>Галина Аркадьевна Гавронина</strong><br>Заведующая кафедрой<br>ул. Букирева, 15, корпус 10, ауд. 302–303</div>
  <div><a href="tel:+73422396503">+7 (342) 239-65-03</a><a href="mailto:fkis1938@psu.ru">fkis1938@psu.ru</a><a class="dept-link" href="https://psu.ru/fakultety/biologicheskiy-fakultet/departments/kafedra-fizicheskoy-kultury-i-sporta/"><span class="sr">Кафедра физической культуры и спорта · </span>Страница кафедры <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></div></div></details>
 </div></div></section>
+<section id="alumni" aria-labelledby="alumni-title">
+ <div class="wrap">
+  <div class="heading"><h2 id="alumni-title">Наши выпускники</h2>
+   <div class="news-nav"><span aria-live="polite"></span><div class="controls" role="group" aria-label="Листать истории выпускников">
+    <button type="button" class="prev" aria-label="Назад" aria-controls="alumni-track" disabled><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <button type="button" class="next" aria-label="Вперёд" aria-controls="alumni-track"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+   </div></div></div>
+  <div id="alumni-track" class="faculty-strip" tabindex="0" role="region" aria-labelledby="alumni-title">
+   <article>
+    <img src="assets/images/alumni/3781545.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2022 года</p><h3>Полина</h3>
+    <p class="job">Ботаник</p><blockquote>«На практике я научилась узнавать луг по нескольким травам.»</blockquote>
+   </article>
+   <article>
+    <img src="assets/images/alumni/1300402.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2013 года</p><h3>Сергей</h3>
+    <p class="job">Гидробиолог</p><blockquote>«О чистоте реки многое рассказывают её самые мелкие обитатели.»</blockquote>
+   </article>
+   <article>
+    <img src="assets/images/alumni/1181686.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2018 года</p><h3>Нина</h3>
+    <p class="job">Микробиолог</p><blockquote>«В лабораторном журнале я до сих пор веду записи, как на первом курсе.»</blockquote>
+   </article>
+   <article>
+    <img src="assets/images/alumni/3777946.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2020 года</p><h3>Михаил</h3>
+    <p class="job">Зоолог</p><blockquote>«Каждую весну я возвращаюсь на маршрут своей первой полевой практики.»</blockquote>
+   </article>
+  </div>
+  <p class="sample-note">Истории и цитаты вымышлены для прототипа. Фотографии с <a href="https://www.pexels.com/ru-ru/">Pexels</a> служат иллюстрациями.</p>
+ </div>
+</section>
 <section class="wrap pad" id="office">
  <div class="contact text-only">
  

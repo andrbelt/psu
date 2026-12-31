@@ -8,7 +8,8 @@
 <link rel="preload" href="assets/fonts/PermianSlabSerifTypeface-Bold.otf" as="font" type="font/otf" crossorigin>
 <link rel="stylesheet" href="assets/css/fakultet2.css">
 <link rel="stylesheet" href="assets/css/iknt.css">
-<script defer src="assets/js/fakultet2.js"></script>
+<link rel="stylesheet" href="assets/css/faculty-sections.css">
+<script defer src="assets/js/fakultet2.js?v=sections"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -68,8 +69,8 @@
    <button id="menu" aria-label="Меню института" aria-expanded="false" aria-controls="primary"><span></span></button>
   </div>
   <nav id="primary" aria-label="Институт компьютерных наук и технологий">
-   <details><summary>Об институте<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#about">Как учатся в ИКНТ</a><a href="#office">Дирекция</a><a href="https://psu.ru/divisions/?institut=5278">Подразделения</a><a href="#team">Тьюторы</a><a href="https://psu.ru/fakultety/institut-kompyuternykh-nauk-i-tekhnologiy/">ИКНТ на сайте ПГНИУ</a></div></details><details><summary>Образование<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#bachelor">Бакалавриат</a><a href="#specialist">Специалитет</a><a href="#master">Магистратура</a><a href="#phd">Аспирантура</a><a href="#network">Сетевая программа с МФТИ</a></div></details><details><summary>Студентам<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="https://student.psu.ru/">Расписание и оценки в ЕТИС</a><a href="#team">Найти тьютора</a><a href="#faq">Частые вопросы</a><a href="https://psu.ru/sveden/grants/">Стипендии и поддержка</a></div></details>
-   <a href="#labs">Лаборатории</a><a href="#news">Новости</a><a href="#office">Дирекция</a>
+   <details><summary>Об институте<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#about">Как учатся в ИКНТ</a><a href="#alumni">Наши выпускники</a><a href="#office">Дирекция</a><a href="https://psu.ru/divisions/?institut=5278">Подразделения</a><a href="#team">Тьюторы</a><a href="https://psu.ru/fakultety/institut-kompyuternykh-nauk-i-tekhnologiy/">ИКНТ на сайте ПГНИУ</a></div></details><details><summary>Образование<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#bachelor">Бакалавриат</a><a href="#specialist">Специалитет</a><a href="#master">Магистратура</a><a href="#phd">Аспирантура</a><a href="#network">Сетевая программа с МФТИ</a></div></details><details><summary>Студентам<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="https://student.psu.ru/">Расписание и оценки в ЕТИС</a><a href="#team">Найти тьютора</a><a href="#faq">Частые вопросы</a><a href="https://psu.ru/sveden/grants/">Стипендии и поддержка</a></div></details>
+   <a href="#labs">Лаборатории</a><a href="#news">Новости</a><a href="#events">События</a><a href="#office">Дирекция</a>
    <a href="index.html">Поступающим <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
   </nav>
  </div>
@@ -79,34 +80,22 @@
  <input autofocus type="search" placeholder="Например, информатика" aria-label="Поисковый запрос">
  <div id="results"></div>
 </dialog>
+<dialog id="event-info" aria-labelledby="event-name">
+ <form method="dialog"><h2 id="event-name">Событие</h2><button aria-label="Закрыть">×</button></form>
+ <p class="when"></p><p class="description"></p>
+ <p class="sample-note">Пример события. Расписание и условия посещения уточняйте в университете.</p>
+ <a class="more" href="visit.html#location">Как добраться <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+</dialog>
 <main id="content">
-<section class="hero" aria-label="Знакомство с ИКНТ">
- <div class="backdrop" aria-hidden="true">
-  <img src="assets/images/faculties/10515353.jpg" alt="" fetchpriority="high">
-  <img src="assets/images/iknt/study.jpg" alt="" loading="lazy"><img src="assets/images/iknt/code.jpg" alt="" loading="lazy">
- </div>
+<section class="hero cover long" id="computer-science" style="--accent:#0077bf;--button-ink:#fff;--focus:22% 10%" aria-labelledby="faculty-name">
+ <div class="cover-photo" aria-hidden="true"><img src="assets/images/faculties/10515353.jpg" alt="" fetchpriority="high"></div>
  <div class="wrap lead">
-  <div class="slides" aria-live="polite">
-   <div>
-    <h1>Институт<br>компьютерных наук<br>и технологий</h1>
-    <p>Проектируем информационные системы, пишем код и учим машины распознавать закономерности в данных.</p>
-    <div class="actions"><a class="btn" href="#degrees">Выбрать программу <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a><a class="secondary" href="#about">Об институте <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-   </div>
-   <div hidden>
-    <h2>Учёба вместе<br>с МФТИ</h2>
-    <p>Изучайте алгоритмы, линейную алгебру и программирование с преподавателями Физтеха и кураторами Пермского университета.</p>
-    <div class="actions"><a class="btn" href="#network">Как устроено обучение <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a><a class="secondary" href="#bachelor">Бакалавриат <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-   </div>
-   <div hidden>
-    <h2>Информационная<br>безопасность</h2>
-    <p>В учебной лаборатории студенты учатся защищать данные и восстанавливать работу систем после инцидентов.</p>
-    <div class="actions"><a class="btn" href="#specialist">Специалитет <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a><a class="secondary" href="#labs">Лаборатории <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-   </div>
+  <h1 id="faculty-name">Институт<br/>компьютерных наук<br/>и технологий</h1>
+  <p>Проектируем информационные системы, пишем код и учим машины распознавать закономерности в данных.</p>
+  <div class="actions">
+   <a class="btn" href="#degrees">Выбрать программу <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+   <a class="secondary" href="#about">Об институте <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
   </div>
-  <div class="pager"><span aria-hidden="true"><b>01</b><i></i>03</span><div class="controls" role="group" aria-label="Листать сюжеты">
- <button type="button" class="prev" aria-label="Назад"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
- <button type="button" class="next" aria-label="Вперёд"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
- </div></div>
  </div>
 </section>
 <section class="news pad" id="news" aria-labelledby="news-title">
@@ -138,6 +127,66 @@
   </div>
  </div>
 </section>
+<section id="events" aria-labelledby="events-title" style="--button-ink:#fff">
+ <div class="wrap">
+  <div class="heading"><h2 id="events-title">События института</h2>
+   <div class="news-nav"><span aria-live="polite"></span><div class="controls" role="group" aria-label="Листать события">
+    <button type="button" class="prev" aria-label="Назад" aria-controls="events-track" disabled><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <button type="button" class="next" aria-label="Вперёд" aria-controls="events-track"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+   </div></div></div>
+  <div class="audiences" role="group" aria-label="Для кого">
+   <button type="button" data-audience="all" aria-pressed="true">Все</button>
+   <button type="button" data-audience="student" aria-pressed="false">Студентам</button>
+   <button type="button" data-audience="school" aria-pressed="false">Школьникам</button>
+   <button type="button" data-audience="city" aria-pressed="false">Жителям города</button>
+  </div>
+  <div id="events-track" class="faculty-strip" tabindex="0" role="region" aria-labelledby="events-title">
+   <article id="event-1" data-groups="school">
+    <a href="#event-1" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/iknt/robot.jpg" alt="" loading="lazy" decoding="async"><time data-days="6" data-hour="15:00">15:00</time></div>
+     <div class="meta"><span class="format">Практикум</span><div class="duration">90 мин</div></div>
+     <h3>Первый робот</h3><p class="audience">Школьникам с 7-го класса</p>
+    </a>
+    <p class="description" hidden>Загляните в мастерскую робототехники, разберите устройство датчиков и задайте роботу маршрут.</p>
+   </article>
+   <article id="event-2" data-groups="city student school">
+    <a href="#event-2" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/iknt/chip.jpg" alt="" loading="lazy" decoding="async"><time data-days="11" data-hour="18:30">18:30</time></div>
+     <div class="meta"><span class="format">Открытая лекция</span><div class="duration">60 мин</div></div>
+     <h3>Как компьютер распознаёт речь</h3><p class="audience">Для всех</p>
+    </a>
+    <p class="description" hidden>Проследим путь от звуковой волны до строки текста и обсудим, почему машина путает похожие слова.</p>
+   </article>
+   <article id="event-3" data-groups="student">
+    <a href="#event-3" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/iknt/code.jpg" alt="" loading="lazy" decoding="async"><time data-days="16" data-hour="16:00">16:00</time></div>
+     <div class="meta"><span class="format">Мастер-класс</span><div class="duration">90 мин</div></div>
+     <h3>От идеи до работающего сервиса</h3><p class="audience">Студентам</p>
+    </a>
+    <p class="description" hidden>Разделимся на команды, опишем сценарий пользователя и соберём прототип небольшого веб-приложения.</p>
+   </article>
+   <article id="event-4" data-groups="city student school">
+    <a href="#event-4" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/iknt/centre.jpg" alt="" loading="lazy" decoding="async"><time data-days="21" data-hour="12:00">12:00</time></div>
+     <div class="meta"><span class="format">Экскурсия</span><div class="duration">60 мин</div></div>
+     <h3>Внутри лабораторий ИКНТ</h3><p class="audience">Для всех</p>
+    </a>
+    <p class="description" hidden>Познакомимся с оборудованием лабораторий и посмотрим, над какими проектами работают студенты.</p>
+   </article>
+   <article id="event-5" data-groups="school city">
+    <a href="#event-5" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/admissions/faculties.jpg" alt="" loading="lazy" decoding="async"><time data-days="26" data-hour="11:00">11:00</time></div>
+     <div class="meta"><span class="format">Встреча</span><div class="duration">90 мин</div></div>
+     <h3>День открытых дверей</h3><p class="audience">Школьникам и родителям</p>
+    </a>
+    <p class="description" hidden>Студенты расскажут о первом курсе и практике. После встречи можно будет обсудить выбор программы с преподавателями и задать вопросы о поступлении.</p>
+   </article>
+  </div>
+  <div class="section-foot"><p>Пример афиши. Даты и время условные.</p>
+   <a class="more" href="visit.html#events">Афиша университета <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+ </div>
+</section>
+
 <section class="split" id="about">
  <div class="panel dark">
   <h2>Об институте</h2>
@@ -208,6 +257,38 @@
  <details><summary>Как выбрать дисциплины?</summary><p>В ИКНТ студенты самостоятельно формируют 15% программы. На выбор есть специальные и общепрофессиональные дисциплины. Подобрать их под свои интересы помогут <a href="#team">тьюторы</a>.</p></details>
  <details><summary>Кем работают выпускники?</summary><p>Выпускники разрабатывают приложения и серверные сервисы, анализируют данные, проектируют информационные системы, занимаются машинным обучением и информационной безопасностью.</p></details>
  <details><summary>Есть ли подготовительные курсы?</summary><p>Информацию о курсах можно узнать по телефону <a href="tel:+73422581580">+7 (342) 258-15-80</a> или по адресу ул. Генкеля, 8, корпус 8, ауд. 126.</p></details>
+ </div>
+</section>
+<section id="alumni" aria-labelledby="alumni-title">
+ <div class="wrap">
+  <div class="heading"><h2 id="alumni-title">Наши выпускники</h2>
+   <div class="news-nav"><span aria-live="polite"></span><div class="controls" role="group" aria-label="Листать истории выпускников">
+    <button type="button" class="prev" aria-label="Назад" aria-controls="alumni-track" disabled><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <button type="button" class="next" aria-label="Вперёд" aria-controls="alumni-track"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+   </div></div></div>
+  <div id="alumni-track" class="faculty-strip" tabindex="0" role="region" aria-labelledby="alumni-title">
+   <article>
+    <img src="assets/images/alumni/220453.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2021 года</p><h3>Илья</h3>
+    <p class="job">Разработчик приложений</p><blockquote>«Первую версию нашего сервиса мы написали в студенческой команде.»</blockquote>
+   </article>
+   <article>
+    <img src="assets/images/alumni/1130626.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2022 года</p><h3>Арина</h3>
+    <p class="job">Аналитик данных</p><blockquote>«На защите проекта я впервые объяснила модель без единой формулы.»</blockquote>
+   </article>
+   <article>
+    <img src="assets/images/alumni/5384445.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2024 года</p><h3>Денис</h3>
+    <p class="job">Инженер по робототехнике</p><blockquote>«Свой первый алгоритм я проверял на роботе в коридоре университета.»</blockquote>
+   </article>
+   <article>
+    <img src="assets/images/alumni/3861958.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2019 года</p><h3>Евгения</h3>
+    <p class="job">Архитектор ПО</p><blockquote>«На практике я научилась читать чужой код и задавать точные вопросы.»</blockquote>
+   </article>
+  </div>
+  <p class="sample-note">Истории и цитаты вымышлены для прототипа. Фотографии с <a href="https://www.pexels.com/ru-ru/">Pexels</a> служат иллюстрациями.</p>
  </div>
 </section>
 <section class="wrap pad contact" id="office">

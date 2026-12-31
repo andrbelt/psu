@@ -14,7 +14,8 @@
 <link rel="preload" href="assets/fonts/PermianSlabSerifTypeface-Bold.otf" as="font" type="font/otf" crossorigin>
 <link rel="stylesheet" href="assets/css/fakultet2.css">
 <link rel="stylesheet" href="assets/css/ffk.css">
-<script defer src="assets/js/fakultet2.js"></script>
+<link rel="stylesheet" href="assets/css/faculty-sections.css">
+<script defer src="assets/js/fakultet2.js?v=sections"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -73,11 +74,11 @@
    <button id="menu" aria-label="Меню факультета" aria-expanded="false" aria-controls="primary"><span></span></button>
   </div>
   <nav id="primary" aria-label="Факультет филологии и коммуникации">
-   <details><summary>О факультете<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#about">Факультет сегодня</a><a href="#office">Деканат</a><a href="#media">Студенческие медиа</a><a href="https://psu.ru/fakultety/fakultet-filologii-i-kommunikatsii/">ФФК на сайте ПГНИУ</a></div></details>
+   <details><summary>О факультете<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#about">Факультет сегодня</a><a href="#alumni">Наши выпускники</a><a href="#office">Деканат</a><a href="#media">Студенческие медиа</a><a href="https://psu.ru/fakultety/fakultet-filologii-i-kommunikatsii/">ФФК на сайте ПГНИУ</a></div></details>
    <details><summary>Образование<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#bachelor">Бакалавриат</a><a href="#specialist">Специалитет</a><a href="#master">Магистратура</a><a href="#phd">Аспирантура</a></div></details>
    <details><summary>Наука<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="#research">Исследования</a><a href="#literature">Мировая литература</a><a href="#speech">Русская речь</a><a href="#brand">Язык рекламы</a><a href="https://press.psu.ru/index.php/fXXI">Филология в XXI веке</a></div></details>
    <details><summary>Студентам<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="https://student.psu.ru/">Расписание и оценки в ЕТИС</a><a href="#departments">Кафедры факультета</a><a href="https://psu.ru/sveden/grants/">Стипендии и поддержка</a><a href="https://vk.ru/philcom_psu">ФФК ВКонтакте</a></div></details>
-   <a href="#departments">Кафедры</a><a href="#news">Новости</a>
+   <a href="#departments">Кафедры</a><a href="#news">Новости</a><a href="#events">События</a>
    <a href="index.html">Поступающим <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
    <a class="mobile" href="#office">Контакты</a>
   </nav>
@@ -88,34 +89,22 @@
  <input autofocus type="search" placeholder="Например, журналистика" aria-label="Поисковый запрос">
  <div id="results"></div>
 </dialog>
+<dialog id="event-info" aria-labelledby="event-name">
+ <form method="dialog"><h2 id="event-name">Событие</h2><button aria-label="Закрыть">×</button></form>
+ <p class="when"></p><p class="description"></p>
+ <p class="sample-note">Пример события. Расписание и условия посещения уточняйте в университете.</p>
+ <a class="more" href="visit.html#location">Как добраться <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+</dialog>
 <main id="content">
-<section class="hero" aria-label="Знакомство с факультетом">
- <div class="backdrop" aria-hidden="true">
-  <img src="assets/images/faculties/38543249.jpg" alt="" fetchpriority="high">
-  <img src="assets/images/ffk/5399014.jpg" alt="" loading="lazy"><img src="assets/images/ffk/26741529.jpg" alt="" loading="lazy">
- </div>
+<section class="hero cover long" id="philology" style="--accent:#01405c;--button-ink:#fff;--focus:65% 54%" aria-labelledby="faculty-name">
+ <div class="cover-photo" aria-hidden="true"><img src="assets/images/faculties/38543249.jpg" alt="" fetchpriority="high"></div>
  <div class="wrap lead">
-  <div class="slides" aria-live="polite">
-   <div>
-    <h1>Факультет филологии<br>и коммуникации</h1>
-    <p>Исследуем язык, литературу и медиа. Разбираем художественные тексты, берём интервью и создаём собственные издания.</p>
-    <div class="actions"><a class="btn" href="#degrees">Выбрать программу <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a><a class="secondary" href="#about">О факультете <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-   </div>
-   <div hidden>
-    <h2>Студенческое радио</h2>
-    <p>Студентка ФФК Карина Яроцкая победила в номинации «Лучшее интервью» на международном фестивале студенческих аудиоработ «Слушая — видеть».</p>
-    <div class="actions"><a class="btn" href="#media">Студенческие медиа <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a><a class="secondary" href="#dept-1">О кафедре<span class="sr"> журналистики и медиакоммуникаций</span> <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-   </div>
-   <div hidden>
-    <h2>Восточные языки</h2>
-    <p>Китайский и японский языки можно изучать на лингвистике. На специалитете будущие переводчики осваивают английский, китайский и корейский.</p>
-    <div class="actions"><a class="btn" href="#bachelor">Бакалавриат <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a><a class="secondary" href="#specialist">Специалитет <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-   </div>
+  <h1 id="faculty-name">Факультет филологии<br/>и коммуникации</h1>
+  <p>Исследуем язык, литературу и медиа. Разбираем художественные тексты, берём интервью и создаём собственные издания.</p>
+  <div class="actions">
+   <a class="btn" href="#degrees">Выбрать программу <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+   <a class="secondary" href="#about">О факультете <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
   </div>
-  <div class="pager"><span aria-hidden="true"><b>01</b><i></i>03</span><div class="controls" role="group" aria-label="Листать сюжеты">
- <button type="button" class="prev" aria-label="Назад"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
- <button type="button" class="next" aria-label="Вперёд"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
- </div></div>
  </div>
 </section>
 <section class="news pad" id="news" aria-labelledby="news-title">
@@ -148,6 +137,66 @@
   <a class="more" href="https://vk.ru/philcom_psu">Сообщество факультета <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
  </div>
 </section>
+<section id="events" aria-labelledby="events-title" style="--button-ink:#fff">
+ <div class="wrap">
+  <div class="heading"><h2 id="events-title">События факультета</h2>
+   <div class="news-nav"><span aria-live="polite"></span><div class="controls" role="group" aria-label="Листать события">
+    <button type="button" class="prev" aria-label="Назад" aria-controls="events-track" disabled><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <button type="button" class="next" aria-label="Вперёд" aria-controls="events-track"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+   </div></div></div>
+  <div class="audiences" role="group" aria-label="Для кого">
+   <button type="button" data-audience="all" aria-pressed="true">Все</button>
+   <button type="button" data-audience="student" aria-pressed="false">Студентам</button>
+   <button type="button" data-audience="school" aria-pressed="false">Школьникам</button>
+   <button type="button" data-audience="city" aria-pressed="false">Жителям города</button>
+  </div>
+  <div id="events-track" class="faculty-strip" tabindex="0" role="region" aria-labelledby="events-title">
+   <article id="event-1" data-groups="school">
+    <a href="#event-1" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/ffk/5399014.jpg" alt="" loading="lazy" decoding="async"><time data-days="4" data-hour="15:00">15:00</time></div>
+     <div class="meta"><span class="format">Практикум</span><div class="duration">75 мин</div></div>
+     <h3>От интервью до подкаста</h3><p class="audience">Школьникам с 7-го класса</p>
+    </a>
+    <p class="description" hidden>Побывайте в учебной студии, составьте вопросы и запишите короткое интервью со студентом.</p>
+   </article>
+   <article id="event-2" data-groups="city student school">
+    <a href="#event-2" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/ffk/36171312.jpg" alt="" loading="lazy" decoding="async"><time data-days="9" data-hour="18:30">18:30</time></div>
+     <div class="meta"><span class="format">Открытая лекция</span><div class="duration">60 мин</div></div>
+     <h3>Как меняется речь пермяков</h3><p class="audience">Для всех</p>
+    </a>
+    <p class="description" hidden>Послушаем записи диалектной речи и разберёмся, как местные слова попадают в словари.</p>
+   </article>
+   <article id="event-3" data-groups="student">
+    <a href="#event-3" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/ffk/10395639.jpg" alt="" loading="lazy" decoding="async"><time data-days="14" data-hour="16:00">16:00</time></div>
+     <div class="meta"><span class="format">Мастер-класс</span><div class="duration">90 мин</div></div>
+     <h3>Редакция короткого видео</h3><p class="audience">Студентам</p>
+    </a>
+    <p class="description" hidden>Придумаем сюжет о кампусе, подготовим раскадровку и соберём первый монтаж.</p>
+   </article>
+   <article id="event-4" data-groups="city student school">
+    <a href="#event-4" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/ffk/3945315.jpg" alt="" loading="lazy" decoding="async"><time data-days="19" data-hour="12:00">12:00</time></div>
+     <div class="meta"><span class="format">Экскурсия</span><div class="duration">60 мин</div></div>
+     <h3>За кулисами студенческих медиа</h3><p class="audience">Для всех</p>
+    </a>
+    <p class="description" hidden>Посмотрим, где записывают звук и готовят материалы к выпуску. Студенты покажут путь сюжета от заявки до публикации.</p>
+   </article>
+   <article id="event-5" data-groups="school city">
+    <a href="#event-5" aria-haspopup="dialog">
+     <div class="frame"><img src="assets/images/admissions/students.jpg" alt="" loading="lazy" decoding="async"><time data-days="24" data-hour="11:00">11:00</time></div>
+     <div class="meta"><span class="format">Встреча</span><div class="duration">90 мин</div></div>
+     <h3>День открытых дверей</h3><p class="audience">Школьникам и родителям</p>
+    </a>
+    <p class="description" hidden>Студенты расскажут о первом курсе и практике. После встречи можно будет обсудить выбор программы с преподавателями и задать вопросы о поступлении.</p>
+   </article>
+  </div>
+  <div class="section-foot"><p>Пример афиши. Даты и время условные.</p>
+   <a class="more" href="visit.html#events">Афиша университета <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+ </div>
+</section>
+
 <section class="split" id="about">
  <div class="panel dark">
   <h2>О факультете</h2>
@@ -220,6 +269,38 @@
 <details id="dept-5"><summary>Кафедра педагогики и лингводидактики</summary>
  <div class="directory">Доцент Мария Суворова рассказывает, как строит занятия со студентами из разных стран и чему научилась у них сама.<a class="dept-link" href="https://t.me/permuniversity/7175"><span class="sr">Кафедра педагогики и лингводидактики · </span>Интервью с Марией Суворовой <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></div></details>
 </div></div></section>
+<section id="alumni" aria-labelledby="alumni-title">
+ <div class="wrap">
+  <div class="heading"><h2 id="alumni-title">Наши выпускники</h2>
+   <div class="news-nav"><span aria-live="polite"></span><div class="controls" role="group" aria-label="Листать истории выпускников">
+    <button type="button" class="prev" aria-label="Назад" aria-controls="alumni-track" disabled><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <button type="button" class="next" aria-label="Вперёд" aria-controls="alumni-track"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+   </div></div></div>
+  <div id="alumni-track" class="faculty-strip" tabindex="0" role="region" aria-labelledby="alumni-title">
+   <article>
+    <img src="assets/images/alumni/834872.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2023 года</p><h3>Лиза</h3>
+    <p class="job">Литературный редактор</p><blockquote>«Я до сих пор читаю рукописи вслух. Так слышно, где фраза спотыкается.»</blockquote>
+   </article>
+   <article>
+    <img src="assets/images/alumni/1036627.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2021 года</p><h3>Максим</h3>
+    <p class="job">Журналист</p><blockquote>«Лучшие вопросы в интервью появляются, когда внимательно слушаешь.»</blockquote>
+   </article>
+   <article>
+    <img src="assets/images/alumni/943084.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2020 года</p><h3>Ольга</h3>
+    <p class="job">Переводчик</p><blockquote>«Иногда ради одной реплики приходится перечитать всю главу.»</blockquote>
+   </article>
+   <article>
+    <img src="assets/images/alumni/91227.webp" alt="" loading="lazy" decoding="async">
+    <p class="meta">Выпуск 2024 года</p><h3>Глеб</h3>
+    <p class="job">Продюсер подкастов</p><blockquote>«Наш первый выпуск мы записали после пары прямо в аудитории.»</blockquote>
+   </article>
+  </div>
+  <p class="sample-note">Истории и цитаты вымышлены для прототипа. Фотографии с <a href="https://www.pexels.com/ru-ru/">Pexels</a> служат иллюстрациями.</p>
+ </div>
+</section>
 <section class="wrap pad contact" id="office">
  <figure class="portrait"><img src="assets/images/ffk/6465.jpg" alt="Дарья Сергеевна Павлова" loading="lazy"></figure>
  <div><h2>Деканат</h2><p>Декан факультета филологии и коммуникации</p>

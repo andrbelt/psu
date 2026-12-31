@@ -1,0 +1,103 @@
+/* Физико-математический институт. Общая сетка и шрифты в fakultet2.css. */
+:root{--accent:#e0572b;--deep:#16283b;--ink:#142437;--line:#d1d9e0}
+.hero{background:#091727;min-height:clamp(650px,83svh,950px)}
+.hero h1{font-size:min(5.68vw,96px);line-height:1.04}
+.hero h2{font-size:min(5.8vw,99px);line-height:1.04}
+.hero .btn,.wide .btn{color:#0f1215;background:var(--accent);border-color:var(--accent)}
+.actions .btn:hover{color:var(--deep);background:white;border-color:white}
+.pager button{background:#0a162370}
+.news{background:#fbf9f6}
+.tint,nav details a:hover{background:#eff4f8}
+.meta,.contact p,.geo-link small,.research-grid p{color:#445567}
+.wide:before{background:linear-gradient(82deg,#091827f7 4%,#102539ce 44%,#132c4222 90%)}
+.wide img{object-position:58% 47%}
+.wide h2{font-size:clamp(40px,4.7vw,80px)}
+.wide p{max-width:27em}
+#departments summary{font-size:clamp(20px,1.58vw,26px);line-height:1.25}
+.directory{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 22px;margin-bottom:26px;font-size:18px}
+.directory a,.staff a{display:block;color:var(--accent)}
+.directory .dept-link{margin-top:8px;font-weight:bold}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.catalog .geo-link,.directory a,#departments summary,.contact h3,.staff-grid{overflow-wrap:anywhere;hyphens:auto}
+.contact p{margin:12px 0 4px}
+.contact address a{margin-top:4px}
+.contact .more{margin-top:14px}
+.contact h3{margin-top:6px}
+.contact img{aspect-ratio:1;object-position:center}
+.staff{margin-top:40px}
+.staff-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 6%;padding:0 0 30px}
+.staff-grid h3{font-size:22px;margin-bottom:5px}
+.footer-row{flex-wrap:wrap}
+.credits{color:#dde7f2}
+input{border-color:var(--line)}
+dialog::backdrop{background:#16283bce}
+
+@media(min-width:941px) and (max-width:1120px){
+ .hero .actions a,.wide .actions a{padding:13px 15px;gap:10px}
+}
+@media(max-width:940px){
+
+ .hero h1{font-size:6.7vw}
+ .hero h2{font-size:7.6vw}
+ .hero{min-height:max(600px,85svh)}
+ .hero:before{background:linear-gradient(#061624df,#09162440 22%,#0a1627d9 48%,#0a1626ed)}
+ .wide:before{background:linear-gradient(#102032a8,#071924e5)}
+}
+@media(max-width:640px){
+ .backdrop img{height:61%;mask-image:linear-gradient(#000 61%,transparent)}
+ .hero h1{font-size:9.0vw;line-height:1.06}
+ .hero h2{font-size:8.6vw;line-height:1.07}
+ .hero{min-height:clamp(645px,88svh,830px);padding-top:155px}
+ .hero p,.wide p{font-size:18px}
+ .actions{align-items:flex-start;flex-direction:column;gap:5px}
+ .actions a.secondary{margin-left:0;padding:9px 0}
+ .wide h2{font-size:9vw}
+ .staff-grid{grid-template-columns:100%}
+ .footer-row .brand{margin-right:35%}
+}
+
+.meta span,.catalog .geo-link,.catalog sup,address a,.more,.directory a,.staff a,.catalog summary:hover,article a:hover,.catalog summary:after{color:#a33213}
+.dark .more{color:white}
+#degrees .geo-extra{border-top:1px solid var(--line)}
+#degrees .geo-extra summary{padding:16px 0;line-height:1.28}
+.hero:before{
+ background:linear-gradient(180deg,#071523de,#07152390 21%,transparent 42%,#04142577),
+ linear-gradient(76deg,#041124f2 3%,#081929a3 40%,#03142518 71%,transparent)
+}
+.backdrop img:first-child{object-position:68% 48%}
+.backdrop img:nth-child(2){object-position:71% 28%}
+.backdrop img:nth-child(3){object-position:65% 39%}
+.hero h1,.hero h2{text-wrap:initial}
+.hero .btn,.wide .btn{color:#090f16}
+.news .more{margin-top:20px}
+.frame{aspect-ratio:1.62}
+.frame img{height:100%}
+.frame:is(.sensor,.neurons,.medai,.robotics) img{width:117%;margin-left:-8.5%;object-position:center 31%}
+.frame.medai img{object-position:center 38%}
+.frame.robotics img{object-position:center 40%}
+#research .research-grid>article img{aspect-ratio:1.55}
+.directory p{margin:0 0 7px;max-width:37em}
+.directory a{overflow-wrap:anywhere}
+.contact .portrait{overflow:hidden;aspect-ratio:4/5}
+.contact .portrait img{width:196%;transform:translate(-5.4%,-6.8%)}
+.contact>div>a,.directory .room{color:#a33213;display:inline-block;margin-top:8px}
+.staff .more{margin-top:6px;display:inline-flex}
+.split>img{object-position:62% 50%}
+.wide h2{max-width:12em}
+#degrees .catalog sup{vertical-align:super}
+@media(min-width:941px){
+ .backdrop img:not(:first-child){left:19%;width:81%;mask-image:linear-gradient(90deg,transparent,#000 38%)}
+ .wide>img{left:34%;width:66%;mask-image:linear-gradient(90deg,transparent,#000 38%);object-position:55% 41%}
+}
+@media(max-width:940px){
+ .hero:before{background:linear-gradient(#071524da,#06142640 24%,#091727ce 49%,#081624ee)}
+ .wide>img{object-position:center 32%}
+ .wide:before{background:linear-gradient(90deg,#091625e0,#11233899)}
+}
+@media(max-width:640px){
+ .backdrop img:first-child{object-position:87% 45%}
+ .hero h1{line-height:1.02}
+ .hero h2{font-size:8.25vw}
+ .wide h2{font-size:8.5vw}
+ .contact h3{hyphens:none}
+}

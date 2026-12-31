@@ -1,0 +1,133 @@
+/* Колледж ПГНИУ. Сетка и шрифты общие с факультетами. */
+:root{--accent:#ce1531;--deep:#242d43;--ink:#232b3e;--line:#d2d6dc;--link:#b1112a}
+[id]{scroll-margin-top:82px}
+#main-content{scroll-margin:0}
+.mast.pinned{position:fixed;background:var(--deep);box-shadow:0 2px 6px #151b2a22}
+.pinned .top{height:66px;border:0}
+.pinned .brand{width:160px}
+.pinned .utilities{display:none}
+@media(min-width:941px){
+ .pinned .wrap{position:relative}
+ .pinned nav{position:absolute;inset:2px 60px 2px 195px;font-size:clamp(16px,1.22vw,21px)}
+ .pinned #find{margin:0;padding:0 0 0 14px}
+}
+@media(min-width:941px) and (max-width:1130px){
+ .pinned .brand{width:126px}
+ .pinned nav{left:143px;right:47px;font-size:15px;gap:8px}
+ .pinned nav summary{gap:4px}
+}
+.hero{background:#1b263b;min-height:clamp(650px,83svh,950px)}
+.hero:before{
+ background:linear-gradient(180deg,#10182af7,#172339c4 19%,transparent 42%,#121a298c),
+ linear-gradient(78deg,#152238fa 4%,#162137cc 35%,#19233a15 74%,transparent)
+}
+.backdrop img{object-position:center 45%}
+.backdrop img:first-child{object-position:37% 18%}
+.hero h1{font-size:min(6.05vw,105px)}
+.hero h2{font-size:min(5.85vw,98px);max-width:12em}
+.hero p{max-width:24em}
+.hero .btn,.wide .btn{color:white;background:var(--accent);border-color:var(--accent)}
+.actions .btn:hover{color:var(--deep);background:white;border-color:white}
+.pager button{background:#1b263b80}
+.news{background:#faf9f7}
+.news .more{margin-top:20px}
+.frame{aspect-ratio:1.62}
+.frame img{height:100%}
+.tint,nav details a:hover{background:#f2f4f8}
+.meta,.contact p,.research-grid p{color:#4a566a}
+.dark .more{color:white}
+.split>img{object-position:42% center}
+.catalog summary{line-height:1.2;overflow-wrap:anywhere;hyphens:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wide:before{background:linear-gradient(85deg,#182237f7 4%,#162137c7 45%,#17203424 91%)}
+.wide img{object-position:62% 40%}
+.wide h2{font-size:clamp(42px,4.7vw,84px)}
+.wide p{max-width:27em}
+.course:target{background:#f4f6fb}
+.contact img{aspect-ratio:4/5;object-position:50% 21%}
+.contact p{margin:10px 0 5px}
+.contact .more{margin-top:12px}
+.contact address a{overflow-wrap:anywhere}
+.footer-row{flex-wrap:wrap}
+.credits{color:#e0e5f1}
+input{border-color:var(--line)}
+dialog::backdrop{background:#1c2234ce}
+@media(min-width:941px){
+ .backdrop img{left:17%;width:83%;mask-image:linear-gradient(90deg,transparent 1%,#000 38%)}
+ .backdrop img:first-child{top:10%;height:90%;width:67%;left:33%;mask-image:linear-gradient(90deg,transparent,#000 40%),linear-gradient(0deg,#000 79%,transparent);mask-composite:intersect}
+ .wide>img{left:23%;width:77%;mask-image:linear-gradient(90deg,transparent,#000 34%)}
+}
+@media(max-width:1050px){
+ .hero .actions a,.wide .actions a{padding:13px 15px;gap:10px}
+}
+@media(max-width:940px){
+ .hero h1{font-size:9vw}
+ .hero h2{font-size:7vw}
+ .hero{min-height:max(600px,85svh)}
+ .backdrop img:first-child{object-position:57% top}
+ .hero:before{background:linear-gradient(#142037e8,#1720344a 23%,#142138c9 51%,#17253cef)}
+ .wide:before{background:linear-gradient(90deg,#182639de,#1b263b9c)}
+ .contact address{border-top:1px solid var(--line);padding-top:24px}
+}
+@media(max-width:640px){
+ .backdrop img{top:53px;height:48%;mask-image:linear-gradient(transparent,#000 17%,#000 60%,transparent)}
+ .backdrop img:first-child{object-position:50% 20%}
+ .hero h1{font-size:10.4vw}
+ .hero h2{font-size:9vw}
+ .hero{min-height:clamp(655px,88svh,825px);padding-top:236px}
+ .hero p,.wide p{font-size:18px}
+ .actions{align-items:flex-start;flex-direction:column;gap:5px}
+ .actions a.secondary{margin-left:0;padding:9px 0}
+ .wide h2{font-size:9vw}
+ .catalog summary{font-size:clamp(19px,5.3vw,23px)}
+ .footer-row .brand{margin-right:35%}
+ .contact h3,.contact p{overflow-wrap:anywhere}
+}
+.frame.team img{width:114%;margin-left:-7%;object-position:center 21%}
+.note,.course span,.course dt{color:#535d70;font-size:17px}
+.course{display:grid;grid-template-columns:1fr minmax(155px,30%);gap:4%;align-items:center;padding:20px 0;border-top:1px solid var(--line)}
+.course h3{font-size:clamp(20px,1.52vw,27px);margin-bottom:6px;overflow-wrap:anywhere;hyphens:auto}
+.course dl{margin:0;display:grid;grid-template-columns:1fr 1fr;text-align:center}
+.course dd{margin:2px 0 0;font:700 29px/1.1 PermianSlab,sans-serif}
+.course dl>div+div{border-left:1px solid var(--line)}
+.programs summary{color:var(--link)}
+.teachers p{margin:0 0 12px}
+.teachers .more{margin:0 0 24px}
+#college-open-day p:first-child{margin-top:0}
+.office{background:white}
+.contact a,.staff-grid a{color:var(--link)}
+.contact address{padding-left:3vw}
+.contact address p{font-size:18px}
+#staff{margin-top:36px}
+.staff-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;padding:0 0 28px}
+.staff-grid h3{margin-bottom:12px}
+.staff-grid a{display:block;width:fit-content;margin-top:8px}
+@media(min-width:941px) and (max-width:1180px){
+ .contact{grid-template-columns:19% 1fr 31%;gap:3%}
+ .contact h3{font-size:21px}
+ .contact address{padding-left:2vw}
+}
+@media(max-width:940px){
+ .contact address{padding-left:0}
+ .staff-grid{gap:20px}
+}
+@media(max-width:740px){
+ .staff-grid{grid-template-columns:1fr}
+ .staff-grid article+article{border-top:1px solid var(--line);padding-top:20px}
+}
+@media(max-width:600px){
+ .course{grid-template-columns:1fr;gap:14px}
+ .course dl{display:flex;gap:18px}
+ .course dl>div{display:flex;align-items:baseline;gap:9px}
+ .course dl>div+div{padding-left:18px}
+ .course dd{font-size:22px}
+ .note,.course span,.course dt{font-size:16px}
+}
+@media(min-width:941px){
+ #primary details:last-of-type>div{left:auto;right:0}
+}
+@media(min-width:641px) and (max-width:940px){
+ .hero h1{font-size:7.7vw}
+ .backdrop img:first-child{object-position:center 25%}
+}
+.contact a[href^="tel:"]{white-space:nowrap}

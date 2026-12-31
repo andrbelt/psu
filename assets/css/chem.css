@@ -1,0 +1,64 @@
+/* Химический факультет. Шрифты и сетка в fakultet2.css. */
+:root{--accent:#0099e2;--deep:#003b60;--ink:#0c3049;--line:#c5d9e7;--link:#00679e}
+.hero{background:#012d4a;min-height:clamp(640px,83svh,950px)}
+.hero:before{
+ background:linear-gradient(180deg,#00162ddb,#00172e93 21%,transparent 42%,#00172985),
+ linear-gradient(72deg,#002747fb 4%,#002440ca 38%,#00203c42 66%,transparent 96%)
+}
+.backdrop img:first-child{object-position:72% 45%}
+.backdrop img:nth-child(2){object-position:71% 50%}
+.backdrop img:nth-child(3){filter:brightness(.86);object-position:45% 45%}
+.hero :is(h1,h2){font-size:min(6.1vw,106px);line-height:1.04}
+.hero .btn,.wide .btn{color:#031d2c;background:var(--accent);border-color:var(--accent)}
+.actions .btn:hover{color:var(--deep);background:white;border-color:white}
+.pager button{background:#00234677}
+.news{background:#f4f9fd}
+.tint,nav details a:hover{background:#e8f4fd}
+.meta,.contact p,.geo-link small,.research-grid p{color:#42596b}
+.meta span,.catalog .geo-link,.catalog sup,address a,.more,.directory a,.catalog summary:hover{color:var(--link)}
+.dark .more{color:white}
+.wide:before{background:linear-gradient(84deg,#00172bf5 4%,#002442c9 46%,#00223e40)}
+.wide h2{font-size:clamp(40px,4.7vw,80px)}
+.wide p{max-width:28em}
+#degrees .geo-extra{border-top:1px solid var(--line)}
+#degrees .geo-extra summary{padding:14px 0}
+#degrees .geo-extra ul{margin:0 0 18px;padding-left:22px}
+#degrees .geo-extra li::marker{color:var(--accent)}
+#departments summary{font-size:clamp(20px,1.58vw,26px);line-height:1.25}
+#departments .directory{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 22px;margin-bottom:26px;font-size:18px}
+.directory a{display:block}
+.directory .dept-link{margin-top:8px;font-weight:bold}
+.directory .safety{margin-top:12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.catalog .geo-link,.directory a,#departments summary{overflow-wrap:anywhere;hyphens:auto}
+.contact{grid-template-columns:1fr minmax(38%,auto)}
+.contact p{margin:12px 0 4px}
+.contact address a{margin-top:2px}
+.contact .more{margin-top:14px}
+.contact h3{margin-top:6px}
+.footer-row{flex-wrap:wrap}
+.credits{color:#d8eefa}
+input{border-color:var(--line)}
+dialog::backdrop{background:#00172cd6}
+@media(min-width:941px) and (max-width:1120px){
+ .hero .actions a,.wide .actions a{padding:13px 15px;gap:10px}
+}
+@media(max-width:940px){
+ .hero :is(h1,h2){font-size:7.6vw}
+ .hero{min-height:max(600px,85svh)}
+ .hero:before{background:linear-gradient(#00182ed9,#00182e40 22%,#001d38c7 48%,#002447ed)}
+ .wide:before{background:linear-gradient(#002149a8,#00162ce5)}
+ .contact{grid-template-columns:100%}
+}
+@media(max-width:640px){
+ .backdrop img:first-child{height:61%;object-position:77% 48%;mask-image:linear-gradient(#000 61%,transparent)}
+ .hero :is(h1,h2){font-size:9.2vw;line-height:1.07}
+ .hero{min-height:clamp(640px,88svh,830px);padding-top:155px}
+ .hero p,.wide p{font-size:18px}
+ .actions{align-items:flex-start;flex-direction:column;gap:5px}
+ .actions a.secondary{margin-left:0;padding:9px 0}
+ .wide h2{font-size:9vw}
+ .contact h2{font-size:36px}
+ .contact h3{font-size:23px}
+ .footer-row .brand{margin-right:35%}
+}

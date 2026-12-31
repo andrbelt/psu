@@ -1,293 +1,110 @@
-.lyceum {
-  --lyceum-teal: #20ada4;
-  --lyceum-ink: #262422;
-  --lyceum-link: #4c4540;
-  --lyceum-beige: #f5efe6;
-  --lyceum-gray: #f1f1f1;
-  --lyceum-line: #dbd8d3;
-  color: var(--lyceum-ink);
-  --lyceum-nav-height: 57px;
-  background: #fff;
-  font: 400 18px/1.5 PermianSans, sans-serif;
+/* Лицей ПГНИУ. Сетка и шрифты общие с факультетами. */
+:root{--accent:#20ADA4;--deep:#073e40;--ink:#123638;--line:#c3dad8;--link:#02645f}
+[id]{scroll-margin-top:82px}
+#main-content{scroll-margin:0}
+.mast.pinned{position:fixed;background:var(--deep);box-shadow:0 2px 6px #00282522}
+.pinned .top{height:66px;border:0}
+.pinned .brand{width:160px}
+.pinned .utilities{display:none}
+@media(min-width:941px){
+ .pinned .wrap{position:relative}
+ .pinned nav{position:absolute;inset:2px 60px 2px 195px;font-size:clamp(16px,1.22vw,21px)}
+ .pinned #find{margin:0;padding:0 0 0 14px}
 }
-
-.lyceum section { margin-bottom: 0; }
-.lyceum section[id] { scroll-margin-top: calc(var(--header-height, 86px) + var(--lyceum-nav-height) + 10px); }
-.lyceum h1, .lyceum h2, .lyceum h3 {
-  margin: 0;
-  color: inherit;
-  font-family: PermianSlab, serif;
-  font-weight: 700;
+@media(min-width:941px) and (max-width:1130px){
+ .pinned .brand{width:126px}
+ .pinned nav{left:143px;right:47px;font-size:15px;gap:8px}
+ .pinned nav summary{gap:4px}
 }
-.lyceum h2 { font-size: clamp(32px, 5vw, 58px); line-height: 1.05; }
-.lyceum h3 { font-size: clamp(20px, 2.1vw, 27px); line-height: 1.15; }
-.lyceum p { margin: 0; }
-.lyceum a { color: var(--lyceum-link); text-decoration: underline; text-underline-offset: .2em; }
-.lyceum a:hover { text-decoration-thickness: 2px; }
-.lyceum :is(a, summary):focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-
-.lyceum-hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  min-height: clamp(360px, 31vw, 480px);
-  background: linear-gradient(110deg, #178a83, #1d9a92 50%, var(--lyceum-teal));
+.hero{background:#052f34;min-height:clamp(650px,83svh,950px)}
+.hero:before{
+ background:linear-gradient(180deg,#032126f7,#042c32c4 19%,transparent 42%,#041e248c),
+ linear-gradient(78deg,#022d32fa 4%,#032d31cc 35%,#08262815 74%,transparent)
 }
-.lyceum-hero-content {
-  align-self: center;
-  color: #102c2b;
-  padding: clamp(34px, 4.5vw, 72px) clamp(24px, 4vw, 60px) clamp(34px, 4.5vw, 72px) 5vw;
+.backdrop img{object-position:center 45%}
+.backdrop img:first-child{object-position:72% 21%}
+.hero h1{font-size:min(7vw,119px)}
+.hero h2{font-size:min(5.85vw,98px);max-width:12em}
+.hero p{max-width:24em}
+.hero .btn,.wide .btn{color:#061e20;background:var(--accent);border-color:var(--accent)}
+.actions .btn:hover{color:var(--deep);background:white;border-color:white}
+.pager button{background:#002c3080}
+.news{background:#f8faf8}
+.news .more{margin-top:20px}
+.frame{aspect-ratio:1.62}
+.frame img{height:100%}
+.frame.expo img{width:125%;margin-left:-12.5%;object-position:center 24%}
+.frame.conference img{object-position:center 38%}
+.tint,nav details a:hover{background:#edf6f5}
+.meta,.contact p,.research-grid p{color:#435d60}
+.meta span,.catalog summary:hover,.catalog summary:after,.more,article a:hover,address a,.materials a,.steps a{color:var(--link)}
+.dark .more{color:white}
+.split>img{object-position:42% center}
+.catalog summary{line-height:1.2;overflow-wrap:anywhere;hyphens:auto}
+.catalog .geo-grid{gap:24px;padding-bottom:24px}
+.subject{display:flex;flex-direction:column}
+.subject h3{margin:4px 0 10px}
+.subject p{margin:0 0 16px}
+.materials{display:grid;justify-items:start;gap:9px;padding-bottom:24px}
+.subject .materials{margin-top:auto;padding-bottom:4px;font-size:17px}
+.materials a,.steps a{font-weight:bold;display:inline-flex;align-items:baseline;gap:7px}
+.materials svg,.steps svg{width:14px;height:14px;align-self:center}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wide:before{background:linear-gradient(85deg,#042f33f7 4%,#032d31c7 45%,#10292924 91%)}
+.wide img{object-position:62% 40%}
+.wide h2{font-size:clamp(42px,4.7vw,84px)}
+.wide p{max-width:27em}
+.steps{padding:0;margin:0 0 32px;list-style:none;counter-reset:step}
+.steps li{position:relative;counter-increment:step;padding-left:68px}
+.steps li:before{content:counter(step,decimal-leading-zero);font:700 33px/1 PermianSlab,sans-serif;position:absolute;left:0;top:-2px;color:var(--link)}
+.steps li+li{margin-top:33px}
+.steps p,.visit p{margin:9px 0}
+#faq details>p{margin:0;padding-bottom:26px}
+.research-grid>article img{aspect-ratio:1.62;object-position:center 44%}
+.office{background:#edf6f5}
+.contact img{aspect-ratio:4/5;object-position:50% 35%}
+.contact p{margin:10px 0 5px}
+.contact .more,.visit .more{margin-top:12px}
+.contact address a{overflow-wrap:anywhere}
+.visit{margin-top:36px;border-top:1px solid var(--line);padding-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:5%}
+.footer-row{flex-wrap:wrap}
+.credits{color:#dbecea}
+input{border-color:var(--line)}
+dialog::backdrop{background:#052b31ce}
+@media(min-width:941px){
+ .backdrop img{left:17%;width:83%;mask-image:linear-gradient(90deg,transparent 1%,#000 38%)}
+ .backdrop img:first-child{top:11%;height:89%;width:81%;left:19%;mask-image:linear-gradient(90deg,transparent,#000 40%),linear-gradient(0deg,#000 79%,transparent);mask-composite:intersect}
+ .wide>img{left:23%;width:77%;mask-image:linear-gradient(90deg,transparent,#000 34%)}
 }
-.lyceum h1 {
-  color: #fff;
-  font-size: clamp(38px, 5.3vw, 90px);
-  line-height: .99;
-  letter-spacing: -.035em;
+@media(max-width:1050px){
+ .hero .actions a,.wide .actions a{padding:13px 15px;gap:10px}
 }
-.lyceum-hero-content p { max-width: 39ch; margin-top: 24px; font-size: clamp(17px, 1.6vw, 22px); }
-.lyceum-hero-photo { position: relative; }
-.lyceum-hero-photo img { position: absolute; width: 100%; height: 100%; object-fit: cover; object-position: 54% center; }
-.lyceum-nav {
-  position: sticky;
-  top: var(--header-height, 86px);
-  z-index: 8;
-  color: var(--lyceum-ink);
-  background: #fff;
-  border-bottom: 1px solid var(--lyceum-line);
-  font-family: PermianSlab, serif;
+@media(max-width:940px){
+ .hero h1{font-size:9vw}
+ .hero h2{font-size:7vw}
+ .hero{min-height:max(600px,85svh)}
+ .backdrop img:first-child{object-position:78% top}
+ .hero:before{background:linear-gradient(#04272de8,#05272e4a 23%,#02272ac9 51%,#052b30ef)}
+ .wide:before{background:linear-gradient(90deg,#02262cde,#1435369c)}
+ .contact address{border-top:1px solid var(--line);padding-top:24px}
+ .subject p{margin-top:0}
 }
-.lyceum-nav, .lyceum-nav a { transition: none; }
-.lyceum-nav.is-pinned {
-  color: #fff;
-  background: var(--lyceum-teal);
-  border-color: var(--lyceum-teal);
-}
-.lyceum-nav-links {
-  display: flex;
-  column-gap: clamp(18px, 4vw, 64px);
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-.lyceum-nav-links::-webkit-scrollbar { display: none; }
-.lyceum-nav a {
-  display: flex;
-  align-items: center;
-  flex: none;
-  min-height: calc(var(--lyceum-nav-height) - 1px);
-  color: inherit;
-  font-weight: 700;
-  text-decoration: none;
-  white-space: nowrap;
-}
-.lyceum-nav a:hover { text-decoration: underline; }
-.lyceum-nav a:focus-visible { outline-offset: -2px; }
-.lyceum p.lyceum-about-text { max-width: 76ch; margin-top: 16px; }
-
-.lyceum-section { padding-block: 3vw; }
-.lyceum-section-tinted { background: var(--lyceum-gray); }
-.lyceum p.lyceum-intro { max-width: 65ch; margin: 16px 0 30px; }
-.lyceum-profiles, .lyceum-steps, .lyceum-contact-grid { display: grid; gap: 16px; }
-.lyceum-profiles { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
-.lyceum-class {
-  min-width: 0;
-  border: 1px solid var(--lyceum-line);
-  border-top: 0;
-}
-.lyceum-class h3 {
-  position: relative;
-  display: flex;
-  align-items: center;
-  min-height: 90px;
-  padding: 16px 20px;
-  overflow: hidden;
-  overflow-wrap: anywhere;
-  color: #fff;
-  background: var(--lyceum-teal);
-}
-.lyceum-class h3 span { position: relative; z-index: 1; }
-.lyceum-class h3::after {
-  content: "";
-  position: absolute;
-  top: 50%;
-  right: 4px;
-  width: 106px;
-  height: 106px;
-  transform: translateY(-50%);
-  pointer-events: none;
-  opacity: .25;
-  background: url("../images/admissions/lyceum-profile-motifs.png") var(--lyceum-motif-position, 0%) center / 300% 100% no-repeat;
-}
-.lyceum-class-humanities { --lyceum-motif-position: 50%; }
-.lyceum-class-technology { --lyceum-motif-position: 100%; }
-.lyceum summary {
-  display: grid;
-  align-content: center;
-  padding: 15px 44px 15px 20px;
-  list-style: none;
-  cursor: pointer;
-  position: relative;
-}
-.lyceum summary::-webkit-details-marker { display: none; }
-.lyceum summary::after {
-  content: "";
-  position: absolute;
-  top: 50%;
-  right: 22px;
-  width: 9px;
-  height: 9px;
-  border-right: 2px solid currentColor;
-  border-bottom: 2px solid currentColor;
-  transform: translateY(-70%) rotate(45deg);
-}
-.lyceum details[open] > summary::after { transform: translateY(-20%) rotate(225deg); }
-.lyceum summary:hover, .lyceum details[open] > summary { background: var(--lyceum-beige); }
-.lyceum summary:focus-visible { outline-offset: -3px; }
-.lyceum-direction { border-top: 1px solid var(--lyceum-line); }
-.lyceum-direction summary strong { font-size: 20px; }
-.lyceum-direction summary span { font-size: 16px; }
-.lyceum-detail { padding: 16px 20px 20px; }
-.lyceum-detail p + a { display: inline-block; margin-top: 8px; }
-.lyceum-detail ul, .lyceum-document-links { list-style: none; padding: 0; margin: 0; }
-.lyceum-detail p + ul, .lyceum .lyceum-document-links { margin-top: 12px; }
-.lyceum-detail li + li { margin-top: 6px; }
-
-.lyceum-steps {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  margin: 26px 0;
-  padding: 0;
-  list-style: none;
-  counter-reset: lyceum-step;
-}
-.lyceum-steps li {
-  padding: 20px;
-  background: rgb(32 173 164 / var(--lyceum-step-opacity, .08));
-  counter-increment: lyceum-step;
-}
-.lyceum-steps li:nth-child(2) { --lyceum-step-opacity: .13; }
-.lyceum-steps li:nth-child(3) { --lyceum-step-opacity: .18; }
-.lyceum-steps li:nth-child(4) { --lyceum-step-opacity: .23; }
-.lyceum-steps li::before {
-  content: counter(lyceum-step);
-  display: grid;
-  width: 40px;
-  height: 40px;
-  margin-bottom: 14px;
-  place-items: center;
-  color: #fff;
-  background: #5e5751;
-  font-size: 22px;
-  font-weight: 700;
-}
-.lyceum-steps p { margin: 10px 0; }
-.lyceum-accordions { border-bottom: 1px solid var(--lyceum-line); }
-.lyceum-accordions details { border-top: 1px solid var(--lyceum-line); }
-.lyceum-accordions summary, .lyceum-faq dt { font-weight: 700; }
-.lyceum-faq, .lyceum-faq dd { margin: 0; }
-.lyceum-faq dd + dt { margin-top: 12px; }
-.lyceum-contact-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 26px; }
-.lyceum-director { display: flex; align-items: flex-start; gap: 16px; }
-.lyceum-director img { width: clamp(72px, 8vw, 112px); height: auto; flex: none; }
-.lyceum-director h3 { overflow-wrap: anywhere; }
-.lyceum-director h3 + p { margin-top: 8px; }
-#lyceum-campaign .lyceum-document-links li + li { margin-top: 8px; }
-.lyceum-contact-grid > div { padding: 22px; border-top: 4px solid var(--lyceum-line); background: var(--lyceum-beige); }
-.lyceum address { margin: 10px 0; font-style: normal; }
-.lyceum-contact-grid p { margin-bottom: 8px; }
-
-.lyceum-figures { background: var(--lyceum-beige); }
-.lyceum-figures-list {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 24px clamp(24px, 4vw, 56px);
-  margin: 24px 0 0;
-  padding: 0;
-  list-style: none;
-}
-.lyceum-figures-list li { position: relative; }
-.lyceum-figures-list li + li::before {
-  content: "";
-  position: absolute;
-  inset-block: 0;
-  right: calc(100% + clamp(12px, 2vw, 28px));
-  border-left: 1px solid #fff;
-}
-.lyceum-figures-list strong {
-  display: block;
-  margin-bottom: 8px;
-  font-size: clamp(44px, 6vw, 88px);
-  line-height: .96;
-  letter-spacing: -.04em;
-}
-.lyceum-figures-list span { display: block; font-size: clamp(15px, 1.4vw, 20px); line-height: 1.3; }
-
-.lyceum-news-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-.lyceum-news-controls { display: flex; gap: 8px; }
-.lyceum-news-controls button {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  border: 1px solid var(--lyceum-line);
-  background: var(--lyceum-beige);
-  color: var(--lyceum-ink);
-  font: inherit;
-  font-size: 22px;
-  cursor: pointer;
-}
-.lyceum-news-controls button:enabled:hover { background: var(--lyceum-gray); }
-.lyceum-news-controls button:disabled { opacity: .4; cursor: default; }
-.lyceum-news-track {
-  --lyceum-news-gap: 16px;
-  --lyceum-news-card-width: calc((100% - var(--lyceum-news-gap) * 2) / 3);
-  display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: var(--lyceum-news-card-width);
-  gap: var(--lyceum-news-gap);
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scrollbar-width: none;
-  margin: 22px 0 0;
-  padding: 0;
-  list-style: none;
-}
-.lyceum-news-track::-webkit-scrollbar { display: none; }
-.lyceum-news-track li { min-width: 0; scroll-snap-align: start; }
-.lyceum-news-track article { height: 100%; }
-.lyceum a.lyceum-news-card {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  color: var(--lyceum-ink);
-  background: var(--lyceum-gray);
-  text-decoration: none;
-}
-.lyceum-news-card:focus-visible { outline-offset: -3px; }
-.lyceum-news-card:hover h3, .lyceum-news-card:focus-visible h3 { text-decoration: underline; text-underline-offset: .15em; }
-.lyceum-news-card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--lyceum-beige); }
-.lyceum-news-copy { display: grid; align-content: space-between; flex: 1; gap: 12px; padding: 16px; }
-.lyceum-news-copy time { color: #625e59; font-size: 15px; }
-
-@media (max-width: 1000px) {
-  .lyceum-steps, .lyceum-contact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (max-width: 760px) {
-  .lyceum-figures-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .lyceum-figures-list li:nth-child(odd)::before { content: none; }
-  .lyceum-figures-list li:nth-child(n + 3)::after {
-    content: "";
-    position: absolute;
-    inset-inline: 0;
-    top: -12px;
-    border-top: 1px solid #fff;
-  }
-  .lyceum h1 { font-size: clamp(28px, 8.6vw, 48px); }
-  .lyceum-news-track { --lyceum-news-card-width: calc((100% - var(--lyceum-news-gap)) / 2); }
-  .lyceum-hero, .lyceum-profiles, .lyceum-contact-grid { grid-template-columns: 1fr; }
-  .lyceum-hero-photo { aspect-ratio: 16 / 9; }
-  .lyceum-hero-content { padding-inline: 5vw; }
-  .lyceum-class h3 { min-height: auto; }
-}
-@media (max-width: 480px) {
-  .lyceum-news-track { --lyceum-news-card-width: 100%; }
-  .lyceum-steps { grid-template-columns: 1fr; }
-  .lyceum-nav a { font-size: 15px; }
+@media(max-width:640px){
+ .backdrop img{top:53px;height:48%;mask-image:linear-gradient(transparent,#000 17%,#000 60%,transparent)}
+ .backdrop img:first-child{object-position:72% 20%}
+ .hero h1{font-size:11.2vw}
+ .hero h2{font-size:9vw}
+ .hero{min-height:clamp(655px,88svh,825px);padding-top:236px}
+ .hero p,.wide p{font-size:18px}
+ .actions{align-items:flex-start;flex-direction:column;gap:5px}
+ .actions a.secondary{margin-left:0;padding:9px 0}
+ .wide h2{font-size:9vw}
+ .catalog summary{font-size:clamp(19px,5.3vw,23px)}
+ .subject+.subject{border-top:1px solid var(--line);padding-top:20px}
+ .subject p{margin-bottom:10px}
+ .steps li{padding-left:46px}
+ .steps li:before{font-size:26px}
+ .visit{grid-template-columns:100%;gap:22px}
+ .footer-row .brand{margin-right:35%}
+ .contact h3,.contact p{overflow-wrap:anywhere}
 }

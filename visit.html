@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Визит в университет — Пермский университет</title>
+    <meta
+      name="description"
+      content="Музеи ПГНИУ, прогулки по кампусу, программы для школьников и афиша для гостей. Демонстрационный раздел."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23b31c30' d='M1 1h30v30H1z'/%3E%3Cpath fill='white' d='M8 7h16v18h-4V10h-8v15H8z'/%3E%3C/svg%3E"
+    />
+    <meta name="robots" content="noindex" />
+    <link rel="preload" as="image" href="assets/images/admissions/campus.jpg" />
+    <link rel="stylesheet" href="assets/visit/style.css" />
+    <script defer src="assets/visit/data.js"></script>
+    <script defer src="assets/visit/visit.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#catalog">Перейти к программам</a>
+    <header id="top">
+      <div class="slides">
+        <img
+          alt="Осенний кампус Пермского университета"
+          class="active"
+          src="assets/images/admissions/campus.jpg"
+          fetchpriority="high"
+        />
+        <img alt="Коллекция бабочек в музее зоологии беспозвоночных" src="assets/visit/butterflies.webp" />
+        <img alt="Занятие в лаборатории" src="assets/images/bio/8514600.jpg" />
+      </div>
+      <div class="bar">
+        <div class="wrap">
+          <a class="brand" href="https://psu.ru/"
+            ><img src="assets/visit/psu.svg" alt="Пермский университет"
+          /></a>
+          <nav id="nav" aria-label="По разделу">
+            <a href="#museums">Музеи</a><a href="#tours">Экскурсии</a><a href="#schools">Школьникам</a
+            ><a href="#events">Афиша</a><a href="#location">Как добраться</a>
+          </nav>
+          <div class="tools">
+            <button data-action="search" aria-label="Поиск"><i data-icon="search"></i></button>
+            <button data-action="saved" aria-label="Мой визит">
+              <i data-icon="bookmark"></i><span>Мой визит</span><b id="badge" hidden></b>
+            </button>
+            <button id="menu" data-action="menu" aria-label="Меню" aria-expanded="false" aria-controls="nav">
+              <i data-icon="menu"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="hero wrap">
+        <div class="heroText">
+          <a href="#location" class="location"><i data-icon="pin"></i> Пермь, ул. Букирева, 15</a>
+          <h1>Визит в университет</h1>
+          <p>
+            Прогуляйтесь по кампусу, изучите коллекции музеев<br class="wide" />
+            и загляните в лаборатории Пермского университета.
+          </p>
+          <div class="actions">
+            <a href="#catalog" class="btn red">Подобрать экскурсию <i data-icon="right"></i></a>
+            <a href="#events" class="btn ghost"><i data-icon="calendar"></i> Афиша событий</a>
+          </div>
+        </div>
+        <div class="controls">
+          <span class="counter" aria-live="polite"
+            ><span id="current">01</span><span class="track"></span>03</span
+          >
+          <button data-step="-1" aria-label="Предыдущая фотография"><i data-icon="left"></i></button>
+          <button data-step="1" aria-label="Следующая фотография"><i data-icon="right"></i></button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="wrap" id="catalog">
+        <div class="titleRow">
+          <h2>Экскурсии и музеи</h2>
+          <div class="tabs" id="tabs">
+            <button data-kind="all" aria-pressed="true">Все</button
+            ><button data-kind="tours" hidden>Экскурсии</button><button data-kind="campus">Кампус</button
+            ><button data-kind="museum">Музеи</button><button data-kind="faculty">Факультеты</button>
+          </div>
+          <button class="filterBtn" data-action="filter" aria-expanded="false" aria-controls="filters">
+            <i data-icon="filter"></i> Фильтры<span id="filterCount"></span>
+          </button>
+        </div>
+        <form id="filters" hidden>
+          <label
+            >Для кого<select name="audience">
+              <option value="">Все посетители</option>
+              <option value="family">Семьи с детьми</option>
+              <option value="pupil">Школьные группы</option>
+              <option value="guest">Гости университета</option>
+            </select></label
+          >
+          <label
+            >Класс<select name="grade">
+              <option value="">Любой класс</option>
+            </select></label
+          >
+          <label
+            >Предмет<select name="subject">
+              <option value="">Любой предмет</option>
+            </select></label
+          >
+          <label
+            >Факультет или институт<select name="faculty">
+              <option value="">Все подразделения</option>
+            </select></label
+          >
+          <button type="button" class="textlink" data-action="reset">Сбросить</button>
+        </form>
+        <div id="results" role="status" class="sr"></div>
+        <div class="cards" id="cards"></div>
+        <button class="btn more" data-action="more">Показать ещё <i data-icon="down"></i></button>
+      </section>
+      <section id="schools">
+        <div class="wrap school">
+          <img
+            loading="lazy"
+            src="assets/images/fmi/project.jpg"
+            alt="Школьники знакомятся с оборудованием лаборатории"
+          />
+          <div>
+            <small>Учителям и организаторам</small>
+            <h2>С классом в университет</h2>
+            <p>
+              Выберите занятие по предмету и возрасту учеников. К встрече на факультете можно добавить
+              прогулку по кампусу или посещение музея.
+            </p>
+            <button class="btn red" data-action="school">
+              Подобрать для класса <i data-icon="right"></i>
+            </button>
+            <p class="note">
+              Программы факультетов и маршруты по кампусу приведены для примера. Заявки в этом прототипе не
+              отправляются.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="events" class="wrap">
+        <div class="titleRow">
+          <h2>Афиша событий</h2>
+          <span class="demo">Демонстрационное расписание</span>
+        </div>
+        <div class="eventlayout">
+          <div id="month"></div>
+          <div>
+            <div class="eventfilters">
+              <select aria-label="Тип события" id="eventType">
+                <option value="">Все события</option>
+              </select>
+              <select aria-label="Аудитория события" id="eventAge">
+                <option value="">Все посетители</option>
+                <option>Для всей семьи</option>
+                <option>Для школьников</option>
+                <option>Для взрослых</option>
+              </select>
+              <button data-action="clearDate" class="textlink">Все даты</button>
+            </div>
+            <div id="eventlist" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+      <section id="location">
+        <div class="wrap directions">
+          <div>
+            <h2>Как добраться</h2>
+            <p>Пермь, ул. Букирева, 15</p>
+            <a
+              class="btn red"
+              target="_blank"
+              rel="noopener"
+              href="https://yandex.ru/maps/50/perm/?text=Пермь%20Букирева%2015"
+              >Открыть на карте <i data-icon="out"></i
+            ></a>
+          </div>
+          <div class="faq">
+            <details open>
+              <summary>Вход на территорию</summary>
+              <p>
+                В университете действует пропускной режим. До поездки уточните у организатора адрес корпуса,
+                проходную и необходимые документы. Доступ к экспозиции и вход в корпус могут иметь разные
+                условия.
+              </p>
+            </details>
+            <details>
+              <summary>На общественном транспорте</summary>
+              <p>
+                Ориентир — вокзал Пермь II. От вокзала пройдите в сторону улицы Букирева. Для Ботанического
+                музея укажите в навигаторе ул. Генкеля, 7. Перед выходом проверьте место встречи.
+              </p>
+            </details>
+            <details>
+              <summary>Группам и посетителям с детьми</summary>
+              <p>
+                Для зоомузеев список посетителей нужен не позднее чем за три рабочих дня. Для детей младше 12
+                лет необходимо минимум двое сопровождающих. Группы более 15 человек обычно делят на две части.
+                <a href="https://zm.psu.ru/">Запись в зоомузеи</a>
+              </p>
+            </details>
+            <details>
+              <summary>Доступная среда</summary>
+              <p>
+                Уточните доступный вход и наличие лифта в выбранном корпусе до визита. Свяжитесь с музеем по
+                контактам в его карточке или позвоните в университет по номеру
+                <a href="tel:+73422396435">+7 (342) 239-64-35</a>.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="#top" class="brand"><img src="assets/visit/psu.svg" alt="Пермский университет" /></a>
+        <p>Прототип раздела для гостей ПГНИУ<br />Примерные даты не подтверждают проведение событий.</p>
+        <a href="mailto:info@psu.ru">info@psu.ru</a><a href="tel:+73422396435">+7 (342) 239-64-35</a
+        ><a href="#top" aria-label="Наверх"><i data-icon="up"></i></a>
+      </div>
+    </footer>
+    <dialog aria-labelledby="modalTitle">
+      <button class="close" data-action="close" aria-label="Закрыть"><i data-icon="close"></i></button>
+      <div id="content"></div>
+    </dialog>
+  </body>
+</html>
